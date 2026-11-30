@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-11-23T14:55:25+00:00",
+  "generatedAt": "2026-11-30T15:29:14+00:00",
   "kpis": {
-    "speciesWithAssemblies": 30758,
-    "speciesWithCoordinates": 11967,
-    "speciesWithCoordinatesPct": 38.9,
-    "speciesWithGeography": 24472,
+    "speciesWithAssemblies": 30875,
+    "speciesWithCoordinates": 12043,
+    "speciesWithCoordinatesPct": 39.0,
+    "speciesWithGeography": 24575,
     "speciesWithGeographyPct": 79.6,
-    "totalInstitutes": 5832,
-    "institutesWithCoordinates": 4253,
+    "totalInstitutes": 5849,
+    "institutesWithCoordinates": 4264,
     "institutesWithCoordinatesPct": 72.9,
-    "speciesInAtlas": 24472,
-    "speciesWithInstituteArc": 22730,
+    "speciesInAtlas": 24575,
+    "speciesWithInstituteArc": 22827,
     "speciesWithInstituteArcPct": 92.9,
     "topInstituteCount": 5,
     "topInstituteSharePct": 33.2,
     "topInstituteName": "Wellcome Sanger Institute",
-    "topInstituteSpeciesCount": 4915,
-    "topInstituteShareSinglePct": 21.6
+    "topInstituteSpeciesCount": 4950,
+    "topInstituteShareSinglePct": 21.7
   },
   "pipeline": [
     {
@@ -42,27 +42,27 @@
   ],
   "offshore": {
     "definitionNote": "Offshore = collection country ISO3 differs from submitter institute country ISO3, among species with both endpoints resolved.",
-    "comparableSpecies": 22729,
-    "offshoreSpecies": 8602,
+    "comparableSpecies": 22826,
+    "offshoreSpecies": 8621,
     "offshoreSpeciesPct": 37.8,
     "topCollectionCountries": [
       {
         "country": "USA",
-        "offshoreCount": 880,
-        "totalWithGeo": 4471,
+        "offshoreCount": 881,
+        "totalWithGeo": 4476,
         "offshorePct": 19.7
       },
       {
         "country": "Finland",
-        "offshoreCount": 408,
-        "totalWithGeo": 419,
-        "offshorePct": 97.4
+        "offshoreCount": 409,
+        "totalWithGeo": 421,
+        "offshorePct": 97.1
       },
       {
         "country": "Brazil",
         "offshoreCount": 327,
-        "totalWithGeo": 484,
-        "offshorePct": 67.6
+        "totalWithGeo": 485,
+        "offshorePct": 67.4
       },
       {
         "country": "Spain",
@@ -72,52 +72,52 @@
       },
       {
         "country": "Australia",
-        "offshoreCount": 288,
+        "offshoreCount": 287,
         "totalWithGeo": 965,
-        "offshorePct": 29.8
+        "offshorePct": 29.7
       }
     ],
     "topInstituteCountries": [
       {
         "country": "United States",
-        "offshoreCount": 2911,
-        "totalWithGeo": 6502,
+        "offshoreCount": 2915,
+        "totalWithGeo": 6510,
         "offshorePct": 44.8
       },
       {
         "country": "United Kingdom",
-        "offshoreCount": 1878,
-        "totalWithGeo": 5438,
+        "offshoreCount": 1886,
+        "totalWithGeo": 5473,
         "offshorePct": 34.5
       },
       {
         "country": "Canada",
-        "offshoreCount": 559,
-        "totalWithGeo": 772,
+        "offshoreCount": 558,
+        "totalWithGeo": 771,
         "offshorePct": 72.4
+      },
+      {
+        "country": "France",
+        "offshoreCount": 551,
+        "totalWithGeo": 1032,
+        "offshorePct": 53.4
       },
       {
         "country": "China",
         "offshoreCount": 550,
-        "totalWithGeo": 3617,
-        "offshorePct": 15.2
-      },
-      {
-        "country": "France",
-        "offshoreCount": 549,
-        "totalWithGeo": 1026,
-        "offshorePct": 53.5
+        "totalWithGeo": 3643,
+        "offshorePct": 15.1
       }
     ]
   },
   "disclaimers": [
     {
       "id": "institute-concentration",
-      "text": "High counts for a few institutes — notably Wellcome Sanger Institute (4,915 species, ~21.6% of resolved arcs) — can reflect stricter control over sample and assembly metadata rather than exclusive sequencing capacity. Incomplete geo metadata elsewhere will under-count other labs."
+      "text": "High counts for a few institutes — notably Wellcome Sanger Institute (4,950 species, ~21.7% of resolved arcs) — can reflect stricter control over sample and assembly metadata rather than exclusive sequencing capacity. Incomplete geo metadata elsewhere will under-count other labs."
     },
     {
       "id": "missing-geography",
-      "text": "Only 24,472 of 30,758 species with GenBank assemblies (79.6%) carry some retrievable geography (country and/or coordinates). Many species never enter the atlas, so visible flows are a biased slice of real sequencing geography."
+      "text": "Only 24,575 of 30,875 species with GenBank assemblies (79.6%) carry some retrievable geography (country and/or coordinates). Many species never enter the atlas, so visible flows are a biased slice of real sequencing geography."
     },
     {
       "id": "geo-is-proxy",
@@ -128,7 +128,7 @@
     "yearly": [
       {
         "year": 2006,
-        "species": 3
+        "species": 2
       },
       {
         "year": 2007,
@@ -168,11 +168,11 @@
       },
       {
         "year": 2016,
-        "species": 220
+        "species": 219
       },
       {
         "year": 2017,
-        "species": 378
+        "species": 377
       },
       {
         "year": 2018,
@@ -180,7 +180,7 @@
       },
       {
         "year": 2019,
-        "species": 517
+        "species": 514
       },
       {
         "year": 2020,
@@ -192,23 +192,23 @@
       },
       {
         "year": 2022,
-        "species": 1977
+        "species": 1973
       },
       {
         "year": 2023,
-        "species": 3400
+        "species": 3395
       },
       {
         "year": 2024,
-        "species": 3637
+        "species": 3632
       },
       {
         "year": 2025,
-        "species": 4186
+        "species": 4179
       },
       {
         "year": 2026,
-        "species": 6266
+        "species": 6396
       }
     ],
     "flow": {
@@ -217,42 +217,42 @@
         {
           "source": "Europe",
           "target": "Europe",
-          "value": 6807
+          "value": 6860
         },
         {
           "source": "North America",
           "target": "North America",
-          "value": 4675
+          "value": 4679
         },
         {
           "source": "Asia",
           "target": "Asia",
-          "value": 4474
+          "value": 4501
         },
         {
           "source": "Oceania",
           "target": "Oceania",
-          "value": 758
+          "value": 760
         },
         {
           "source": "Asia",
           "target": "North America",
-          "value": 698
+          "value": 700
         },
         {
           "source": "North America",
           "target": "Europe",
-          "value": 658
+          "value": 660
         },
         {
           "source": "South America",
           "target": "North America",
-          "value": 614
+          "value": 616
         },
         {
           "source": "Europe",
           "target": "North America",
-          "value": 593
+          "value": 592
         },
         {
           "source": "Asia",
@@ -267,7 +267,7 @@
         {
           "source": "North America",
           "target": "Unresolved",
-          "value": 495
+          "value": 503
         },
         {
           "source": "Africa",
@@ -277,7 +277,7 @@
         {
           "source": "Europe",
           "target": "Unresolved",
-          "value": 328
+          "value": 326
         },
         {
           "source": "South America",
@@ -297,7 +297,7 @@
         {
           "source": "South America",
           "target": "South America",
-          "value": 236
+          "value": 238
         },
         {
           "source": "Oceania",
@@ -317,7 +317,7 @@
         {
           "source": "Unknown",
           "target": "Europe",
-          "value": 168
+          "value": 171
         },
         {
           "source": "South America",
@@ -327,7 +327,7 @@
         {
           "source": "Africa",
           "target": "Asia",
-          "value": 95
+          "value": 96
         },
         {
           "source": "South America",
@@ -347,7 +347,7 @@
         {
           "source": "Oceania",
           "target": "Asia",
-          "value": 77
+          "value": 76
         },
         {
           "source": "Africa",
@@ -371,12 +371,12 @@
         },
         {
           "source": "Antarctica",
-          "target": "North America",
-          "value": 25
+          "target": "Asia",
+          "value": 27
         },
         {
           "source": "Antarctica",
-          "target": "Asia",
+          "target": "North America",
           "value": 25
         },
         {
@@ -430,13 +430,13 @@
           "value": 11
         },
         {
-          "source": "Europe",
-          "target": "Africa",
-          "value": 11
-        },
-        {
           "source": "Antarctica",
           "target": "Unresolved",
+          "value": 10
+        },
+        {
+          "source": "Europe",
+          "target": "Africa",
           "value": 10
         },
         {
@@ -487,44 +487,44 @@
         {
           "taxid": "50557",
           "name": "Insecta",
-          "species": 6133,
-          "fullFlow": 5772
+          "species": 6169,
+          "fullFlow": 5809
         },
         {
           "taxid": "3398",
           "name": "Magnoliopsida",
-          "species": 3213,
-          "fullFlow": 2959
+          "species": 3225,
+          "fullFlow": 2971
         },
         {
           "taxid": "186623",
           "name": "Actinopteri",
-          "species": 1562,
-          "fullFlow": 1449
+          "species": 1571,
+          "fullFlow": 1457
         },
         {
           "taxid": "147550",
           "name": "Sordariomycetes",
-          "species": 1548,
-          "fullFlow": 1437
+          "species": 1550,
+          "fullFlow": 1439
         },
         {
           "taxid": "8782",
           "name": "Aves",
-          "species": 1208,
-          "fullFlow": 915
+          "species": 1215,
+          "fullFlow": 922
         },
         {
           "taxid": "155619",
           "name": "Agaricomycetes",
-          "species": 972,
-          "fullFlow": 937
+          "species": 974,
+          "fullFlow": 939
         },
         {
           "taxid": "40674",
           "name": "Mammalia",
-          "species": 844,
-          "fullFlow": 761
+          "species": 852,
+          "fullFlow": 765
         },
         {
           "taxid": "3239874",
@@ -535,8 +535,8 @@
         {
           "taxid": "147545",
           "name": "Eurotiomycetes",
-          "species": 646,
-          "fullFlow": 605
+          "species": 648,
+          "fullFlow": 607
         },
         {
           "taxid": "147541",
@@ -548,18 +548,18 @@
           "taxid": "4891",
           "name": "Saccharomycetes",
           "species": 493,
-          "fullFlow": 482
+          "fullFlow": 483
         },
         {
           "taxid": "147547",
           "name": "Lecanoromycetes",
-          "species": 402,
-          "fullFlow": 400
+          "species": 404,
+          "fullFlow": 402
         }
       ],
       "other": {
-        "species": 6155,
-        "fullFlow": 5772
+        "species": 6178,
+        "fullFlow": 5792
       }
     }
   }
