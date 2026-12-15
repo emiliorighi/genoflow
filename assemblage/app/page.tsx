@@ -10,6 +10,7 @@ import {
   MapPinned,
 } from 'lucide-react'
 import { buildMapHref } from './map/types'
+import ThemeToggle from './components/ThemeToggle'
 import LandingCharts from './landing/LandingCharts'
 import type { LandingCharts as LandingChartsData } from './landing/chartTypes'
 
@@ -100,6 +101,7 @@ export default async function Page() {
           <Link href="/map" className="nav-map-link">
             Open the map <ArrowUpRight size={14} aria-hidden="true" />
           </Link>
+          <ThemeToggle />
         </div>
       </nav>
       <section className="landing-hero">

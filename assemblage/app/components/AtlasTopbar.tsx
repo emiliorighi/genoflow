@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import ThemeToggle from './ThemeToggle'
 
 export type AtlasPage = 'map' | 'rankings'
 
@@ -26,6 +27,7 @@ export default function AtlasTopbar({ current }: { current: AtlasPage }) {
           </Link>
         ))}
       </nav>
+      <ThemeToggle className="atlas-theme-toggle" />
     </header>
   )
 }

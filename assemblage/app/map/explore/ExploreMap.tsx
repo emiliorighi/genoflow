@@ -9,6 +9,8 @@ import type { PickingInfo } from '@deck.gl/core'
 import { CircleHelp, LoaderCircle, RotateCw } from 'lucide-react'
 import InferredChip from '../InferredChip'
 import ConflictChip from '../ConflictChip'
+import { useTheme } from '../../components/theme'
+import { MAP_PALETTES, type MapPalette } from './mapPalette'
 import { Button } from '@/components/ui/button'
 import {
   Popover,
@@ -127,24 +129,6 @@ const INITIAL_VIEW_STATE = {
   bearing: 0,
 }
 
-const AMBER: [number, number, number, number] = [216, 154, 104, 210]
-const AMBER_HOT: [number, number, number, number] = [242, 192, 150, 255]
-const BLUE: [number, number, number, number] = [124, 165, 194, 210]
-const BLUE_HOT: [number, number, number, number] = [181, 212, 228, 255]
-const GREEN: [number, number, number, number] = [127, 171, 142, 210]
-const GREEN_HOT: [number, number, number, number] = [168, 204, 178, 255]
-const ARC_SOURCE_DEFAULT: [number, number, number, number] = [216, 154, 104, 90]
-const ARC_SOURCE_CENTROID: [number, number, number, number] = [127, 171, 142, 90]
-const ARC_TARGET_DEFAULT: [number, number, number, number] = [124, 165, 194, 90]
-const LAND_FILL: [number, number, number, number] = [20, 31, 36, 255]
-const LAND_LINE: [number, number, number, number] = [41, 58, 65, 255]
-const HIGHLIGHT_FILL: [number, number, number, number] = [216, 154, 104, 70]
-const HIGHLIGHT_LINE: [number, number, number, number] = [242, 192, 150, 220]
-const COLLECTION_LINE: [number, number, number, number] = [242, 192, 150, 255]
-const CENTROID_LINE: [number, number, number, number] = [168, 204, 178, 255]
-const INSTITUTE_LINE: [number, number, number, number] = [181, 212, 228, 255]
-const COLLECTION_HOT_STROKE: [number, number, number, number] = [255, 230, 200, 255]
-const CENTROID_HOT_STROKE: [number, number, number, number] = [210, 235, 215, 255]
 
 const NO_DEPTH = { depthCompare: 'always', depthWriteEnabled: false } as const
 const BASEMAP_DEPTH = { depthCompare: 'always', depthWriteEnabled: false } as const
@@ -162,32 +146,32 @@ function withAlpha(
 
 type CollectionMark = RegionFlow & { used_centroid: boolean }
 
-function collectionFill(row: CollectionMark): [number, number, number, number] {
-  return row.used_centroid ? GREEN : AMBER
+function collectionFill(P: MapPalette, row: CollectionMark): [number, number, number, number] {
+  return row.used_centroid ? P.GREEN : P.AMBER
 }
 
-function collectionLine(row: CollectionMark): [number, number, number, number] {
-  return row.used_centroid ? CENTROID_LINE : COLLECTION_LINE
+function collectionLine(P: MapPalette, row: CollectionMark): [number, number, number, number] {
+  return row.used_centroid ? P.CENTROID_LINE : P.COLLECTION_LINE
 }
 
-function collectionHotFill(row: CollectionMark): [number, number, number, number] {
-  return row.used_centroid ? GREEN_HOT : AMBER_HOT
+function collectionHotFill(P: MapPalette, row: CollectionMark): [number, number, number, number] {
+  return row.used_centroid ? P.GREEN_HOT : P.AMBER_HOT
 }
 
-function collectionHotStroke(row: CollectionMark): [number, number, number, number] {
-  return row.used_centroid ? CENTROID_HOT_STROKE : COLLECTION_HOT_STROKE
+function collectionHotStroke(P: MapPalette, row: CollectionMark): [number, number, number, number] {
+  return row.used_centroid ? P.CENTROID_HOT_STROKE : P.COLLECTION_HOT_STROKE
 }
 
 function canDrawInstitute(row: RegionFlow & { has_institute_coordinates: boolean }): boolean {
   return row.has_institute_coordinates && hasInstituteGeography(row)
 }
 
-function arcSourceDefault(usedCentroid: boolean): [number, number, number, number] {
-  return usedCentroid ? ARC_SOURCE_CENTROID : ARC_SOURCE_DEFAULT
+function arcSourceDefault(P: MapPalette, usedCentroid: boolean): [number, number, number, number] {
+  return usedCentroid ? P.ARC_SOURCE_CENTROID : P.ARC_SOURCE_DEFAULT
 }
 
-function arcSourceHot(usedCentroid: boolean): [number, number, number, number] {
-  return usedCentroid ? GREEN_HOT : AMBER_HOT
+function arcSourceHot(P: MapPalette, usedCentroid: boolean): [number, number, number, number] {
+  return usedCentroid ? P.GREEN_HOT : P.AMBER_HOT
 }
 
 type PlottedFlow = RegionFlow & {
@@ -496,19 +480,22 @@ export default function ExploreMap({
     setPointer((prev) => (prev == null ? prev : null))
   }, [])
 
+  const [theme] = useTheme()
+  const P = MAP_PALETTES[theme]
+
   const deckLayers = useMemo(() => {
     const built = []
 
     if (world) {
       built.push(
         new GeoJsonLayer({
-          id: 'world-outline',
+          id: `world-outline-${theme}`,
           data: world as unknown as GeoJsonLayerProps['data'],
           stroked: true,
           filled: true,
           pickable: false,
-          getFillColor: LAND_FILL,
-          getLineColor: LAND_LINE,
+          getFillColor: P.LAND_FILL,
+          getLineColor: P.LAND_LINE,
           lineWidthMinPixels: 1,
           parameters: BASEMAP_DEPTH,
         }),
@@ -523,13 +510,13 @@ export default function ExploreMap({
         'none'
       built.push(
         new GeoJsonLayer({
-          id: `highlight-area-${highlightKey}`,
+          id: `highlight-area-${highlightKey}-${theme}`,
           data: highlightFeatures as unknown as GeoJsonLayerProps['data'],
           stroked: true,
           filled: true,
           pickable: false,
-          getFillColor: HIGHLIGHT_FILL,
-          getLineColor: HIGHLIGHT_LINE,
+          getFillColor: P.HIGHLIGHT_FILL,
+          getLineColor: P.HIGHLIGHT_LINE,
           lineWidthMinPixels: 1.5,
           parameters: BASEMAP_DEPTH,
         }),
@@ -539,21 +526,21 @@ export default function ExploreMap({
     if (layers.flow) {
       built.push(
         new ArcLayer<PlottedFlow>({
-          id: 'explore-flow-arcs',
+          id: `explore-flow-arcs-${theme}`,
           data: baseWithInstitute,
           pickable: true,
           getSourcePosition: (d) => [d.plot_lon, d.plot_lat],
           getTargetPosition: (d) => [d.institute_lon as number, d.institute_lat as number],
           getSourceColor: (d) => {
-            const source = arcSourceDefault(d.used_centroid)
+            const source = arcSourceDefault(P, d.used_centroid)
             return dimOthers && !flowIsFocused(d)
               ? withAlpha(source, focusDimAlpha)
               : source
           },
           getTargetColor: (d) =>
             dimOthers && !flowIsFocused(d)
-              ? withAlpha(ARC_TARGET_DEFAULT, focusDimAlpha)
-              : ARC_TARGET_DEFAULT,
+              ? withAlpha(P.ARC_TARGET_DEFAULT, focusDimAlpha)
+              : P.ARC_TARGET_DEFAULT,
           getWidth: 1.2,
           widthMinPixels: 1,
           greatCircle: true,
@@ -577,7 +564,7 @@ export default function ExploreMap({
     if (layers.collection) {
       built.push(
         new ScatterplotLayer<PlottedFlow>({
-          id: 'explore-collection-points',
+          id: `explore-collection-points-${theme}`,
           data: basePlotted,
           pickable: true,
           radiusUnits: 'pixels',
@@ -586,13 +573,13 @@ export default function ExploreMap({
           getPosition: (d) => [d.plot_lon, d.plot_lat],
           getRadius: (d) => (d.used_centroid ? 4 : 3),
           getFillColor: (d) => {
-            const fill = collectionFill(d)
+            const fill = collectionFill(P, d)
             return dimOthers && !flowIsFocused(d)
               ? withAlpha(fill, focusDimAlpha)
               : fill
           },
           getLineColor: (d) => {
-            const line = collectionLine(d)
+            const line = collectionLine(P, d)
             return dimOthers && !flowIsFocused(d)
               ? withAlpha(line, focusDimAlpha)
               : line
@@ -624,7 +611,7 @@ export default function ExploreMap({
     if (layers.submitter) {
       built.push(
         new ScatterplotLayer<PlottedFlow>({
-          id: 'explore-institute-points',
+          id: `explore-institute-points-${theme}`,
           data: baseWithInstitute,
           pickable: true,
           radiusUnits: 'pixels',
@@ -634,12 +621,12 @@ export default function ExploreMap({
           getRadius: 3,
           getFillColor: (d) =>
             dimOthers && !flowIsFocused(d)
-              ? withAlpha(BLUE, focusDimAlpha)
-              : BLUE,
+              ? withAlpha(P.BLUE, focusDimAlpha)
+              : P.BLUE,
           getLineColor: (d) =>
             dimOthers && !flowIsFocused(d)
-              ? withAlpha(INSTITUTE_LINE, focusDimAlpha)
-              : INSTITUTE_LINE,
+              ? withAlpha(P.INSTITUTE_LINE, focusDimAlpha)
+              : P.INSTITUTE_LINE,
           lineWidthMinPixels: 1,
           stroked: true,
           parameters: NO_DEPTH,
@@ -657,13 +644,13 @@ export default function ExploreMap({
     if (hasSelection && selectedWithInstitute.length && layers.flow) {
       built.push(
         new ArcLayer<PlottedFlow>({
-          id: 'explore-selected-arcs',
+          id: `explore-selected-arcs-${theme}`,
           data: selectedWithInstitute,
           pickable: true,
           getSourcePosition: (d) => [d.plot_lon, d.plot_lat],
           getTargetPosition: (d) => [d.institute_lon as number, d.institute_lat as number],
-          getSourceColor: (d) => arcSourceHot(d.used_centroid),
-          getTargetColor: BLUE_HOT,
+          getSourceColor: (d) => arcSourceHot(P, d.used_centroid),
+          getTargetColor: P.BLUE_HOT,
           getWidth: 2.4,
           widthMinPixels: 2,
           greatCircle: true,
@@ -681,7 +668,7 @@ export default function ExploreMap({
     if (hasSelection && selectedFlows.length && layers.collection) {
       built.push(
         new ScatterplotLayer<PlottedFlow>({
-          id: 'explore-selected-collection',
+          id: `explore-selected-collection-${theme}`,
           data: selectedFlows,
           pickable: true,
           radiusUnits: 'pixels',
@@ -689,8 +676,8 @@ export default function ExploreMap({
           radiusMaxPixels: 10,
           getPosition: (d) => [d.plot_lon, d.plot_lat],
           getRadius: 5,
-          getFillColor: (d) => collectionHotFill(d),
-          getLineColor: (d) => collectionHotStroke(d),
+          getFillColor: (d) => collectionHotFill(P, d),
+          getLineColor: (d) => collectionHotStroke(P, d),
           lineWidthMinPixels: 1.5,
           stroked: true,
           parameters: NO_DEPTH,
@@ -708,7 +695,7 @@ export default function ExploreMap({
     if (hasSelection && selectedWithInstitute.length && layers.submitter) {
       built.push(
         new ScatterplotLayer<PlottedFlow>({
-          id: 'explore-selected-institutes',
+          id: `explore-selected-institutes-${theme}`,
           data: selectedWithInstitute,
           pickable: true,
           radiusUnits: 'pixels',
@@ -716,8 +703,8 @@ export default function ExploreMap({
           radiusMaxPixels: 10,
           getPosition: (d) => [d.institute_lon as number, d.institute_lat as number],
           getRadius: 5,
-          getFillColor: BLUE_HOT,
-          getLineColor: [220, 240, 250, 255],
+          getFillColor: P.BLUE_HOT,
+          getLineColor: P.INSTITUTE_HOT_STROKE,
           lineWidthMinPixels: 1.5,
           stroked: true,
           parameters: NO_DEPTH,
@@ -732,13 +719,13 @@ export default function ExploreMap({
       if (canDrawInstitute(hoveredRow) && layers.flow) {
         built.push(
           new ArcLayer<PlottedFlow>({
-            id: 'explore-hover-arc',
+            id: `explore-hover-arc-${theme}`,
             data: [hoveredRow],
             pickable: false,
             getSourcePosition: (d) => [d.plot_lon, d.plot_lat],
             getTargetPosition: (d) => [d.institute_lon as number, d.institute_lat as number],
-            getSourceColor: (d) => arcSourceHot(d.used_centroid),
-            getTargetColor: BLUE_HOT,
+            getSourceColor: (d) => arcSourceHot(P, d.used_centroid),
+            getTargetColor: P.BLUE_HOT,
             getWidth: 2.4,
             widthMinPixels: 2,
             greatCircle: true,
@@ -752,7 +739,7 @@ export default function ExploreMap({
       if (layers.collection) {
         built.push(
           new ScatterplotLayer<PlottedFlow>({
-            id: 'explore-hover-collection',
+            id: `explore-hover-collection-${theme}`,
             data: [hoveredRow],
             pickable: false,
             radiusUnits: 'pixels',
@@ -760,8 +747,8 @@ export default function ExploreMap({
             radiusMaxPixels: 10,
             getPosition: (d) => [d.plot_lon, d.plot_lat],
             getRadius: 5,
-            getFillColor: (d) => collectionHotFill(d),
-            getLineColor: (d) => collectionHotStroke(d),
+            getFillColor: (d) => collectionHotFill(P, d),
+            getLineColor: (d) => collectionHotStroke(P, d),
             lineWidthMinPixels: 1.5,
             stroked: true,
             parameters: NO_DEPTH,
@@ -775,7 +762,7 @@ export default function ExploreMap({
       if (canDrawInstitute(hoveredRow) && layers.submitter) {
         built.push(
           new ScatterplotLayer<PlottedFlow>({
-            id: 'explore-hover-institute',
+            id: `explore-hover-institute-${theme}`,
             data: [hoveredRow],
             pickable: false,
             radiusUnits: 'pixels',
@@ -783,8 +770,8 @@ export default function ExploreMap({
             radiusMaxPixels: 10,
             getPosition: (d) => [d.institute_lon as number, d.institute_lat as number],
             getRadius: 5,
-            getFillColor: BLUE_HOT,
-            getLineColor: [220, 240, 250, 255],
+            getFillColor: P.BLUE_HOT,
+            getLineColor: P.INSTITUTE_HOT_STROKE,
             lineWidthMinPixels: 1.5,
             stroked: true,
             parameters: NO_DEPTH,
@@ -795,6 +782,8 @@ export default function ExploreMap({
 
     return built
   }, [
+    theme,
+    P,
     world,
     highlightFeatures,
     activeGeo,
@@ -820,12 +809,12 @@ export default function ExploreMap({
     return {
       text: obj.properties.NAME,
       style: {
-        backgroundColor: '#0b0f12',
-        color: '#d6dad7',
+        backgroundColor: 'var(--surface-1)',
+        color: 'var(--paper)',
         fontSize: '11px',
         fontFamily: 'Arial, sans-serif',
         padding: '6px 8px',
-        border: '1px solid #222a30',
+        border: '1px solid var(--line)',
       },
     }
   }
@@ -851,7 +840,7 @@ export default function ExploreMap({
         getTooltip={getTooltip}
         onHover={onHover}
         onClick={onDeckClick}
-        style={{ position: 'absolute', inset: '0', background: '#080e11' }}
+        style={{ position: 'absolute', inset: '0', background: 'var(--map-bg)' }}
       />
       {hoveredRow && pointer && <FlowTooltip row={hoveredRow} pointer={pointer} />}
       {totalCount == null && !error && (

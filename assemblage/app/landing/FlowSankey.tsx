@@ -116,8 +116,8 @@ export default function FlowSankey({
       >
         <defs>
           <linearGradient id="sankey-grad" gradientUnits="userSpaceOnUse" x1={x1} x2={x2} y1={0} y2={0}>
-            <stop offset="0%" stopColor="var(--amber)" />
-            <stop offset="100%" stopColor="var(--blue)" />
+            <stop offset="0%" stopColor="var(--amber-fill)" />
+            <stop offset="100%" stopColor="var(--blue-fill)" />
           </linearGradient>
         </defs>
         <text x={LEFT_X + NODE_W} y={10} className="chart-axis-text sankey-col-head">
