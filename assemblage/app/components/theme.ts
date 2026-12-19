@@ -7,10 +7,10 @@ export type Theme = 'dark' | 'light'
 export const THEME_STORAGE_KEY = 'genoflow-theme'
 
 /**
- * Runs before first paint (inlined in <head>) so the saved/system theme is applied without a flash.
+ * Runs before first paint (inlined in <head>) so the saved theme (dark by default) is applied without a flash.
  * Keep in sync with readTheme()/applyTheme() below.
  */
-export const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('${THEME_STORAGE_KEY}');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='light'?'#f4f6f5':'#07090c')}catch(e){document.documentElement.dataset.theme='dark'}})();`
+export const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('${THEME_STORAGE_KEY}');if(t!=='light'&&t!=='dark'){t='dark'}document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='light'?'#f4f6f5':'#07090c')}catch(e){document.documentElement.dataset.theme='dark'}})();`
 
 function readTheme(): Theme {
   return document.documentElement.dataset.theme === 'light' ? 'light' : 'dark'
