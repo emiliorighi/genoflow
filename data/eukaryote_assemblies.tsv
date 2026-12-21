@@ -507,6 +507,7 @@ GCA_986341755.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-08-22
 GCA_986341765.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-09-01	1869396	Acompsia schmidtiellus	51.31	0.23	United Kingdom	true	true	true
 GCA_976986875.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-11-07	2560885	Acompsia subpunctella	65.6416	25.0125	Finland	true	true	true
 GCA_976986855.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-11-08	2560885	Acompsia subpunctella	65.6416	25.0125	Finland	true	true	true
+GCA_990211504.1	Scaffold	WELLCOME SANGER INSTITUTE	reference genome	2026-12-13	1869397	Acompsia tripunctella	44.948333	6.76833	Italy	true	true	true
 GCA_029890205.1	Chromosome	lanzhou university	reference genome	2023-05-01	10068	Acomys cahirinus				true	false	true
 GCA_004027535.1	Scaffold	Broad Institute		2019-01-16	10068	Acomys cahirinus				true	false	true
 GCA_030555615.1	Scaffold	University of Washington		2023-07-31	10068	Acomys cahirinus				true	false	true
@@ -1000,6 +1001,8 @@ GCA_986449185.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-08-20
 GCA_986449265.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-08-25	758719	Aethes hartmanniana	51.809245	-1.167528	United Kingdom	true	true	true
 GCA_990209430.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-11-29	2420069	Aethes kindermanniana	59.883	23.2138	Finland	true	true	true
 GCA_990209422.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-11-29	2420069	Aethes kindermanniana	59.883	23.2138	Finland	true	true	true
+GCA_990211477.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-10	2566234	Aethes kyrkii	66.3812	29.4296	Finland	true	true	true
+GCA_990211478.1	Chromosome	WELLCOME SANGER INSTITUTE		2026-12-10	2566234	Aethes kyrkii	66.3812	29.4296	Finland	true	true	true
 GCA_983203565.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-05-24	2560911	Aethes margaritana	65.0400149	24.5589739	Finland	true	true	true
 GCA_983203505.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-06-15	2560911	Aethes margaritana	65.0400149	24.5589739	Finland	true	true	true
 GCA_977112605.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-01-18	1594218	Aethes rubigana	51.83	-1.03	United Kingdom	true	true	true
@@ -1242,6 +1245,8 @@ GCA_986341845.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-08-25
 GCA_986341825.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-08-25	57912	Agrimonia eupatoria	51.4741	-0.3053	United Kingdom	true	true	true
 GCA_914767915.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2021-09-16	104476	Agriopis aurantiaria	51.772	-1.338	United Kingdom	true	true	true
 GCA_914767795.1	Contig	WELLCOME SANGER INSTITUTE		2021-09-15	104476	Agriopis aurantiaria	51.772	-1.338	United Kingdom	true	true	true
+GCA_990135484.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-10	986869	Agriopis bajaria	44.076	27.652	Romania	true	true	true
+GCA_990135485.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-12-10	986869	Agriopis bajaria	44.076	27.652	Romania	true	true	true
 GCA_949125355.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2023-03-10	934821	Agriopis leucophaearia	51.783	-1.317	United Kingdom	true	true	true
 GCA_949125385.1	Contig	WELLCOME SANGER INSTITUTE		2023-04-08	934821	Agriopis leucophaearia	51.783	-1.317	United Kingdom	true	true	true
 GCA_932305915.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2022-03-11	190331	Agriopis marginaria	51.63	-0.74	United Kingdom	true	true	true
@@ -1468,7 +1473,7 @@ GCA_987193655.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-09-09	36245	Alcedo atth
 GCA_033439865.1	Scaffold	IRIDIAN GENOMES	reference genome	2023-11-08	325338	Alcedo quadribrachys				true	false	true
 GCA_033439885.1	Scaffold	IRIDIAN GENOMES	reference genome	2023-11-08	390728	Alcedo semitorquata				true	false	true
 GCA_006408545.1	Scaffold	Northwestern Polytechnical University	reference genome	2019-06-24	59517	Alcelaphus buselaphus				true	false	true
-GCA_059051365.1	Scaffold	Canada's national platform for genome sequencing and analysis	reference genome	2026-07-07	9852	Alces alces			Canada	true	false	true
+GCA_059051365.1	Scaffold	Canada's national platform for genome sequencing and analysis		2026-07-07	9852	Alces alces			Canada	true	false	true
 GCA_007570765.1	Scaffold	Canada's Genomic Enterprise		2019-07-12	9852	Alces alces				true	false	true
 GCA_015832495.2	Scaffold	Swedish Museum of Natural History		2023-05-22	9852	Alces alces				true	false	true
 GCA_059051325.1	Scaffold	Canada's national platform for genome sequencing and analysis		2026-07-07	9852	Alces alces			Canada	true	false	true
@@ -2781,6 +2786,8 @@ GCA_975259165.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-10-07
 GCA_975259125.1	Chromosome	WELLCOME SANGER INSTITUTE		2025-10-08	1100911	Ancylis laetana	60.9929	24.0338	Finland	true	true	true
 GCA_986419215.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-08-24	909812	Ancylis mitterbacheriana	51.8	-1.12	United Kingdom	true	true	true
 GCA_986419225.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-08-25	909812	Ancylis mitterbacheriana	51.8	-1.12	United Kingdom	true	true	true
+GCA_990211789.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-12	2560957	Ancylis paludana	47.8942	16.8642	Austria	true	true	true
+GCA_990211765.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-12-13	2560957	Ancylis paludana	47.8942	16.8642	Austria	true	true	true
 GCA_976986415.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-10-14	942940	Ancylis tineana	60.9929	24.0338	Finland	true	true	true
 GCA_976986345.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-10-26	942940	Ancylis tineana	60.9929	24.0338	Finland	true	true	true
 GCA_977019785.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-11-07	1391524	Ancylis unculana	51.51	-1.11	United Kingdom	true	true	true
@@ -3489,6 +3496,8 @@ GCA_965234015.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-04-06
 GCA_965234145.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-04-04	987881	Apamea lithoxylaea	51.772	-1.338	United Kingdom	true	true	true
 GCA_911387795.2	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2022-02-13	875885	Apamea monoglypha	51.772	-1.338	United Kingdom	true	true	true
 GCA_911387735.2	Contig	WELLCOME SANGER INSTITUTE		2022-02-13	875885	Apamea monoglypha	51.772	-1.338	United Kingdom	true	true	true
+GCA_990211777.1	Scaffold	WELLCOME SANGER INSTITUTE	reference genome	2026-12-13	987883	Apamea platinea	46.6712775	10.5172644	Italy	true	true	true
+GCA_990211783.1	Chromosome	WELLCOME SANGER INSTITUTE		2026-12-13	987883	Apamea platinea	46.6712775	10.5172644	Italy	true	true	true
 GCA_983533295.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-06-04	987886	Apamea scolopacina	51.769	-1.329	United Kingdom	true	true	true
 GCA_983538375.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-06-15	987886	Apamea scolopacina	51.769	-1.329	United Kingdom	true	true	true
 GCA_945859715.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2022-07-22	689061	Apamea sordens	51.774	-1.324	United Kingdom	true	true	true
@@ -3842,6 +3851,7 @@ GCA_964211875.1	Scaffold	WELLCOME SANGER INSTITUTE		2024-07-31	207148	Aphodius f
 GCA_963971325.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2024-03-04	207157	Aphodius granarius	51.783	-1.318	United Kingdom	true	true	true
 GCA_963971265.1	Scaffold	WELLCOME SANGER INSTITUTE		2024-03-04	207157	Aphodius granarius	51.783	-1.318	United Kingdom	true	true	true
 GCA_032191705.1	Contig	Northern Arizona University	reference genome	2023-09-29	225233	Aphodius immundus			Italy	true	false	true
+GCA_990210554.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-07	207199	Aphodius pusillus	50.57	-3.91	United Kingdom	true	true	true
 GCA_990210557.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-12-06	207199	Aphodius pusillus	50.57	-3.91	United Kingdom	true	true	true
 GCA_963966075.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2024-02-12	207213	Aphodius sticticus	52.042	-1.696	United Kingdom	true	true	true
 GCA_963966085.1	Scaffold	WELLCOME SANGER INSTITUTE		2024-02-11	207213	Aphodius sticticus	52.042	-1.696	United Kingdom	true	true	true
@@ -4112,6 +4122,8 @@ GCA_028564705.1	Scaffold	MNCN-CSIC	reference genome	2023-02-08	3363530	Apricapha
 GCA_988287545.1	Contig	Minderoo OceanOmics Centre at UWA	reference genome	2026-09-22	396781	Aprion virescens				true	false	true
 GCA_976954445.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-10-08	2566302	Aproaerema cinctella	62.1403	30.0587	Finland	true	true	true
 GCA_976954405.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-10-26	2566302	Aproaerema cinctella	62.1403	30.0587	Finland	true	true	true
+GCA_990211499.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-13	2566307	Aproaerema sangiella	60.4126	22.2709	Finland	true	true	true
+GCA_990211492.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-12-13	2566307	Aproaerema sangiella	60.4126	22.2709	Finland	true	true	true
 GCA_949987775.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2023-05-03	2566309	Aproaerema taeniolella	51.772	-1.338	United Kingdom	true	true	true
 GCA_950005065.1	Scaffold	WELLCOME SANGER INSTITUTE		2023-04-29	2566309	Aproaerema taeniolella	51.772	-1.338	United Kingdom	true	true	true
 GCA_984657855.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-06-22	2727444	Aproaerema vinella	50.71	-1.41	United Kingdom	true	true	true
@@ -4667,6 +4679,8 @@ GCA_977880165.1	Chromosome	max planck institute for biology tuebingen		2025-12-0
 GCA_977932615.1	Complete Genome	Forschungszentrum Juelich GmbH		2026-10-16	3702	Arabidopsis thaliana			Germany	true	false	true
 GCA_977934835.1	Complete Genome	Forschungszentrum Juelich GmbH		2026-10-16	3702	Arabidopsis thaliana			Germany	true	false	true
 GCA_978657495.1	Complete Genome	The Arabidopsis Thaliana Resource		2026-02-10	3702	Arabidopsis thaliana			Poland	true	false	true
+GCA_981082055.1	Contig	GREGOR MENDEL INSTITUTE		2026-12-03	3702	Arabidopsis thaliana			United Kingdom	true	false	true
+GCA_981082065.1	Contig	GREGOR MENDEL INSTITUTE		2026-12-03	3702	Arabidopsis thaliana			United Kingdom	true	false	true
 GCA_984796275.1	Scaffold	Ludwid Maximilians University of Munich		2026-09-17	3702	Arabidopsis thaliana			Germany	true	false	true
 GCA_984796285.1	Scaffold	Ludwid Maximilians University of Munich		2026-09-17	3702	Arabidopsis thaliana			Germany	true	false	true
 GCA_984796305.1	Scaffold	Ludwid Maximilians University of Munich		2026-09-17	3702	Arabidopsis thaliana			Germany	true	false	true
@@ -5107,6 +5121,7 @@ GCA_002307695.1	Scaffold	DOE Joint Genome Institute		2017-09-18	47427	Armillaria
 GCA_012064365.1	Contig	Yunnan Minzu University		2020-04-06	47427	Armillaria gallica	27	103	China	true	true	true
 GCA_026212265.1	Scaffold	Kunming University of Science and Technology		2022-11-16	47427	Armillaria gallica			China	true	false	true
 GCA_038088205.1	Contig	Sunchon National University		2024-04-12	47427	Armillaria gallica				true	false	true
+GCA_062122856.1	Contig	China Three Gorges University		2026-12-11	47427	Armillaria gallica	30.2	110.67	China	true	true	true
 GCA_030435615.1	Contig	DOE Joint Genome Institute	reference genome	2023-07-11	153913	Armillaria luteobubalina				true	false	true
 GCA_030407055.1	Contig	DOE Joint Genome Institute	reference genome	2023-07-05	47429	Armillaria mellea				true	false	true
 GCA_052426525.1	Contig	Colorado State University	reference genome	2025-09-03	1806960	Armillaria mexicana	18.926361	-99.811944	Mexico	true	true	true
@@ -7129,7 +7144,7 @@ GCA_001890725.1	Scaffold	DOE Joint Genome Institute	reference genome	2016-12-08	
 GCA_019976475.1	Contig	Aalborg university	reference genome	2021-09-14	357447	Aspergillus westerdijkiae				true	false	true
 GCA_001307345.1	Scaffold	Nanyang Technological University		2015-10-06	357447	Aspergillus westerdijkiae			South Africa	true	false	true
 GCA_026259865.1	Scaffold	Institute of Food Science and Technology, CAAS		2022-11-21	357447	Aspergillus westerdijkiae			China	true	false	true
-GCA_062114555.1	Chromosome	Masaryk University	reference genome	2026-12-08	457778	Asperuginoides axillaris				true	false	true
+GCA_062114555.1	Chromosome	Masaryk University	reference genome	2026-12-08	457778	Asperuginoides axillaris			Iran	true	false	true
 GCA_964257315.1	Scaffold	Spribille Lab	reference genome	2024-09-21	471837	Aspicilia laevata	34.47731	-86.0583	USA	true	true	true
 GCA_963576565.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2023-11-03	877730	Aspidapion aeneum	52.16	1.6	United Kingdom	true	true	true
 GCA_963576425.1	Scaffold	WELLCOME SANGER INSTITUTE		2023-11-04	877730	Aspidapion aeneum	52.16	1.6	United Kingdom	true	true	true
@@ -7220,6 +7235,7 @@ GCA_022453515.1	Contig	DOE Joint Genome Institute	reference genome	2022-03-03	74
 GCA_963971285.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2024-03-04	55651	Astropecten irregularis	50.247	-4.22505	United Kingdom	true	true	true
 GCA_963971295.1	Scaffold	WELLCOME SANGER INSTITUTE		2024-03-04	55651	Astropecten irregularis	50.247	-4.22505	United Kingdom	true	true	true
 GCA_982266855.1	Chromosome	Genoscope	reference genome	2026-03-14	60560	Astropecten polyacanthus	-22.39938	166.42226	Pacific Ocean	true	true	true
+GCA_990135659.1	Chromosome	Genoscope	reference genome	2026-12-10	941138	Astrophyton muricatum	15.88054983	-61.56765	Atlantic Ocean	true	true	true
 GCA_964277075.1	Chromosome	Genoscope CEA	reference genome	2024-10-18	691888	Astrospartus mediterraneus			Mediterranean Sea	true	false	true
 GCA_021030915.1	Scaffold	Field Museum of Natural History	reference genome	2021-12-03	1808323	Astrothelium macrocarpum			Thailand	true	false	true
 GCA_021030935.1	Contig	Field Museum of Natural History	reference genome	2021-12-03	2820137	Astrothelium subdiscretum			Thailand	true	false	true
@@ -7333,6 +7349,7 @@ GCA_050084355.1	Chromosome	BGI Research	reference genome	2025-05-01	37310	Atrich
 GCA_982525225.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-04-25	38592	Atrichum undulatum	55.96577778	-3.21125	United Kingdom	true	true	true
 GCA_982525175.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-04-19	38592	Atrichum undulatum	55.96577778	-3.21125	United Kingdom	true	true	true
 GCA_046579625.1	Chromosome	capital normal university	reference genome	2025-01-10	2695169	Atrijuglans aristata	36.535	117.446	China	true	true	true
+GCA_990211469.1	Scaffold	Genoscope	reference genome	2026-12-10	192015	Atrina fragilis	49.0873	-7.3927	Atlantic Ocean	true	true	true
 GCA_030159075.1	Contig	Fisheries Resources Institute Japan Fisheries Research and Education Agency	reference genome	2023-02-20	366651	Atrina japonica			Japan	true	false	true
 GCA_045489415.1	Chromosome	Yellow Sea Fisheries Research Institute, Chinese Academy of Fishery Sciences	reference genome	2024-11-29	49198	Atrina pectinata			China	true	false	true
 GCA_977927275.1	Chromosome	Genoscope	reference genome	2026-01-29	926810	Atrina seminuda	15.83623	-61.61392	Atlantic Ocean	true	true	true
@@ -8204,17 +8221,17 @@ GCA_000697375.1	Contig	IGS		2014-06-02	1357683	Basidiobolus meristosporus B9252	
 GCA_002104905.1	Contig	DOE Joint Genome Institute	reference genome	2017-04-20	1314790	Basidiobolus meristosporus CBS 931.73				false	false	true
 GCA_040143965.1	Contig	University of California, Riverside	reference genome	2024-06-12	34480	Basidiobolus ranarum				true	false	true
 GCA_059548135.1	Scaffold	Clark University		2026-07-20	3395435	Basidiobolus sp. ARSEF 270	39.00205883	-77.10444	USA	false	true	true
-GCA_062120618.1	Scaffold	Clark University		2026-12-09	3395436	Basidiobolus sp. ARSEF 9887				false	false	true
-GCA_062120619.1	Scaffold	Clark University		2026-12-09	3395437	Basidiobolus sp. ARSEF 9890				false	false	true
+GCA_062120618.1	Scaffold	Clark University		2026-12-09	3395436	Basidiobolus sp. ARSEF 9887			Switzerland	false	false	true
+GCA_062120619.1	Scaffold	Clark University		2026-12-09	3395437	Basidiobolus sp. ARSEF 9890			Malaysia	false	false	true
 GCA_059548115.1	Scaffold	Clark University		2026-07-20	3395438	Basidiobolus sp. ARSEF 9891			Malaysia	false	false	true
-GCA_062120617.1	Scaffold	Clark University		2026-12-09	3395439	Basidiobolus sp. ARSEF 9892				false	false	true
+GCA_062120617.1	Scaffold	Clark University		2026-12-09	3395439	Basidiobolus sp. ARSEF 9892			Malaysia	false	false	true
 GCA_059548095.1	Scaffold	Clark University		2026-07-20	3395440	Basidiobolus sp. ARSEF 9894			United Kingdom	false	false	true
-GCA_062120616.1	Scaffold	Clark University		2026-12-09	3395441	Basidiobolus sp. ARSEF 9898				false	false	true
+GCA_062120616.1	Scaffold	Clark University		2026-12-09	3395441	Basidiobolus sp. ARSEF 9898			United Kingdom	false	false	true
 GCA_059548075.1	Scaffold	Clark University		2026-07-20	3395442	Basidiobolus sp. ARSEF 9899			United Kingdom	false	false	true
 GCA_059548055.1	Scaffold	Clark University		2026-07-20	3395443	Basidiobolus sp. ARSEF 9900			Italy	false	false	true
 GCA_059548035.1	Scaffold	Clark University		2026-07-20	3395444	Basidiobolus sp. ARSEF 9901			Italy	false	false	true
 GCA_059548015.1	Scaffold	Clark University		2026-07-20	3395445	Basidiobolus sp. ARSEF 9903			United Kingdom	false	false	true
-GCA_062120615.1	Scaffold	Clark University		2026-12-09	3395446	Basidiobolus sp. ARSEF 9904				false	false	true
+GCA_062120615.1	Scaffold	Clark University		2026-12-09	3395446	Basidiobolus sp. ARSEF 9904			United Kingdom	false	false	true
 GCA_059547955.1	Scaffold	Clark University		2026-07-20	3395447	Basidiobolus sp. ARSEF 9908			United Kingdom	false	false	true
 GCA_059547975.1	Scaffold	Clark University		2026-07-20	3395448	Basidiobolus sp. ARSEF 9909			United Kingdom	false	false	true
 GCA_059547995.1	Scaffold	Clark University		2026-07-20	3395449	Basidiobolus sp. ARSEF 9912			United Kingdom	false	false	true
@@ -8879,7 +8896,9 @@ GCA_015107975.1	Scaffold	"""CICHLID~X"""		2020-10-29	299336	Benthochromis melano
 GCA_015111075.1	Scaffold	"""CICHLID~X"""		2020-10-29	2591266	Benthochromis sp. 'horii mahale' AB-2019				false	false	true
 GCA_015111415.1	Scaffold	"""CICHLID~X"""	reference genome	2020-10-29	158760	Benthochromis tricoti				true	false	true
 GCA_015102395.1	Scaffold	"""CICHLID~X"""		2020-10-29	158760	Benthochromis tricoti				true	false	true
-GCA_900323375.1	Scaffold	CEES	reference genome	2018-03-26	125796	Benthosema glaciale				true	false	true
+GCA_990211875.1	Chromosome	ELIXIR Norway	reference genome	2026-12-13	125796	Benthosema glaciale	63.717229	9.875115	Norway	true	true	true
+GCA_900323375.1	Scaffold	CEES		2018-03-26	125796	Benthosema glaciale				true	false	true
+GCA_990211885.1	Chromosome	ELIXIR Norway		2026-12-13	125796	Benthosema glaciale	63.717229	9.875115	Norway	true	true	true
 GCA_039105355.1	Chromosome	Xiamen University	reference genome	2024-05-09	1069390	Benthosema pterotum			China	true	false	true
 GCA_965233575.2	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-04-27	203270	Berberis aquifolium	51.4395	-0.3222	United Kingdom	true	true	true
 GCA_965233435.2	Chromosome	WELLCOME SANGER INSTITUTE		2026-04-24	203270	Berberis aquifolium	51.4395	-0.3222	United Kingdom	true	true	true
@@ -10026,7 +10045,8 @@ GCA_964602615.1	Chromosome	Lyukang		2025-03-04	7091	Bombyx mori			China	true	fal
 GCA_964603135.1	Chromosome	Lyukang		2025-03-03	7091	Bombyx mori			China	true	false	true
 GCA_040357525.1	Scaffold	Uppsala University	reference genome	2024-06-27	126728	Bonamia ostreae	51.78374	0.896549	United Kingdom	true	true	true
 GCA_004802705.1	Scaffold	IHI Zittau / TU Dresden	reference genome	2019-04-22	1095465	Bondarzewia mesenterica	49.097078	13.246099	Germany	true	true	true
-GCA_059056215.1	Scaffold	North Carolina State University	reference genome	2026-07-07	47118	Bonellia viridis	26.09	127.71	Japan	true	true	true
+GCA_990211826.1	Chromosome	Genoscope	reference genome	2026-12-13	47118	Bonellia viridis	43.20885	5.4093	Mediterranean Sea	true	true	true
+GCA_059056215.1	Scaffold	North Carolina State University		2026-07-07	47118	Bonellia viridis	26.09	127.71	Japan	true	true	true
 GCA_036346245.1	Chromosome	Kunming Institute of Botany, CAS	reference genome	2024-02-02	338503	Bonia amplexicaulis			China	true	false	true
 GCA_032355485.1	Scaffold	Iridian Genomes	reference genome	2023-10-04	2991670	Bonnemaisonia californica			USA	true	false	true
 GCA_027604185.1	Contig	University of Michigan	reference genome	2023-01-09	261099	Boothiomyces macroporosus			Australia	true	false	true
@@ -11276,9 +11296,9 @@ GCA_056523445.1	Scaffold	Iridian Genomes	reference genome	2026-04-01	1288050	Bul
 GCA_964256735.1	Scaffold	Spribille Lab	reference genome	2024-09-21	1777931	Bulbothrix scortella	34.3736	-85.6922	USA	true	true	true
 GCA_059794265.1	Scaffold	Universidad Complutense de Madrid	reference genome	2026-08-04	856313	Bulbothrix sensibilis	-1.0330556	38.3166667	Kenya	true	true	true
 GCA_059794315.1	Scaffold	Universidad Complutense de Madrid		2026-08-04	3158626	Bulbothrix sp. DP-2024a	-0.0236	37.9062	Kenya	false	true	true
-GCA_062112802.1	Chromosome	National Institute of Parasitic Diseases, Chinese Center for Disease Control and Prevention (Chinese	reference genome	2026-12-07	55810	Bulinus truncatus				true	false	true
+GCA_062112802.1	Chromosome	National Institute of Parasitic Diseases, Chinese Center for Disease Control and Prevention (Chinese	reference genome	2026-12-07	55810	Bulinus truncatus			Egypt	true	false	true
 GCA_021962125.1	Scaffold	The University of Melbourne		2022-02-04	55810	Bulinus truncatus				true	false	true
-GCA_062112803.1	Chromosome	National Institute of Parasitic Diseases, Chinese Center for Disease Control and Prevention (Chinese		2026-12-07	55810	Bulinus truncatus				true	false	true
+GCA_062112803.1	Chromosome	National Institute of Parasitic Diseases, Chinese Center for Disease Control and Prevention (Chinese		2026-12-07	55810	Bulinus truncatus			Egypt	true	false	true
 GCA_057383705.1	Contig	University of New Mexico	reference genome	2026-05-11	191775	Bulinus ugandae	-0.0917	34.768	Kenya	true	true	true
 GCA_051558385.1	Chromosome	Liaoning Ocean and Fisheries Science Research Institute	reference genome	2025-07-29	2510888	Bullacta caurina			China	true	false	true
 GCA_048126395.1	Chromosome	Yellow Sea Fisheries Research Institute, Chinese Academy of Fishery Sciences		2025-02-27	2510888	Bullacta caurina			China	true	false	true
@@ -12345,7 +12365,7 @@ GCA_057921655.1	Scaffold	Shaheed Zulfikar Ali Bhutto Institute of Science and Te
 GCA_058411565.1	Chromosome	University of Illinois Urbana-Champaign		2026-06-25	5476	Candida albicans				true	false	true
 GCA_058411585.1	Chromosome	University of Illinois Urbana-Champaign		2026-06-25	5476	Candida albicans				true	false	true
 GCA_060126005.1	Chromosome	Institute of Dental Sciences		2026-08-16	5476	Candida albicans			India	true	false	true
-GCA_062114570.1	Contig	Infection Innovation Consortium (iiCON)		2026-12-08	5476	Candida albicans				true	false	true
+GCA_062114570.1	Contig	Infection Innovation Consortium (iiCON)		2026-12-08	5476	Candida albicans	53.4086	-2.9691	United Kingdom	true	true	true
 GCA_937870745.1	Contig	European Bioinformatics Institute		2023-01-12	5476	Candida albicans	40.4308	-79.9598	USA	true	true	true
 GCA_000773845.1	Scaffold	Broad Institute		2014-11-10	1094981	Candida albicans 12C				false	false	true
 GCA_000775445.1	Scaffold	Broad Institute		2014-11-10	1094987	Candida albicans 19F			USA	false	false	true
@@ -12538,7 +12558,7 @@ GCA_057383675.1	Scaffold	Jiangxi Cancer Hospital		2026-05-11	5482	Candida tropic
 GCA_057383725.1	Scaffold	Jiangxi Cancer Hospital		2026-05-11	5482	Candida tropicalis	28.682	115.8579	China	true	true	true
 GCA_059696645.1	Scaffold	Biological Resource Center, National Institute of Technology and Evaluation (NBRC)		2026-01-23	5482	Candida tropicalis			Hungary	true	false	true
 GCA_060345135.1	Scaffold	Siksha O Anusandhan (Deemed to be University)		2026-08-22	5482	Candida tropicalis			India	true	false	true
-GCA_062114568.1	Contig	Infection Innovation Consortium (iiCON)		2026-12-08	5482	Candida tropicalis				true	false	true
+GCA_062114568.1	Contig	Infection Innovation Consortium (iiCON)		2026-12-08	5482	Candida tropicalis	53.4086	-2.9691	United Kingdom	true	true	true
 GCA_062120585.1	Contig	Chulalongkorn University		2026-12-09	5482	Candida tropicalis			Thailand	true	false	true
 GCA_000006335.3	Scaffold	Broad Institute	reference genome	2009-06-18	294747	Candida tropicalis MYA-3404				false	false	true
 GCA_006942135.1	Contig	HPCBio, Roy J. Carver Biotechnology Center		2019-07-12	294747	Candida tropicalis MYA-3404				false	false	true
@@ -13953,7 +13973,7 @@ GCA_062114548.1	Contig	Los Angeles County Public Health Lab microbial pathogen s
 GCA_062114549.1	Contig	Los Angeles County Public Health Lab microbial pathogen submission group		2026-12-08	498019	Candidozyma auris			USA	true	false	true
 GCA_062114552.1	Contig	Los Angeles County Public Health Lab microbial pathogen submission group		2026-12-08	498019	Candidozyma auris			USA	true	false	true
 GCA_062114553.1	Contig	Los Angeles County Public Health Lab microbial pathogen submission group		2026-12-08	498019	Candidozyma auris			USA	true	false	true
-GCA_062114569.1	Contig	Infection Innovation Consortium (iiCON)		2026-12-08	498019	Candidozyma auris				true	false	true
+GCA_062114569.1	Contig	Infection Innovation Consortium (iiCON)		2026-12-08	498019	Candidozyma auris	53.4086	-2.9691	United Kingdom	true	true	true
 GCA_062120514.1	Complete Genome	University Hospital Brno		2026-12-09	498019	Candidozyma auris	50.073658	14.41854	Czechia	true	true	true
 GCA_062120515.1	Complete Genome	University Hospital Brno		2026-12-09	498019	Candidozyma auris	50.073658	14.41854	Czechia	true	true	true
 GCA_062120517.1	Contig	Los Angeles County Public Health Lab microbial pathogen submission group		2026-12-09	498019	Candidozyma auris			USA	true	false	true
@@ -14169,7 +14189,7 @@ GCA_059341535.1	Chromosome	University of Michigan		2026-07-13	9612	Canis lupus	7
 GCA_905319845.1	Scaffold	WELLCOME SANGER INSTITUTE		2021-03-21	9612	Canis lupus	77.785278	-70.631389	Greenland	true	true	true
 GCA_905319855.2	Chromosome	WELLCOME SANGER INSTITUTE		2021-03-26	9612	Canis lupus	77.785278	-70.631389	Greenland	true	true	true
 GCA_048164845.1	Chromosome	Vertebrate Genomes Project		2025-02-27	143281	Canis lupus baileyi	38.529401	-90.559842	USA	false	true	true
-GCA_048164855.1	Chromosome	Vertebrate Genomes Project	reference genome	2025-02-27	143281	Canis lupus baileyi	38.529401	-90.559842	USA	false	true	true
+GCA_048164855.1	Chromosome	Vertebrate Genomes Project		2025-02-27	143281	Canis lupus baileyi	38.529401	-90.559842	USA	false	true	true
 GCA_003254725.2	Chromosome	James Cook University		2020-09-11	286419	Canis lupus dingo				false	false	true
 GCA_012295265.2	Chromosome	University of New South Wales		2022-05-20	286419	Canis lupus dingo				false	false	true
 GCA_000002285.4	Chromosome	Dog Genome Sequencing Consortium		2020-10-06	9615	Canis lupus familiaris				false	false	true
@@ -14207,7 +14227,7 @@ GCA_053572145.1	Chromosome	University of Michigan		2025-11-19	9615	Canis lupus f
 GCA_056151415.1	Chromosome	Texas A&M University		2026-03-19	9615	Canis lupus familiaris			USA	false	false	true
 GCA_057128235.1	Chromosome	Texas A&M University, School of Vet Med		2026-04-30	9615	Canis lupus familiaris			USA	false	false	true
 GCA_059750645.1	Chromosome	Anicom Specialty Medical Institute Inc.		2026-08-03	9615	Canis lupus familiaris			Japan	false	false	true
-GCA_062019780.2	Chromosome	National Human Genome Research Institute		2026-11-12	9615	Canis lupus familiaris			United Kingdom	false	false	true
+GCA_062019780.2	Chromosome	National Human Genome Research Institute	reference genome	2026-11-12	9615	Canis lupus familiaris			United Kingdom	false	false	true
 GCA_062019781.1	Chromosome	National Human Genome Research Institute		2026-10-05	9615	Canis lupus familiaris			United Kingdom	false	false	true
 GCA_964162815.1	Chromosome	The Waltham Centre for Pet Nutrition, Leicestershire, England		2024-06-06	9615	Canis lupus familiaris				false	false	true
 GCA_964164975.1	Chromosome	The Waltham Centre for Pet Nutrition, Leicestershire, England		2024-06-06	9615	Canis lupus familiaris				false	false	true
@@ -14770,6 +14790,8 @@ GCA_001633085.1	Scaffold	University of Georgia		2016-04-27	4222	Carthamus tincto
 GCA_964291085.1	Scaffold	Indian Biological Data Centre		2026-02-28	4222	Carthamus tinctorius	28.6448	77.216721	India	true	true	true
 GCA_963920755.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2023-12-25	1587142	Cartodere bifasciata	51.47253064	-0.18577767	United Kingdom	true	true	true
 GCA_963920745.1	Scaffold	WELLCOME SANGER INSTITUTE		2023-12-25	1587142	Cartodere bifasciata	51.47253064	-0.18577767	United Kingdom	true	true	true
+GCA_990210765.1	Scaffold	WELLCOME SANGER INSTITUTE	reference genome	2026-12-08	48032	Carum carvi	52.24667	0.09822	United Kingdom	true	true	true
+GCA_985607285.1	Contig	JULIUS KUHN-INSTITUT (JKI), FEDERAL RESEARCH CENTRE FOR CULTIVATED PLANTS		2026-11-28	48032	Carum carvi	51.79	11.14	Germany	true	true	true
 GCA_011037825.1	Scaffold	Zhejiang A&F University	reference genome	2020-02-27	139927	Carya cathayensis			China	true	false	true
 GCA_057611795.1	Chromosome	Florida Museum of Natural History	reference genome	2026-05-18	13403	Carya glabra			USA	true	false	true
 GCA_057611735.1	Chromosome	Florida Museum of Natural History		2026-05-18	13403	Carya glabra			USA	true	false	true
@@ -14827,6 +14849,7 @@ GCA_040712315.1	Chromosome	Fondazione Edmund Mach	reference genome	2024-07-15	21
 GCA_965250345.1	Contig	IPSP-CNR		2026-04-17	21020	Castanea sativa			Italy	true	false	true
 GCA_965637385.2	Scaffold	WELLCOME SANGER INSTITUTE		2026-04-04	21020	Castanea sativa	55.859237	-2.990453	United Kingdom	true	true	true
 GCA_965637475.2	Chromosome	WELLCOME SANGER INSTITUTE		2026-04-04	21020	Castanea sativa	55.859237	-2.990453	United Kingdom	true	true	true
+GCA_990135665.1	Chromosome	Sirius University of Science and Technology		2026-12-07	21020	Castanea sativa	42.854835	41.805723	Georgia	true	true	true
 GCA_032878915.1	Scaffold	South China Botanical Garden, Chinese Academy of Sciences	reference genome	2023-10-20	279180	Castanopsis chinensis			China	true	false	true
 GCA_040543015.1	Chromosome	South China Botanical Garden	reference genome	2024-07-08	425820	Castanopsis eyrei			China	true	false	true
 GCA_059703035.1	Scaffold	National Parks Board Singapore	reference genome	2026-07-30	252762	Castanopsis lucida			Singapore	true	false	true
@@ -15006,9 +15029,9 @@ GCA_000203815.1	Scaffold	Leibniz Institute for Age Research - Fritz Lipmann Inst
 GCA_041682505.1	Chromosome	Incheon National University	reference genome	2024-09-03	1226274	Cavernularia obesa			South Korea	true	false	true
 GCA_000688575.1	Scaffold	Leibniz Institute for Zoo and Wildlife research	reference genome	2014-01-21	37548	Cavia aperea				true	false	true
 GCA_000151735.1	Scaffold	The Genome Sequencing Platform, The Genome Assembly Team		2008-03-03	10141	Cavia porcellus				true	false	true
-GCA_034190915.1	Scaffold	University of Maryland	reference genome	2023-12-07	10141	Cavia porcellus			Canada	true	false	true
+GCA_034190915.1	Scaffold	University of Maryland		2023-12-07	10141	Cavia porcellus			Canada	true	false	true
 GCA_052324795.1	Contig	University of Michigan		2025-08-28	10141	Cavia porcellus			USA	true	false	true
-GCA_062101037.1	Chromosome	Texas A&M University		2026-11-27	10141	Cavia porcellus			USA	true	false	true
+GCA_062101037.1	Chromosome	Texas A&M University	reference genome	2026-11-27	10141	Cavia porcellus			USA	true	false	true
 GCA_004027695.1	Scaffold	Broad Institute	reference genome	2019-01-16	143287	Cavia tschudii				true	false	true
 GCA_050573735.1	Scaffold	Iridian Genomes	reference genome	2025-05-26	386228	Cayaponia prunifera				true	false	true
 GCA_054282285.1	Scaffold	California State University, East Bay	reference genome	2026-01-02	73659	Ceanothus foliosus var. vineatus			USA	false	false	true
@@ -16127,6 +16150,8 @@ GCA_987196555.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-09-03
 GCA_056576465.1	Scaffold	Bird 10,000 Genomes (B10K) consortium		2026-04-03	37601	Chloris chloris			Greece	true	false	true
 GCA_982556455.1	Scaffold	Center for Evolutionary Hologenomics, University of Copenhagen		2026-04-29	37601	Chloris chloris			Greece	true	false	true
 GCA_987196755.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-09-08	37601	Chloris chloris	52.3953	0.7487	United Kingdom	true	true	true
+GCA_990211900.1	Chromosome	ELIXIR Norway		2026-12-13	37601	Chloris chloris	61.226	9.04	Norway	true	true	true
+GCA_990211904.1	Chromosome	ELIXIR Norway		2026-12-13	37601	Chloris chloris	61.226	9.04	Norway	true	true	true
 GCA_031894775.1	Scaffold	Agriculture Victoria	reference genome	2023-09-25	110876	Chloris gayana			Australia	true	false	true
 GCA_058968655.1	Chromosome	Institute of Advanced Agricultural Sciences, Peking University	reference genome	2026-07-06	314391	Chloris virgata			China	true	false	true
 GCA_965788885.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-08-23	986954	Chlorissa cloraria	45.1168	26.5766	Romania	true	true	true
@@ -16342,6 +16367,8 @@ GCA_000296735.1	Scaffold	Broad Institute	reference genome	2012-09-19	185453	Chry
 GCA_004027935.1	Scaffold	Broad Institute		2019-01-16	185453	Chrysochloris asiatica				true	false	true
 GCA_002887195.1	Contig	Los Alamos National Lab	reference genome	2018-01-17	127563	Chrysochromulina parva	39.832099	-82.9931	USA	true	true	true
 GCA_001275005.1	Contig	University of Washington	reference genome	2015-08-26	1460289	Chrysochromulina tobinii	39	-105	USA	true	true	true
+GCA_990211498.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-13	2566427	Chrysocrambus craterella	44.948333	6.76833	Italy	true	true	true
+GCA_990211493.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-12-13	2566427	Chrysocrambus craterella	44.948333	6.76833	Italy	true	true	true
 GCA_028533335.1	Chromosome	DNA Zoo	reference genome	2023-02-09	68728	Chrysocyon brachyurus				true	false	true
 GCA_024262425.1	Contig	UCLA		2022-07-14	68728	Chrysocyon brachyurus			USA	true	false	true
 GCA_941860345.1	Chromosome	ROTHAMSTED RESEARCH	reference genome	2022-06-24	689277	Chrysodeixis includens			USA	true	false	true
@@ -16558,6 +16585,8 @@ GCA_045783075.1	Scaffold	Bird 10,000 Genomes (B10K) consortium		2024-12-06	12787
 GCA_963662255.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2023-12-11	127875	Cinclus cinclus	54.334784	-2.5608506	United Kingdom	true	true	true
 GCA_963662415.1	Contig	WELLCOME SANGER INSTITUTE		2023-12-07	127875	Cinclus cinclus	54.334784	-2.5608506	United Kingdom	true	true	true
 GCA_982556105.1	Scaffold	Center for Evolutionary Hologenomics, University of Copenhagen		2026-04-28	127875	Cinclus cinclus			Greece	true	false	true
+GCA_990211870.1	Chromosome	ELIXIR Norway		2026-12-13	127875	Cinclus cinclus	59.549	11.411	Norway	true	true	true
+GCA_990211888.1	Chromosome	ELIXIR Norway		2026-12-13	127875	Cinclus cinclus	59.549	11.411	Norway	true	true	true
 GCA_013399935.1	Scaffold	B10K Consortium	reference genome	2020-07-10	161649	Cinclus mexicanus	47.03	-120.94	USA	true	true	true
 GCA_062042622.1	Scaffold	Nanjing Institute of Geology and Palaeontology, Chinese Academy of Sciences	reference genome	2026-10-15	2750869	Cincticostella fusca			China	true	false	true
 GCA_027576395.1	Scaffold	Iridian Genomes	reference genome	2023-01-06	591316	Cinetodus carinatus			Papua New Guinea	true	false	true
@@ -16586,6 +16615,7 @@ GCA_009617815.2	Chromosome	Kyoto University	reference genome	2025-07-27	7719	Cio
 GCA_054131345.1	Chromosome	chinese acadamy of science	reference genome	2025-12-22	51511	Ciona savignyi			China	true	false	true
 GCA_000149265.1	Scaffold	Broad Institute		2004-02-25	51511	Ciona savignyi				true	false	true
 GCA_978045305.1	Scaffold	Chinese Academy of Sciences, Xuena Huang		2026-03-01	51511	Ciona savignyi			China	true	false	true
+GCA_990211899.1	Chromosome	Genoscope		2026-12-13	3900385	Ciona sp. A-HT8O99VYG	43.16335755	5.59997571	Mediterranean Sea	false	true	true
 GCA_050437285.1	Chromosome	Yancheng Teachers University	reference genome	2025-05-19	527796	Cipangopaludina chinensis			China	true	false	true
 GCA_976916535.1	Contig	School of Biological Sciences, Manipur International University	reference genome	2025-10-26	2883500	Cipangopaludina lecythis			India	true	false	true
 GCA_053630375.1	Scaffold	Iridian Genomes	reference genome	2025-11-24	152715	Cipura campanulata				true	false	true
@@ -17441,10 +17471,12 @@ GCA_963691665.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2023-12-11
 GCA_963691695.1	Contig	WELLCOME SANGER INSTITUTE		2023-12-11	2561093	Clepsis dumicolana	51.472615	-0.1862142	United Kingdom	true	true	true
 GCA_984589785.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-06-22	2561094	Clepsis lindebergi	62.0459	30.2597	Finland	true	true	true
 GCA_984589795.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-06-22	2561094	Clepsis lindebergi	62.0459	30.2597	Finland	true	true	true
+GCA_990210751.1	Scaffold	WELLCOME SANGER INSTITUTE	reference genome	2026-12-08	1857982	Clepsis pallidana	61.9745	21.4942	Finland	true	true	true
 GCA_965111835.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-01-18	1144648	Clepsis rurinana	43.186093	-1.357981	France	true	true	true
 GCA_965111785.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-01-23	1144648	Clepsis rurinana	43.186093	-1.357981	France	true	true	true
 GCA_976974225.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-10-10	1869585	Clepsis senecionana	61.3265	24.0957	Finland	true	true	true
 GCA_976974235.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-10-26	1869585	Clepsis senecionana	61.3265	24.0957	Finland	true	true	true
+GCA_990211479.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-10	1144650	Clepsis spectrana	65.8007	24.2787	Finland	true	true	true
 GCA_060423645.1	Scaffold	National Parks Board Singapore	reference genome	2026-08-25	2926870	Clerodendrum disparifolium			Singapore	true	false	true
 GCA_040207285.2	Chromosome	Canada's national platform for genome sequencing and analysis	reference genome	2025-02-12	537920	Clethrionomys rutilus	62	-139	Canada	true	true	true
 GCA_040207245.2	Scaffold	Canada's national platform for genome sequencing and analysis		2025-02-11	537920	Clethrionomys rutilus	62	-139	Canada	true	true	true
@@ -17615,6 +17647,7 @@ GCA_977902005.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-01-29
 GCA_977901995.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-02-01	1107588	Clubiona pallidula	51.67	-4.12	United Kingdom	true	true	true
 GCA_986269935.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-07-06	1906981	Clubiona phragmitis	53.31	-4.26	United Kingdom	true	true	true
 GCA_986270025.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-07-06	1906981	Clubiona phragmitis	53.31	-4.26	United Kingdom	true	true	true
+GCA_990211475.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-10	1107591	Clubiona trivialis	53.31	-4.26	United Kingdom	true	true	true
 GCA_900005825.1	Scaffold	MAX F. PERUTZ LABORATORIES	reference genome	2016-11-28	568069	Clunio marinus				true	false	true
 GCA_000966335.1	Scaffold	BGI		2015-03-30	7950	Clupea harengus				true	false	true
 GCA_040183275.2	Chromosome	Uppsala University	reference genome	2025-05-01	7950	Clupea harengus			Sweden	true	false	true
@@ -17752,6 +17785,7 @@ GCA_964019345.2	Scaffold	University of Cologne	reference genome	2024-06-18	12746
 GCA_963575595.1	Contig	The John Innes Centre		2024-01-29	1274662	Coccomyxa viridis			United Kingdom	true	false	true
 GCA_965649865.1	Chromosome	ELIXIR Norway	reference genome	2025-07-31	37609	Coccothraustes coccothraustes	59.774	10.82	Norway	true	true	true
 GCA_982556725.1	Scaffold	Center for Evolutionary Hologenomics, University of Copenhagen		2026-04-29	37609	Coccothraustes coccothraustes			Denmark	true	false	true
+GCA_990211895.1	Chromosome	ELIXIR Norway		2026-12-13	37609	Coccothraustes coccothraustes	59.774	10.82	Norway	true	true	true
 GCA_964257065.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2024-08-30	538890	Coccus hesperidum	51.47899101	-0.29386712	United Kingdom	true	true	true
 GCA_964256765.1	Scaffold	WELLCOME SANGER INSTITUTE		2024-08-30	538890	Coccus hesperidum	51.47899101	-0.29386712	United Kingdom	true	true	true
 GCA_982556545.1	Scaffold	Center for Evolutionary Hologenomics, University of Copenhagen	reference genome	2026-05-02	33603	Coccyzus americanus			USA	true	false	true
@@ -18024,6 +18058,8 @@ GCA_963855885.1	Chromosome	Centro Nacional de Análisis Genómico	reference geno
 GCA_976986785.1	Chromosome	WELLCOME SANGER INSTITUTE		2025-11-07	242261	Coenonympha glycerion	62.0459	30.2597	Finland	true	true	true
 GCA_976986815.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-11-08	242261	Coenonympha glycerion	62.0459	30.2597	Finland	true	true	true
 GCA_964304575.1	Chromosome	Centro Nacional de Análisis Genómico	reference genome	2024-11-06	554486	Coenonympha oedippus	45.4947	13.7785	Slovenia	true	true	true
+GCA_990211484.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-10	132697	Coenonympha tullia	53.64	-0.9	United Kingdom	true	true	true
+GCA_990211476.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-12-10	132697	Coenonympha tullia	53.64	-0.9	United Kingdom	true	true	true
 GCA_986281025.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-08-14	988098	Coenophila subrosea	61.5924	21.5331	Finland	true	true	true
 GCA_986281015.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-08-18	988098	Coenophila subrosea	61.5924	21.5331	Finland	true	true	true
 GCA_987216955.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-09-08	559643	Coenosia tigrina	51.695	-1.335	United Kingdom	true	true	true
@@ -19115,6 +19151,7 @@ GCA_914767655.1	Contig	WELLCOME SANGER INSTITUTE		2021-09-15	1226616	Coremacera 
 GCA_900092265.1	Scaffold	Cell and Developmental Biology		2017-01-02	142831	Coremiostelium polycephalum				true	false	true
 GCA_056747575.1	Chromosome	Perl River Fisheries Research Institute, Chinese Academy of Fishery Sciences	reference genome	2026-04-16	228250	Coreoperca whiteheadi			China	true	false	true
 GCA_011952105.1	Chromosome	IGB Leibniz-Institute of Freshwater Ecology and Inland Fisheries		2020-04-09	228250	Coreoperca whiteheadi			China	true	false	true
+GCA_982290625.1	Contig	Center for Biotechnology, Bielefeld University	reference genome	2026-12-02	3460	Coriaria myrtifolia			Sweden	true	false	true
 GCA_027186245.1	Chromosome	Beijing Forestry University	reference genome	2022-12-21	79760	Coriaria nepalensis			China	true	false	true
 GCA_027190085.1	Chromosome	Beijing Forestry University		2022-12-21	79760	Coriaria nepalensis			China	true	false	true
 GCA_057531905.1	Complete Genome	Yuxi Normal University	reference genome	2026-05-15	1028097	Coridius chinensis	24.35	102.53	China	true	true	true
@@ -19793,7 +19830,7 @@ GCA_986392275.1	Contig	University of Calgary		2026-09-09	210103	Cryphonectria sp
 GCA_986392635.1	Contig	University of Calgary		2026-09-09	210103	Cryphonectria sp. CRY1444	51.45	-121.39	Canada	false	true	true
 GCA_040955035.2	Scaffold	Canada's national platform for genome sequencing and analysis	reference genome	2026-03-15	1266866	Cryptacanthodes maculatus			Canada	true	false	true
 GCA_040955065.2	Scaffold	Canada's national platform for genome sequencing and analysis		2026-03-15	1266866	Cryptacanthodes maculatus			Canada	true	false	true
-GCA_062120753.1	Chromosome	University of Florida	reference genome	2026-12-09	479549	Crypticerya genistae				true	false	true
+GCA_062120753.1	Chromosome	University of Florida	reference genome	2026-12-09	479549	Crypticerya genistae			USA	true	false	true
 GCA_062094831.1	Chromosome	University of Florida	reference genome	2026-11-20	479553	Crypticerya rileyi	32.083225	-110.659279	USA	true	true	true
 GCA_977014725.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-11-07	1100962	Cryptoblabes bistriga	65.6392	24.8389	Finland	true	true	true
 GCA_977014615.1	Chromosome	WELLCOME SANGER INSTITUTE		2025-11-07	1100962	Cryptoblabes bistriga	65.6392	24.8389	Finland	true	true	true
@@ -21620,6 +21657,7 @@ GCA_061561595.1	Chromosome	Indiana University		2026-09-22	77166	Dendroctonus pon
 GCA_061561605.1	Chromosome	Indiana University		2026-09-22	77166	Dendroctonus ponderosae	43.54313055	-114.81878611	USA	true	true	true
 GCA_061561615.1	Chromosome	Indiana University		2026-09-22	77166	Dendroctonus ponderosae	41.82833611	-115.46780833	USA	true	true	true
 GCA_061561705.1	Chromosome	Indiana University		2026-09-22	77166	Dendroctonus ponderosae	41.82833611	-115.46780833	USA	true	true	true
+GCA_062122818.1	Chromosome	Natural Resources Canada	reference genome	2026-12-11	77170	Dendroctonus rufipennis	50.3766	-122.3406	Canada	true	true	true
 GCA_024550625.1	Scaffold	Insititute of Zoology	reference genome	2022-08-05	77173	Dendroctonus valens			China	true	false	true
 GCA_049176575.1	Scaffold	Iridian Genomes	reference genome	2025-03-29	8871	Dendrocygna arborea				true	false	true
 GCA_051253615.1	Scaffold	Iridian Genomes	reference genome	2025-07-08	8872	Dendrocygna arcuata			Australia	true	false	true
@@ -21742,7 +21780,7 @@ GCA_055515635.1	Contig	BGI	reference genome	2026-02-25	77547	Desmodesmus abundan
 GCA_007449985.2	Contig	National Renewable Energy Laboratory	reference genome	2020-02-10	375941	Desmodesmus armatus			USA	true	false	true
 GCA_021209675.1	Contig	Sandia National Lab		2021-12-14	375941	Desmodesmus armatus			United Kingdom	true	false	true
 GCA_055515615.1	Contig	BGI	reference genome	2026-02-25	91203	Desmodesmus bicellularis				true	false	true
-GCA_055515595.1	Contig	BGI	reference genome	2026-02-25	31303	Desmodesmus communis			United Kingdom	true	false	true
+GCA_055515595.1	Contig	BGI		2026-02-25	31303	Desmodesmus communis			United Kingdom	true	false	true
 GCA_055515495.1	Contig	BGI	reference genome	2026-02-25	42692	Desmodesmus costatogranulatus			Peru	true	false	true
 GCA_055515515.1	Contig	BGI	reference genome	2026-02-25	91205	Desmodesmus denticulatus			Germany	true	false	true
 GCA_055514875.1	Contig	BGI	reference genome	2026-02-25	370624	Desmodesmus elegans			Viet Nam	true	false	true
@@ -22277,6 +22315,8 @@ GCA_964374295.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2024-12-01
 GCA_964374265.1	Scaffold	WELLCOME SANGER INSTITUTE		2024-12-02	500707	Dioryctria mendacella	43.1814267	-1.3738871	France	true	true	true
 GCA_988143885.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-09-03	500708	Dioryctria simplicella	59.836	23.0228	Finland	true	true	true
 GCA_988143845.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-09-09	500708	Dioryctria simplicella	59.836	23.0228	Finland	true	true	true
+GCA_990210764.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-08	357121	Dioryctria sylvestrella	51.63	-0.74	United Kingdom	true	true	true
+GCA_990210752.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-12-08	357121	Dioryctria sylvestrella	51.63	-0.74	United Kingdom	true	true	true
 GCA_033557515.1	Contig	Northern Arizona University	reference genome	2023-11-13	3050892	Diorygopyx duplodentatus	-29.508	152.366	Australia	true	true	true
 GCA_062120752.1	Chromosome	Wencheng Institution of Modern Agriculture and Healthcare Industry	reference genome	2026-12-09	55571	Dioscorea alata			China	true	false	true
 GCA_002904275.2	Scaffold	TGAC		2015-10-18	55571	Dioscorea alata				true	false	true
@@ -23636,6 +23676,8 @@ GCA_984589405.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-06-22
 GCA_984589345.1	Chromosome	WELLCOME SANGER INSTITUTE		2026-06-22	2980515	Dytaster grandis	48.89	-16.61	United Kingdom	true	true	true
 GCA_988332125.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-10-05	943742	Eana argentana	62.2062	30.3154	Finland	true	true	true
 GCA_988331635.1	Chromosome	WELLCOME SANGER INSTITUTE		2026-10-05	943742	Eana argentana	62.2062	30.3154	Finland	true	true	true
+GCA_990211491.1	Scaffold	WELLCOME SANGER INSTITUTE	reference genome	2026-12-13	2561235	Eana derivana	46.6978	10.5569	Italy	true	true	true
+GCA_990211514.1	Chromosome	WELLCOME SANGER INSTITUTE		2026-12-13	2561235	Eana derivana	46.6978	10.5569	Italy	true	true	true
 GCA_964662145.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-01-02	1594282	Eana incanana	51.5	-0.18	United Kingdom	true	true	true
 GCA_964662215.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-01-03	1594282	Eana incanana	51.5	-0.18	United Kingdom	true	true	true
 GCA_990208464.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-11-27	1869820	Eana penziana	46.88777	10.71194	Austria	true	true	true
@@ -23838,7 +23880,8 @@ GCA_031753475.3	Chromosome	USDA-ARS Animal Parasitic Diseases Lab		2024-08-13	58
 GCA_046718765.1	Complete Genome	China Agricultural University		2025-01-17	5801	Eimeria acervulina			China	true	false	true
 GCA_981118555.1	Chromosome	WELLCOME SANGER INSTITUTE		2026-02-25	5801	Eimeria acervulina	51.713912	-0.21083	United Kingdom	true	true	true
 GCA_000499725.1	Scaffold	SC	reference genome	2013-11-07	51314	Eimeria brunetti				true	false	true
-GCA_002271815.1	Scaffold	Max Delbrueck Centre for Molecular Medicine	reference genome	2017-09-15	84963	Eimeria falciformis				true	false	true
+GCA_990210549.1	Scaffold	Microbiome analysis center Erlangen	reference genome	2026-12-06	84963	Eimeria falciformis				true	false	true
+GCA_002271815.1	Scaffold	Max Delbrueck Centre for Molecular Medicine		2017-09-15	84963	Eimeria falciformis				true	false	true
 GCA_051911515.1	Scaffold	South China Agricultural University	reference genome	2025-08-11	471277	Eimeria flavescens			China	true	false	true
 GCA_051911535.1	Scaffold	South China Agricultural University	reference genome	2025-08-11	471278	Eimeria intestinalis			China	true	false	true
 GCA_051911575.1	Scaffold	South China Agricultural University	reference genome	2025-08-11	471282	Eimeria magna			China	true	false	true
@@ -24046,7 +24089,7 @@ GCA_955846215.1	Contig	WELLCOME SANGER INSTITUTE		2023-07-16	753177	Elophila nym
 GCA_040670105.1	Contig	Senckenberg Research Institute and Natural History Museum Frankfurt	reference genome	2024-07-12	687493	Elophila obliteralis	29.636428	-82.370764	USA	true	true	true
 GCA_977066325.1	Chromosome	Seoul national university	reference genome	2026-07-05	1254967	Elophila turbata			South Korea	true	false	true
 GCA_037101425.1	Chromosome	Huazhong agricultural university	reference genome	2024-03-19	238031	Elopichthys bambusa			China	true	false	true
-GCA_061208485.1	Chromosome	Kangwon university	reference genome	2026-09-11	662901	Elsholtzia ciliata	37.01	127.27	South Korea	true	true	true
+GCA_061208485.1	Chromosome	Kangwon National University	reference genome	2026-09-11	662901	Elsholtzia ciliata	37.01	127.27	South Korea	true	true	true
 GCA_049638885.1	Chromosome	Kangwon National University	reference genome	2025-04-15	475396	Elsholtzia splendens			South Korea	true	false	true
 GCA_049638845.1	Chromosome	Kangwon National University		2025-04-15	475396	Elsholtzia splendens			South Korea	true	false	true
 GCA_005959805.1	Contig	Northwest A&F University	reference genome	2019-06-04	302913	Elsinoe ampelina			China	true	false	true
@@ -24585,7 +24628,7 @@ GCA_055187735.1	Scaffold	Iridian Genomes	reference genome	2026-02-15	3074934	Epe
 GCA_965113265.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-01-24	2886949	Ephebe lanata	57.630055	-5.349128	United Kingdom	true	true	true
 GCA_965113235.1	Contig	WELLCOME SANGER INSTITUTE		2025-01-24	2886949	Ephebe lanata	57.630055	-5.349128	United Kingdom	true	true	true
 GCA_964256415.1	Scaffold	Spribille Lab	reference genome	2024-09-21	2840201	Ephebe solida	34.3736	-85.6922	USA	true	true	true
-GCA_062113337.1	Scaffold	Institute of Botany, Chinese Academy of Sciences	reference genome	2026-12-08	173276	Ephedra monosperma				true	false	true
+GCA_062113337.1	Scaffold	Institute of Botany, Chinese Academy of Sciences	reference genome	2026-12-08	173276	Ephedra monosperma			China	true	false	true
 GCA_057802365.1	Chromosome	Southwest University	reference genome	2026-06-01	1097458	Ephedrus lacertosus			China	true	false	true
 GCA_000507165.2	Scaffold	The i5k Initiative		2017-12-12	1049336	Ephemera danica	50.438047	6.931415	Germany	true	true	true
 GCA_059058835.1	Chromosome	Korea University	reference genome	2026-07-07	515277	Ephemera orientalis			South Korea	true	false	true
@@ -24608,6 +24651,7 @@ GCA_921028485.1	Contig	University of Lubeck		2021-12-17	40079	Ephestia kuehniell
 GCA_984589685.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-06-22	40079	Ephestia kuehniella	51.27	1.37	United Kingdom	true	true	true
 GCA_977020505.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-11-10	1869848	Ephestia unicolorella	51.5	-0.18	United Kingdom	true	true	true
 GCA_977020405.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-11-10	1869848	Ephestia unicolorella	51.5	-0.18	United Kingdom	true	true	true
+GCA_990210556.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-07	3119731	Ephestia welseriella	45.146388	7.06666	Italy	true	true	true
 GCA_990210551.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-12-06	3119731	Ephestia welseriella	45.146388	7.06666	Italy	true	true	true
 GCA_963970395.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2024-03-04	65333	Ephialtes manifestator	51.775	-1.315	United Kingdom	true	true	true
 GCA_963970365.1	Scaffold	WELLCOME SANGER INSTITUTE		2024-03-04	65333	Ephialtes manifestator	51.775	-1.315	United Kingdom	true	true	true
@@ -24837,6 +24881,7 @@ GCA_977071775.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-12-05
 GCA_977071795.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-12-05	1666554	Epinotia cruciana	65.0619985	24.894254	Finland	true	true	true
 GCA_945867215.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2022-09-09	1594294	Epinotia demarniana	51.772	-1.338	United Kingdom	true	true	true
 GCA_945869435.1	Contig	WELLCOME SANGER INSTITUTE		2022-09-09	1594294	Epinotia demarniana	51.772	-1.338	United Kingdom	true	true	true
+GCA_990210759.1	Scaffold	WELLCOME SANGER INSTITUTE	reference genome	2026-12-08	1100983	Epinotia festivana	45.146388	7.06666	Italy	true	true	true
 GCA_990208448.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-11-27	2561284	Epinotia gimmerthaliana	69.3784	20.2301	Norway	true	true	true
 GCA_990208461.1	Chromosome	WELLCOME SANGER INSTITUTE		2026-11-27	2561284	Epinotia gimmerthaliana	69.3784	20.2301	Norway	true	true	true
 GCA_966183675.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-08-23	687034	Epinotia nanana	65.8007	24.2787	Finland	true	true	true
@@ -28967,10 +29012,6 @@ GCA_051943305.1	Contig	Texas A&M University		2025-08-12	61374	Fusarium oxysporum
 GCA_052056925.1	Contig	Texas A&M University		2025-08-15	61374	Fusarium oxysporum f. sp. vasinfectum	31.5908	-106.229	USA	false	true	true
 GCA_052056945.1	Contig	Texas A&M University		2025-08-15	61374	Fusarium oxysporum f. sp. vasinfectum	20.5937	78.9629	India	false	true	true
 GCA_052056995.1	Contig	Texas A&M University		2025-08-15	61374	Fusarium oxysporum f. sp. vasinfectum	31.5908	-106.229	USA	false	true	true
-GCA_062110731.1	Scaffold	Texas A&M University		2026-12-04	61374	Fusarium oxysporum f. sp. vasinfectum			USA	false	false	true
-GCA_062110732.1	Scaffold	Texas A&M University		2026-12-04	61374	Fusarium oxysporum f. sp. vasinfectum			USA	false	false	true
-GCA_062110733.1	Scaffold	Texas A&M University		2026-12-04	61374	Fusarium oxysporum f. sp. vasinfectum			USA	false	false	true
-GCA_062110734.1	Contig	Texas A&M University		2026-12-04	61374	Fusarium oxysporum f. sp. vasinfectum			USA	false	false	true
 GCA_000260175.2	Scaffold	Broad Institute		2014-02-19	1089449	Fusarium oxysporum f. sp. vasinfectum 25433				false	false	true
 GCA_025203755.1	Contig	AGRIBIO, CENTRE FOR AGRIBIOSCIENC		2022-09-14	654400	Fusarium oxysporum f. sp. zingiberi			Australia	false	false	true
 GCA_025216965.1	Contig	AGRIBIO, CENTRE FOR AGRIBIOSCIENC		2022-09-14	654400	Fusarium oxysporum f. sp. zingiberi			Australia	false	false	true
@@ -29332,6 +29373,7 @@ GCA_017656685.1	Scaffold	University of Warmia and Mazury in Olsztyn		2021-04-02	
 GCA_025433535.2	Chromosome	Academia Sinica		2022-12-20	2747968	Fusarium vanettenii	24.03	120.42	Taiwan	true	true	true
 GCA_046127705.1	Scaffold	Kunming Institute of Botany, Chinese Academy of Sciences		2024-12-17	2747968	Fusarium vanettenii	25.14	102.7389	China	true	true	true
 GCA_058969435.1	Scaffold	Universidad del Quindio		2026-07-06	2747968	Fusarium vanettenii	4.5295	-75.640917	Colombia	true	true	true
+GCA_062122838.1	Contig	Chinese Academy of Agricultural Sciences		2026-12-11	2747968	Fusarium vanettenii	36.8361	105.9656	China	true	true	true
 GCA_000151355.1	Scaffold	DOE Joint Genome Institute	reference genome	2009-08-27	660122	Fusarium vanettenii 77-13-4			USA	false	false	true
 GCA_057675405.1	Scaffold	NVWA	reference genome	2026-05-21	2698986	Fusarium variasi	0.4414	102.0887	Indonesia	true	true	true
 GCA_057675385.1	Scaffold	NVWA		2026-05-21	2698986	Fusarium variasi	0.4414	102.0887	Indonesia	true	true	true
@@ -29558,6 +29600,7 @@ GCA_977071745.1	Scaffold	Minderoo OceanOmics Centre at UWA		2025-12-05	86063	Gal
 GCA_977071755.1	Scaffold	Minderoo OceanOmics Centre at UWA		2025-12-05	86063	Galeorhinus galeus	-42.7991	147.5069	Australia	true	true	true
 GCA_977109145.1	Scaffold	Ocean Genomes		2025-12-07	86063	Galeorhinus galeus	-42.8025	147.5087	Australia	true	true	true
 GCA_977109155.1	Scaffold	Ocean Genomes		2025-12-07	86063	Galeorhinus galeus	-42.8025	147.5087	Australia	true	true	true
+GCA_990209380.1	Contig	Minderoo OceanOmics Centre at UWA		2026-11-29	86063	Galeorhinus galeus	-42.7991	147.5069	Australia	true	true	true
 GCA_982555425.1	Scaffold	Center for Evolutionary Hologenomics, University of Copenhagen	reference genome	2026-04-28	215306	Galerida cristata			Russia	true	false	true
 GCA_045783375.1	Scaffold	Bird 10,000 Genomes (B10K) consortium		2024-12-06	215306	Galerida cristata			Russia	true	false	true
 GCA_055770435.1	Scaffold	Bird 10,000 Genomes (B10K) consortium	reference genome	2026-03-10	1365147	Galerida modesta			Nigeria	true	false	true
@@ -30546,6 +30589,8 @@ GCA_988277055.1	Chromosome	Genoscope		2026-09-14	1764964	Gomphonema sp. RCC431	4
 GCA_062071469.1	Scaffold	Iridian Genomes	reference genome	2026-10-31	8249	Gomphosus varius				true	false	true
 GCA_003316585.1	Scaffold	Kunming University of Science and Technology	reference genome	2018-07-13	104221	Gomphus bonarii	25.04	102.73	China	true	true	true
 GCA_003314385.1	Scaffold	Kunming University of Science and Technology		2018-07-11	2175977	Gomphus sp. MG54	25.04	102.73	China	false	true	true
+GCA_990211497.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-13	126241	Gomphus vulgatissimus	51.772	-1.338	United Kingdom	true	true	true
+GCA_990211520.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-12-13	126241	Gomphus vulgatissimus	51.772	-1.338	United Kingdom	true	true	true
 GCA_001574975.1	Scaffold	DOE Joint Genome Institute	reference genome	2016-02-26	1344416	Gonapodya prolifera JEL478				false	false	true
 GCA_027604505.1	Scaffold	DOE Joint Genome Institute		2023-01-09	2725673	Gonapodya sp. JEL0774				false	false	true
 GCA_041731335.1	Scaffold	Iridian Genomes	reference genome	2024-09-03	911496	Gonatodes alexandermendesi				true	false	true
@@ -31191,6 +31236,8 @@ GCA_965212325.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-03-20
 GCA_965212155.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-03-20	987947	Hadena bicruris	52.2258939	0.14352937	United Kingdom	true	true	true
 GCA_965198765.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-03-13	987949	Hadena compta	51.63	-0.74	United Kingdom	true	true	true
 GCA_965198685.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-03-13	987949	Hadena compta	51.63	-0.74	United Kingdom	true	true	true
+GCA_990210761.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-08	1869979	Hadena irregularis	45.146388	7.06666	Italy	true	true	true
+GCA_990210763.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-12-08	1869979	Hadena irregularis	45.146388	7.06666	Italy	true	true	true
 GCA_058321575.1	Contig	University of Oslo	reference genome	2026-06-22	1107879	Hadronyche cerberea			Australia	true	false	true
 GCA_018252135.1	Contig	Florida Museum of Natural History	reference genome	2021-05-03	1921488	Haemactis sanguinalis	-1.06666	-77.6	Ecuador	true	true	true
 GCA_052819225.1	Scaffold	KAZI NAZRUL UNIVERSITY	reference genome	2025-09-24	1340770	Haemaphysalis bispinosa			India	true	false	true
@@ -31323,6 +31370,7 @@ GCA_982525135.1	Contig	WELLCOME SANGER INSTITUTE		2026-04-19	3415240	Haliclona c
 GCA_982525255.1	Contig	WELLCOME SANGER INSTITUTE		2026-04-19	3415240	Haliclona cf. cnidata	54.1947	10.0855	Germany	false	true	true
 GCA_964017065.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2024-03-22	608205	Haliclona indistincta	53.151273	-9.007869	Ireland	true	true	true
 GCA_964016995.1	Scaffold	WELLCOME SANGER INSTITUTE		2024-03-22	608205	Haliclona indistincta	53.151273	-9.007869	Ireland	true	true	true
+GCA_990210749.1	Chromosome	Genoscope		2026-12-08	3900422	Haliclona sp. A-9NQMB700M	14.4647	-61.019367	Atlantic Ocean	false	true	true
 GCA_982297855.1	Scaffold	WELLCOME SANGER INSTITUTE	reference genome	2026-03-18	178543	Haliclona vansoesti	12.1244	-68.973	Curacao	true	true	true
 GCA_982297845.1	Contig	WELLCOME SANGER INSTITUTE		2026-03-18	178543	Haliclona vansoesti	12.1244	-68.973	Curacao	true	true	true
 GCA_964277205.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2024-10-28	177572	Haliclona xena	48.825107	-125.13538	Canada	true	true	true
@@ -31749,7 +31797,7 @@ GCA_036169615.1	Chromosome	Vertebrate Genomes Project	reference genome	2024-01-2
 GCA_036172335.1	Chromosome	Vertebrate Genomes Project		2024-01-26	472823	Heliangelus exortis	4.42472	-74.30343	Colombia	true	true	true
 GCA_977782535.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-02-01	632760	Helianthemum oelandicum	54.650029	-2.2369886	United Kingdom	true	true	true
 GCA_977824175.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-02-25	632760	Helianthemum oelandicum	54.650029	-2.2369886	United Kingdom	true	true	true
-GCA_002127325.2	Chromosome	International Consortium for Sunflower Genomics	reference genome	2020-07-15	4232	Helianthus annuus			France	true	false	true
+GCA_002127325.2	Chromosome	International Consortium for Sunflower Genomics		2020-07-15	4232	Helianthus annuus			France	true	false	true
 GCA_026538245.1	Chromosome	International Consortium on Sunflower Genomics		2022-12-07	4232	Helianthus annuus			France	true	false	true
 GCA_026538285.1	Chromosome	International Consortium on Sunflower Genomics		2022-12-07	4232	Helianthus annuus			France	true	false	true
 GCA_026651665.1	Chromosome	International Consortium on Sunflower Genomics		2022-12-07	4232	Helianthus annuus			France	true	false	true
@@ -31758,7 +31806,7 @@ GCA_026651695.1	Chromosome	International Consortium on Sunflower Genomics		2022-
 GCA_026651735.1	Chromosome	International Consortium on Sunflower Genomics		2022-12-07	4232	Helianthus annuus			France	true	false	true
 GCA_026651805.1	Chromosome	International Consortium on Sunflower Genomics		2022-12-07	4232	Helianthus annuus			USA	true	false	true
 GCA_026652165.1	Chromosome	International Consortium on Sunflower Genomics		2022-12-07	4232	Helianthus annuus			USA	true	false	true
-GCA_042477455.1	Chromosome	Inner Mongolia Agricultural University		2024-10-03	4232	Helianthus annuus			China	true	false	true
+GCA_042477455.1	Chromosome	Inner Mongolia Agricultural University	reference genome	2024-10-03	4232	Helianthus annuus			China	true	false	true
 GCA_042479495.1	Chromosome	Inner Mongolia Agricultural University		2024-10-03	4232	Helianthus annuus			China	true	false	true
 GCA_059609505.1	Chromosome	IAS-CSIC		2026-07-25	4232	Helianthus annuus			France	true	false	true
 GCA_062031094.1	Chromosome	Genomics of Sunflower Project		2026-10-11	4232	Helianthus annuus				true	false	true
@@ -32156,6 +32204,7 @@ GCA_062068127.1	Chromosome	BGI	reference genome	2026-10-29	47729	Hemidactylus fr
 GCA_059392305.1	Scaffold	Iridian Genomes		2026-07-14	47729	Hemidactylus frenatus				true	false	true
 GCA_059392025.1	Scaffold	Iridian Genomes	reference genome	2026-07-14	1341624	Hemidactylus isolepis			Ethiopia	true	false	true
 GCA_059996385.1	Scaffold	Iridian Genomes	reference genome	2026-08-11	3102982	Hemidactylus jubensis			Ethiopia	true	false	true
+GCA_062108292.1	Chromosome	Faculty of Science	reference genome	2026-12-03	51756	Hemidactylus mabouia			Uruguay	true	false	true
 GCA_058545105.1	Scaffold	Iridian Genomes		2026-06-28	51756	Hemidactylus mabouia			Ethiopia	true	false	true
 GCA_062101023.1	Chromosome	BGI		2026-11-27	51756	Hemidactylus mabouia				true	false	true
 GCA_046118495.1	Scaffold	Iridian Genomes	reference genome	2024-12-16	343430	Hemidactylus macropholis				true	false	true
@@ -32702,8 +32751,8 @@ GCA_044115375.1	Chromosome	Wageningen University and Research	reference genome	2
 GCA_026261945.1	Scaffold	Wageningen University & Research		2022-11-23	71354	Hirschfeldia incana	51.837587	5.852172	Netherlands	true	true	true
 GCA_036872815.1	Contig	University Mohammed V, Faculty of sciences, Rabat, Morocoo		2024-02-26	71354	Hirschfeldia incana			Morocco	true	false	true
 GCA_000956045.1	Scaffold	Institute of Microbiology, Chinese Academy of Sciences	reference genome	2015-04-01	1043627	Hirsutella minnesotensis 3608			China	false	false	true
-GCA_020360975.2	Complete Genome	The Institute of Vegetables and Flowers CAAS	reference genome	2025-12-01	111463	Hirsutella rhossiliensis				true	false	true
 GCA_004142005.1	Scaffold	Chinese Academy of Sciences		2019-02-06	111463	Hirsutella rhossiliensis	44.89	-93.07		true	true	true
+GCA_020360975.2	Complete Genome	The Institute of Vegetables and Flowers CAAS	reference genome	2025-12-01	111463	Hirsutella rhossiliensis				true	false	true
 GCA_000472145.1	Contig	Institute of Microbial Technology		2013-09-30	1303644	Hirsutella thompsonii MTCC3556				false	false	true
 GCA_000472125.2	Contig	Institute of Microbial Technology	reference genome	2013-09-30	1303645	Hirsutella thompsonii MTCC6686				false	false	true
 GCA_035043045.1	Contig	Stanford University	reference genome	2024-01-03	93395	Hirtodrosophila alboralis			Japan	true	false	true
@@ -35388,19 +35437,19 @@ GCA_964662975.1	Contig	Human Genome Structural Variation Consortium		2025-01-24	
 GCA_965212765.1	Scaffold	University of Washington, Department of Genome Sciences		2025-03-21	9606	Homo sapiens			USA	true	false	true
 GCA_965212805.1	Scaffold	University of Washington, Department of Genome Sciences		2025-03-20	9606	Homo sapiens			USA	true	false	true
 GCA_965212815.1	Scaffold	University of Washington, Department of Genome Sciences		2025-03-20	9606	Homo sapiens			USA	true	false	true
-GCA_965212835.1	Scaffold	University of Washington, Department of Genome Sciences		2025-03-20	9606	Homo sapiens			USA	true	false	true
-GCA_965212885.2	Scaffold	University of Washington, Department of Genome Sciences		2025-04-20	9606	Homo sapiens			USA	true	false	true
+GCA_965212835.2	Scaffold	University of Washington, Department of Genome Sciences		2026-12-11	9606	Homo sapiens			USA	true	false	true
+GCA_965212885.3	Scaffold	University of Washington, Department of Genome Sciences		2026-12-10	9606	Homo sapiens			USA	true	false	true
 GCA_965213465.1	Scaffold	University of Washington, Department of Genome Sciences		2025-03-20	9606	Homo sapiens			USA	true	false	true
 GCA_965213475.1	Scaffold	University of Washington, Department of Genome Sciences		2025-03-20	9606	Homo sapiens			USA	true	false	true
-GCA_965213485.1	Contig	University of Washington, Department of Genome Sciences		2025-03-20	9606	Homo sapiens			USA	true	false	true
+GCA_965213485.2	Scaffold	University of Washington, Department of Genome Sciences		2026-12-11	9606	Homo sapiens			USA	true	false	true
 GCA_965213495.1	Contig	University of Washington, Department of Genome Sciences		2025-03-20	9606	Homo sapiens			USA	true	false	true
 GCA_965213505.1	Contig	University of Washington, Department of Genome Sciences		2025-03-20	9606	Homo sapiens			USA	true	false	true
-GCA_965213515.1	Contig	University of Washington, Department of Genome Sciences		2025-03-24	9606	Homo sapiens			USA	true	false	true
-GCA_965217545.1	Contig	University of Washington, Department of Genome Sciences		2025-03-22	9606	Homo sapiens			USA	true	false	true
-GCA_965250575.1	Contig	University of Washington, Department of Genome Sciences		2025-04-20	9606	Homo sapiens			USA	true	false	true
+GCA_965213515.2	Scaffold	University of Washington, Department of Genome Sciences		2026-12-11	9606	Homo sapiens			USA	true	false	true
+GCA_965217545.2	Scaffold	University of Washington, Department of Genome Sciences		2026-12-11	9606	Homo sapiens			USA	true	false	true
+GCA_965250575.2	Scaffold	University of Washington, Department of Genome Sciences		2026-12-10	9606	Homo sapiens			USA	true	false	true
 GCA_965250585.2	Contig	University of Washington, Department of Genome Sciences		2025-10-28	9606	Homo sapiens			USA	true	false	true
 GCA_965251305.2	Contig	University of Washington, Department of Genome Sciences		2025-10-28	9606	Homo sapiens			USA	true	false	true
-GCA_965251505.2	Contig	University of Washington, Department of Genome Sciences		2025-10-28	9606	Homo sapiens			USA	true	false	true
+GCA_965251505.3	Scaffold	University of Washington, Department of Genome Sciences		2026-12-10	9606	Homo sapiens			USA	true	false	true
 GCA_965253265.1	Contig	University of Washington, Department of Genome Sciences		2025-04-23	9606	Homo sapiens			USA	true	false	true
 GCA_965253285.1	Contig	University of Washington, Department of Genome Sciences		2025-04-23	9606	Homo sapiens			USA	true	false	true
 GCA_965260555.1	Contig	University of Washington, Department of Genome Sciences		2025-04-23	9606	Homo sapiens			USA	true	false	true
@@ -35409,7 +35458,22 @@ GCA_977969775.1	Contig	University of Washington, Department of Genome Sciences		
 GCA_977969785.1	Contig	University of Washington, Department of Genome Sciences		2026-02-26	9606	Homo sapiens				true	false	true
 GCA_977969795.1	Contig	University of Washington, Department of Genome Sciences		2026-02-26	9606	Homo sapiens				true	false	true
 GCA_982145515.1	Contig	EURAC Research		2026-03-08	9606	Homo sapiens	16.5	68.15	Bolivia	true	true	true
+GCA_990135489.1	Contig	Centro di Ricerca Pediatrica Romeo ed Enrica Invernizzi		2026-12-10	9606	Homo sapiens	45.4642	9.19	Italy	true	true	true
+GCA_990135494.1	Contig	Centro di Ricerca Pediatrica Romeo ed Enrica Invernizzi		2026-12-10	9606	Homo sapiens	45.4642	9.19	Italy	true	true	true
+GCA_990135496.1	Contig	Centro di Ricerca Pediatrica Romeo ed Enrica Invernizzi		2026-12-10	9606	Homo sapiens	45.4642	9.19	Italy	true	true	true
+GCA_990135497.1	Contig	Centro di Ricerca Pediatrica Romeo ed Enrica Invernizzi		2026-12-10	9606	Homo sapiens	45.4642	9.19	Italy	true	true	true
+GCA_990135498.1	Contig	Centro di Ricerca Pediatrica Romeo ed Enrica Invernizzi		2026-12-10	9606	Homo sapiens	45.4642	9.19	Italy	true	true	true
+GCA_990135499.1	Contig	Centro di Ricerca Pediatrica Romeo ed Enrica Invernizzi		2026-12-10	9606	Homo sapiens	45.4642	9.19	Italy	true	true	true
+GCA_990135504.1	Contig	Centro di Ricerca Pediatrica Romeo ed Enrica Invernizzi		2026-12-10	9606	Homo sapiens	45.4642	9.19	Italy	true	true	true
+GCA_990135505.1	Contig	Centro di Ricerca Pediatrica Romeo ed Enrica Invernizzi		2026-12-10	9606	Homo sapiens	45.4642	9.19	Italy	true	true	true
+GCA_990135506.1	Contig	Centro di Ricerca Pediatrica Romeo ed Enrica Invernizzi		2026-12-10	9606	Homo sapiens	45.4642	9.19	Italy	true	true	true
+GCA_990135507.1	Contig	Centro di Ricerca Pediatrica Romeo ed Enrica Invernizzi		2026-12-10	9606	Homo sapiens	45.4642	9.19	Italy	true	true	true
 GCA_990208002.1	Contig	Dr. Brook's Medical Office		2026-11-25	9606	Homo sapiens			Taiwan	true	false	true
+GCA_990211457.1	Scaffold	University of Washington, Department of Genome Sciences		2026-12-10	9606	Homo sapiens			USA	true	false	true
+GCA_990211458.1	Scaffold	University of Washington, Department of Genome Sciences		2026-12-11	9606	Homo sapiens			USA	true	false	true
+GCA_990211459.1	Scaffold	University of Washington, Department of Genome Sciences		2026-12-11	9606	Homo sapiens			USA	true	false	true
+GCA_990211460.1	Scaffold	University of Washington, Department of Genome Sciences		2026-12-11	9606	Homo sapiens			USA	true	false	true
+GCA_990211461.1	Scaffold	University of Washington, Department of Genome Sciences		2026-12-11	9606	Homo sapiens			USA	true	false	true
 GCA_964340625.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2024-11-18	2561392	Homoeosoma sinuella	51.09	-0.94	United Kingdom	true	true	true
 GCA_964340645.1	Scaffold	WELLCOME SANGER INSTITUTE		2024-11-18	2561392	Homoeosoma sinuella	51.09	-0.94	United Kingdom	true	true	true
 GCA_000235945.1	Scaffold	University of Idaho, Initiative for Bioinformatics and Evolutionary Studies	reference genome	2011-11-22	166479	Homolaphlyctis polyrhiza JEL 142				false	false	true
@@ -37840,6 +37904,8 @@ GCA_023213065.1	Contig	BOKU - University of Natural Resources and Life Sciences 
 GCA_030567575.1	Scaffold	UW-Madison		2023-07-31	1099807	Komagataella ulmi			USA	true	false	true
 GCA_039545315.1	Scaffold	RIKEN Center for Life Science Technologies, Division of Genomic Technologies	reference genome	2024-04-04	36055	Kondoa malvinella				true	false	true
 GCA_039545335.1	Scaffold	RIKEN Center for Life Science Technologies, Division of Genomic Technologies	reference genome	2024-04-04	4995	Kondoa subrosea				true	false	true
+GCA_990135487.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-10	3112337	Korscheltellus fusconebulosus	55.7234	-3.5092	United Kingdom	true	true	true
+GCA_990135486.1	Chromosome	WELLCOME SANGER INSTITUTE		2026-12-10	3112337	Korscheltellus fusconebulosus	55.7234	-3.5092	United Kingdom	true	true	true
 GCA_986885555.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-09-01	214181	Korscheltellus lupulinus	51.771	-1.337	United Kingdom	true	true	true
 GCA_986885525.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-09-01	214181	Korscheltellus lupulinus	51.771	-1.337	United Kingdom	true	true	true
 GCA_018907135.1	Scaffold	Nankai University	reference genome	2021-06-16	2742992	Kradibia gibbosae			China	true	false	true
@@ -39302,6 +39368,7 @@ GCA_034696905.1	Contig	LOEWE Centre for Translational Biodiversity Genomics	refe
 GCA_029233225.1	Scaffold	Threatened Species Initiative	reference genome	2023-03-20	747221	Lepidodactylus listeri				true	false	true
 GCA_052426315.1	Scaffold	University of Southern California	reference genome	2025-09-03	47724	Lepidodactylus lugubris	34.061209	-118.20538	USA	true	true	true
 GCA_047495785.1	Contig	The University of Alabama	reference genome	2025-02-06	1194616	Lepidodermella squamata			USA	true	false	true
+GCA_062122263.1	Chromosome	Department of Biodiversity, Conservation and Attractions	reference genome	2026-12-10	89578	Lepidogalaxias salamandroides			Australia	true	false	true
 GCA_051992705.1	Scaffold	Fish10K		2025-08-13	89578	Lepidogalaxias salamandroides				true	false	true
 GCA_031001835.1	Contig	Vavilov Institute of General Genetics RAS	reference genome	2023-08-30	36936	Lepidoglyphus destructor				true	false	true
 GCA_032467915.1	Contig	University of Michigan		2023-10-10	36936	Lepidoglyphus destructor	50.145041	14.22542	Czech Republic	true	true	true
@@ -39520,7 +39587,7 @@ GCA_022817305.1	Scaffold	The Ohio State University		2022-04-05	2729033	Leptotele
 GCA_965112865.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-01-24	282318	Leptotes pirithous	41.636494	2.344228	Spain	true	true	true
 GCA_965112815.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-01-24	282318	Leptotes pirithous	41.636494	2.344228	Spain	true	true	true
 GCA_050002715.1	Scaffold	BGI Research	reference genome	2025-04-29	67397	Leptotheca gaudichaudii			Chile	true	false	true
-GCA_048544085.1	Scaffold	GAGA	reference genome	2025-03-11	33409	Leptothorax acervorum			Germany	true	false	true
+GCA_048544085.1	Scaffold	GAGA		2025-03-11	33409	Leptothorax acervorum			Germany	true	false	true
 GCA_035220615.1	Contig	Westfaelische Wilhelms University Muenster		2024-01-08	33409	Leptothorax acervorum			Germany	true	false	true
 GCA_055773395.1	Scaffold	Bird 10,000 Genomes (B10K) consortium	reference genome	2026-03-10	135631	Leptotila verreauxi				true	false	true
 GCA_977969535.1	Scaffold	B10K project		2026-02-03	135631	Leptotila verreauxi				true	false	true
@@ -40363,7 +40430,8 @@ GCA_932526365.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2022-03-23
 GCA_932525835.1	Contig	WELLCOME SANGER INSTITUTE		2022-03-11	934876	Lobophora halterata	51.768	-1.335	United Kingdom	true	true	true
 GCA_964662295.2	Chromosome	Centro Nacional de Análisis Genómico	reference genome	2025-10-14	242713	Loboptera decipiens	28.47931	-16.320772	Spain	true	true	true
 GCA_964278025.2	Chromosome	Centro Nacional de Análisis Genómico	reference genome	2025-10-26	3078426	Loboptera subterranea	28.34525	-16.670068	Spain	true	true	true
-GCA_965112255.2	Chromosome	Centro Nacional de Análisis Genómico	reference genome	2025-10-26	3054492	Loboptera troglobia	28.34525	-16.670068	Spain	true	true	true
+GCA_990211598.1	Chromosome	Centro Nacional de Análisis Genómico	reference genome	2026-12-13	3054492	Loboptera troglobia	28.34525	-16.670068	Spain	true	true	true
+GCA_965112255.2	Chromosome	Centro Nacional de Análisis Genómico		2025-10-26	3054492	Loboptera troglobia	28.34525	-16.670068	Spain	true	true	true
 GCA_002105155.1	Contig	DOE Joint Genome Institute	reference genome	2017-04-20	64571	Lobosporangium transversale				true	false	true
 GCA_015847225.1	Scaffold	DOE Joint Genome Institute		2020-12-08	64571	Lobosporangium transversale				true	false	true
 GCA_018248995.1	Contig	Florida Museum of Natural History	reference genome	2021-05-03	2233751	Lobotractus cyda			Mexico	true	false	true
@@ -42219,7 +42287,7 @@ GCA_047143575.1	Contig	China Agricultural University		2025-01-24	106564	Malus pr
 GCA_047143685.1	Contig	China Agricultural University		2025-01-24	106564	Malus prunifolia			China	true	false	true
 GCA_062085934.1	Chromosome	Plant and Food Research Institute	reference genome	2026-11-13	283210	Malus pumila			USA	true	false	true
 GCA_062085933.1	Chromosome	Plant and Food Research Institute		2026-11-13	283210	Malus pumila			USA	true	false	true
-GCA_047225535.1	Chromosome	China Agricultural University	reference genome	2025-01-27	470517	Malus rockii			China	true	false	true
+GCA_047225535.1	Chromosome	China Agricultural University		2025-01-27	470517	Malus rockii			China	true	false	true
 GCA_047284405.1	Chromosome	China Agricultural University	reference genome	2025-01-28	106565	Malus sargentii			China	true	false	true
 GCA_047143775.1	Contig	China Agricultural University		2025-01-24	106565	Malus sargentii			China	true	false	true
 GCA_047143825.1	Contig	China Agricultural University		2025-01-24	106565	Malus sargentii			China	true	false	true
@@ -42662,6 +42730,8 @@ GCA_003012365.1	Scaffold	University of California, Davis	reference genome	2018-0
 GCA_032356045.1	Scaffold	Iridian Genomes	reference genome	2023-10-04	136944	Mediaster aequalis				true	false	true
 GCA_946800305.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2022-09-15	70936	Medicago arabica	51.4207	-0.3051	United Kingdom	true	true	true
 GCA_946800295.1	Contig	WELLCOME SANGER INSTITUTE		2022-09-15	70936	Medicago arabica	51.4207	-0.3051	United Kingdom	true	true	true
+GCA_990210756.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-08	75626	Medicago littoralis	52.24667	0.09822	United Kingdom	true	true	true
+GCA_990210757.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-12-08	75626	Medicago littoralis	52.24667	0.09822	United Kingdom	true	true	true
 GCA_061099545.1	Complete Genome	Henan Agricultural University	reference genome	2026-09-08	47085	Medicago lupulina			China	true	false	true
 GCA_958299785.1	Chromosome	WELLCOME SANGER INSTITUTE		2023-07-07	47085	Medicago lupulina	55.849033	-3.0261946	United Kingdom	true	true	true
 GCA_958299825.1	Contig	WELLCOME SANGER INSTITUTE		2023-07-07	47085	Medicago lupulina	55.849033	-3.0261946	United Kingdom	true	true	true
@@ -43396,6 +43466,7 @@ GCA_037953715.1	Contig	National Science and Technology Development Agency		2024-
 GCA_057814495.1	Scaffold	Instituto Nacional de Investigacion Agropecuaria (INIA)		2026-06-01	3435393	Metarhizium sp. ILB167	-34.351509	-56.744485	Uruguay	false	true	true
 GCA_057662235.1	Scaffold	Instituto Nacional de Investigacion Agropecuaria (INIA)		2026-05-20	3435394	Metarhizium sp. ILB182	-34.430093	-57.827293	Uruguay	false	true	true
 GCA_051529315.1	Scaffold	Technical University of Denmark		2025-07-24	3120206	Metarhizium sp. MUC4166			Sierra Leone	false	false	true
+GCA_062123564.1	Chromosome	East china normal university	reference genome	2026-12-12	3371	Metasequoia glyptostroboides	30.4336	108.6842	China	true	true	true
 GCA_003600395.1	Contig	SINGEK	reference genome	2018-09-26	2248764	Metchnikovella incurvata	66.29797	33.4629	Russia	true	true	true
 GCA_947359465.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2022-12-03	94026	Metellina segmentata	51.743419	-1.3003984	United Kingdom	true	true	true
 GCA_947359365.1	Contig	WELLCOME SANGER INSTITUTE		2022-11-27	94026	Metellina segmentata	51.743419	-1.3003984	United Kingdom	true	true	true
@@ -45139,6 +45210,7 @@ GCA_014461115.1	Contig	Academia Sinica	reference genome	2020-09-03	658473	Mycena
 GCA_001612595.1	Contig	KEIO UNIVERSITY		2016-04-02	658473	Mycena chlorophos	33.1	139.79	Japan	true	true	true
 GCA_963692855.1	Contig	The Genome Analysis Centre	reference genome	2023-12-11	2018698	Mycena citricolor	2.401866	-76.738102	Colombia	true	true	true
 GCA_003987915.1	Contig	Universidade de Sao Paulo		2018-12-31	2018698	Mycena citricolor			Costa Rica	true	false	true
+GCA_990210762.1	Scaffold	WELLCOME SANGER INSTITUTE	reference genome	2026-12-08	220801	Mycena crocata	51.696843	-2.6684037	United Kingdom	true	true	true
 GCA_029281795.1	Contig	DOE Joint Genome Institute		2023-03-20	220801	Mycena crocata				true	false	true
 GCA_029281465.1	Contig	DOE Joint Genome Institute	reference genome	2023-03-20	230806	Mycena epipterygia				true	false	true
 GCA_029281495.1	Contig	DOE Joint Genome Institute	reference genome	2023-03-20	858877	Mycena filopes				true	false	true
@@ -45821,7 +45893,7 @@ GCA_062067044.1	Contig	Lebanese American University		2026-10-28	5478	Nakaseomyce
 GCA_062067045.1	Contig	Lebanese American University		2026-10-28	5478	Nakaseomyces glabratus			Lebanon	true	false	true
 GCA_062067046.1	Contig	Lebanese American University		2026-10-28	5478	Nakaseomyces glabratus			Lebanon	true	false	true
 GCA_062067047.1	Contig	Lebanese American University		2026-10-28	5478	Nakaseomyces glabratus			Lebanon	true	false	true
-GCA_062114567.1	Contig	Infection Innovation Consortium (iiCON)		2026-12-08	5478	Nakaseomyces glabratus				true	false	true
+GCA_062114567.1	Contig	Infection Innovation Consortium (iiCON)		2026-12-08	5478	Nakaseomyces glabratus	53.4086	-2.9691	United Kingdom	true	true	true
 GCA_900096545.1	Contig	Technische Universitat Munchen - WZW		2017-10-25	5478	Nakaseomyces glabratus				true	false	true
 GCA_900166875.1	Contig	Technische Universitat Munchen - WZW		2017-10-25	5478	Nakaseomyces glabratus				true	false	true
 GCA_937870575.1	Contig	European Bioinformatics Institute		2023-01-12	5478	Nakaseomyces glabratus	37.4335	-122.1754	USA	true	true	true
@@ -46256,7 +46328,7 @@ GCA_016946835.1	Contig	DOE Joint Genome Institute	reference genome	2021-02-24	27
 GCA_050613775.1	Contig	DOE Joint Genome Institute		2025-05-29	3108450	Neocallimastix sp. 'constans'	34.414	-119.849	USA	false	true	true
 GCA_016612005.1	Scaffold	Cornell University		2021-01-11	1979465	Neocamarosporium betae	43.01667	-78.15989	USA	true	true	true
 GCA_053542265.1	Scaffold	Okinawa Institute of Science and Technology OIST	reference genome	2025-11-18	377960	Neocapritermes taracua			French Guiana	true	false	true
-GCA_040365845.2	Scaffold	Institute for Advanced Biosciences		2024-03-23	1592667	Neocaridina davidi				true	false	true
+GCA_040365845.3	Scaffold	Institute for Advanced Biosciences	reference genome	2024-03-23	1592667	Neocaridina davidi				true	false	true
 GCA_022814695.1	Scaffold	Jet Propulsion Laboratory, California Institute of Technology	reference genome	2022-04-04	1431937	Neocatenulostroma microsporum	34.11	-118.1752	USA	true	true	true
 GCA_030068015.2	Chromosome	China Agricultural University	reference genome	2023-08-24	2004850	Neoceratitis asiatica			China	true	false	true
 GCA_016271365.2	Chromosome	University of Konstanz	reference genome	2023-05-16	7892	Neoceratodus forsteri				true	false	true
@@ -47203,6 +47275,7 @@ GCA_048593345.1	Chromosome	University of Connecticut		2025-03-17	9315	Notamacrop
 GCA_904811105.1	Contig	AUSTRALIAN NATIONAL UNIVERSITY		2021-01-28	1960664	Notamacropus eugenii derbianus	-32.53	117.27	Australia	false	true	true
 GCA_904811045.1	Contig	AUSTRALIAN NATIONAL UNIVERSITY		2021-01-28	1960642	Notamacropus eugenii eugenii	-35.83	137.33	Australia	false	true	true
 GCA_904814355.1	Contig	AUSTRALIAN NATIONAL UNIVERSITY		2021-09-24	196387	Notamacropus irma	-34.33	116.45	Australia	true	true	true
+GCA_990211512.1	Scaffold	WELLCOME SANGER INSTITUTE	reference genome	2026-12-13	1960652	Notamacropus rufogriseus	51.5367	-0.1534	United Kingdom	true	true	true
 GCA_904811085.1	Contig	AUSTRALIAN NATIONAL UNIVERSITY		2021-01-28	88868	Notamacropus rufogriseus banksianus	-32.73	152.15	Australia	false	true	true
 GCA_904810775.1	Contig	AUSTRALIAN NATIONAL UNIVERSITY		2021-01-28	88869	Notamacropus rufogriseus rufogriseus			Australia	false	false	true
 GCA_018249215.1	Contig	Florida Museum of Natural History	reference genome	2021-05-03	2201715	Notamblyscirtes simius			USA	true	false	true
@@ -47260,7 +47333,7 @@ GCA_021642125.2	Scaffold	Agriculture and Agri-Food Canada	reference genome	2024-
 GCA_042082265.1	Scaffold	Kazimierz Wielki University	reference genome	2024-09-20	2025988	Nothophytophthora amphigynosa			Portugal	true	false	true
 GCA_001712635.2	Scaffold	University of Exeter		2018-10-17	2483409	Nothophytophthora sp. Chile5			Chile	false	false	true
 GCA_013398335.1	Scaffold	B10K Consortium	reference genome	2020-07-10	83376	Nothoprocta ornata			Peru	true	false	true
-GCA_013398315.1	Scaffold	B10K Consortium	reference genome	2020-07-10	2585814	Nothoprocta pentlandii			Peru	true	false	true
+GCA_013398315.1	Scaffold	B10K Consortium		2020-07-10	2585814	Nothoprocta pentlandii			Peru	true	false	true
 GCA_003342845.1	Scaffold	Harvard University	reference genome	2018-07-26	30464	Nothoprocta perdicaria				true	false	true
 GCA_965113045.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-01-24	1280467	Nothris verbascella	43.1814267	-1.3738871	France	true	true	true
 GCA_965113055.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-01-24	1280467	Nothris verbascella	43.1814267	-1.3738871	France	true	true	true
@@ -48342,6 +48415,7 @@ GCA_016625535.1	Chromosome	Guangxi Academy of Fishery Sciences		2021-01-19	47969
 GCA_043643405.1	Chromosome	Shanghai Ocean University		2024-10-24	47969	Oreochromis aureus				true	false	true
 GCA_029532605.1	Contig	University of California Santa Cruz	reference genome	2023-03-31	87886	Oreochromis grahami				true	false	true
 GCA_015111835.1	Scaffold	"""CICHLID~X"""	reference genome	2020-10-29	64543	Oreochromis malagarasi				true	false	true
+GCA_062109646.1	Chromosome	Southwest University	reference genome	2026-12-04	8127	Oreochromis mossambicus			China	true	false	true
 GCA_056776645.1	Scaffold	African Biogenome Project		2026-04-17	8127	Oreochromis mossambicus			South Africa	true	false	true
 GCA_922035795.1	Scaffold	Earlham Institute		2023-04-09	8127	Oreochromis mossambicus			Israel	true	false	true
 GCA_000188235.2	Chromosome	Broad Institute		2012-02-08	8128	Oreochromis niloticus				true	false	true
@@ -48394,6 +48468,7 @@ GCA_047713405.1	Scaffold	Iridian Genomes	reference genome	2025-02-12	39352	Origa
 GCA_040366195.1	Scaffold	University of Copenhagen	reference genome	2024-06-27	2479990	Origma robusta	-6.09526667	146.9157	Papua New Guinea	true	true	true
 GCA_013397895.1	Scaffold	B10K Consortium	reference genome	2020-07-10	720586	Origma solitaria	-33.05	150.28	Australia	true	true	true
 GCA_013400235.1	Scaffold	B10K Consortium	reference genome	2020-07-10	181099	Oriolus oriolus	45.08	36.99	Russia	true	true	true
+GCA_990209324.1	Scaffold	Museum fuer Naturkunde	reference genome	2026-11-28	292210	Oriolus xanthornus			India	true	false	true
 GCA_055770195.1	Scaffold	Bird 10,000 Genomes (B10K) consortium	reference genome	2026-03-10	380371	Oriturus superciliosus			Mexico	true	false	true
 GCA_977969415.1	Scaffold	B10K project		2026-02-03	380371	Oriturus superciliosus				true	false	true
 GCA_014119065.1	Contig	Jiangxi Agricultural University	reference genome	2020-08-10	83647	Orius insidiosus			USA	true	false	true
@@ -49135,7 +49210,7 @@ GCA_905339615.1	Scaffold	Observatoire Oceanologique de Banyuls		2021-03-26	70448
 GCA_905339625.1	Contig	Observatoire Oceanologique de Banyuls		2021-03-26	70448	Ostreococcus tauri			Mediterranean Sea	true	false	true
 GCA_905339635.1	Contig	Observatoire Oceanologique de Banyuls		2021-03-26	70448	Ostreococcus tauri			Mediterranean Sea	true	false	true
 GCA_905339685.1	Scaffold	Observatoire Oceanologique de Banyuls		2021-03-26	70448	Ostreococcus tauri			Mediterranean Sea	true	false	true
-GCA_977066015.1	Complete Genome	Piganeau		2026-07-01	70448	Ostreococcus tauri				true	false	true
+GCA_977066015.2	Complete Genome	Piganeau		2026-12-09	70448	Ostreococcus tauri				true	false	true
 GCA_004193835.2	Scaffold	Institute of Plant Physiology and Ecology,SIBS,CAS	reference genome	2019-02-13	93504	Ostrinia furnacalis			China	true	false	true
 GCA_038426615.1	Chromosome	China agricultureal university		2024-04-23	93504	Ostrinia furnacalis			China	true	false	true
 GCA_041937195.1	Chromosome	Sun Yat-sen University		2024-09-18	93504	Ostrinia furnacalis			China	true	false	true
@@ -49160,7 +49235,7 @@ GCA_058775565.1	Chromosome	University of Notre Dame		2026-07-02	13622	Ostrya vir
 GCA_036346275.1	Chromosome	Kunming Institute of Botany, CAS	reference genome	2024-02-02	464970	Otatea glauca			China	true	false	true
 GCA_951805005.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2023-06-02	347424	Othius punctulatus	51.772	-1.338	United Kingdom	true	true	true
 GCA_951805015.1	Scaffold	WELLCOME SANGER INSTITUTE		2023-06-02	347424	Othius punctulatus	51.772	-1.338	United Kingdom	true	true	true
-GCA_060712355.1	Chromosome	University of Copenhagen	reference genome	2026-09-01	187130	Otidiphaps nobilis			USA	true	false	true
+GCA_060712355.1	Chromosome	University of Copenhagen		2026-09-01	187130	Otidiphaps nobilis			USA	true	false	true
 GCA_060712335.1	Chromosome	University of Copenhagen		2026-09-01	187130	Otidiphaps nobilis			USA	true	false	true
 GCA_986177755.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-07-04	202102	Otiorhynchus armadillo	51.47	-0.18	United Kingdom	true	true	true
 GCA_986171855.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-07-05	202102	Otiorhynchus armadillo	51.47	-0.18	United Kingdom	true	true	true
@@ -50617,8 +50692,9 @@ GCA_964257305.1	Scaffold	Spribille Lab	reference genome	2024-09-21	235862	Parmot
 GCA_964257235.1	Scaffold	Spribille Lab	reference genome	2024-09-21	2486653	Parmotrema ultralucens	34.3736	-85.6922	USA	true	true	true
 GCA_964256175.1	Scaffold	Spribille Lab	reference genome	2024-09-21	768740	Parmotrema xanthinum	35.4372	-83.7481	USA	true	true	true
 GCA_018248475.1	Contig	Florida Museum of Natural History	reference genome	2021-05-03	218706	Parnara guttata			Myanmar	true	false	true
-GCA_907164705.1	Contig	Stockholm University	reference genome	2021-06-20	110799	Parnassius apollo			Italy	true	false	true
+GCA_990211495.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-13	110799	Parnassius apollo	45.192018	5.767793	France	true	true	true
 GCA_018252475.1	Contig	Florida Museum of Natural History		2021-05-03	110799	Parnassius apollo			Germany	true	false	true
+GCA_907164705.1	Contig	Stockholm University		2021-06-20	110799	Parnassius apollo			Italy	true	false	true
 GCA_033319125.1	Scaffold	Southwest Forestry University	reference genome	2023-11-03	76189	Parnassius glacialis			China	true	false	true
 GCA_018247895.1	Contig	Florida Museum of Natural History	reference genome	2021-05-03	214010	Parnassius honrathi			Tajikistan	true	false	true
 GCA_018246215.1	Contig	Florida Museum of Natural History		2021-05-03	2572212	Parnassius imperator regulus			China	false	false	true
@@ -50804,6 +50880,7 @@ GCA_034620365.1	Contig	Bigelow Laboratory for Ocean Sciences		2023-12-26	3019176
 GCA_963921195.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2024-01-05	559701	Pegoplata infirma	51.769	-1.328	United Kingdom	true	true	true
 GCA_963921205.1	Scaffold	WELLCOME SANGER INSTITUTE		2024-01-05	559701	Pegoplata infirma	51.769	-1.328	United Kingdom	true	true	true
 GCA_051314065.1	Chromosome	University of Maryland	reference genome	2025-07-14	150925	Pegoscapus hoffmeyeri	9.21	-79.84	Panama	true	true	true
+GCA_990211825.1	Chromosome	Genoscope	reference genome	2026-12-13	90068	Pegusa lascaris	47.5794874	-3.2622108	Atlantic Ocean	true	true	true
 GCA_054908185.1	Scaffold	Canada's national platform for genome sequencing and analysis	reference genome	2026-02-04	76720	Pekania pennanti			Canada	true	false	true
 GCA_047676605.1	Scaffold	Institute for Molecular and Cellular biology		2025-02-11	76720	Pekania pennanti				true	false	true
 GCA_054908165.1	Scaffold	Canada's national platform for genome sequencing and analysis		2026-02-04	76720	Pekania pennanti			Canada	true	false	true
@@ -50812,12 +50889,13 @@ GCA_963924465.1	Scaffold	WELLCOME SANGER INSTITUTE		2024-01-25	400838	Pelagia no
 GCA_019702425.1	Scaffold	New York University AbuDhabi, UAE		2021-08-19	35679	Pelagococcus subviridis				true	false	true
 GCA_918797485.2	Complete Genome	Genoscope CEA	reference genome	2026-03-13	35677	Pelagomonas calceolata				true	false	true
 GCA_055505165.1	Contig	J. Crag Venter Institute		2026-02-25	35677	Pelagomonas calceolata	30.8333	-136.8333	Pacific Ocean	true	true	true
+GCA_990135488.1	Chromosome	Genoscope		2026-12-09	3465516	Pelagomonas sp. RCC1062	-9.07	-136.98	Pacific Ocean	false	true	true
 GCA_988442045.1	Chromosome	Genoscope		2026-10-16	3451525	Pelagomonas sp. RCC108	-16	-150	Pacific Ocean	false	true	true
 GCA_988563955.1	Chromosome	Genoscope		2026-10-20	3451528	Pelagomonas sp. RCC985	-8.33	-141.25	Pacific Ocean	false	true	true
 GCA_988570505.1	Chromosome	Genoscope		2026-10-16	3451528	Pelagomonas sp. RCC985	-8.33	-141.25	Pacific Ocean	false	true	true
 GCA_978041885.1	Chromosome	Genoscope		2026-01-25	1606638	Pelagomonas sp. RCC986	-8.33	-141.25	Pacific Ocean	false	true	true
 GCA_026770575.1	Scaffold	DOE Joint Genome Institute		2022-12-09	483370	Pelagophyceae sp. CCMP2097				false	false	true
-GCA_036897465.1	Contig	The University of Texas at Austin	reference genome	2024-02-28	59866	Pelargonium australe			USA	true	false	true
+GCA_036897465.1	Contig	The University of Texas at Austin		2024-02-28	59866	Pelargonium australe			USA	true	false	true
 GCA_036897665.1	Contig	The University of Texas at Austin	reference genome	2024-02-28	73188	Pelargonium citronellum			USA	true	false	true
 GCA_036897625.1	Contig	The University of Texas at Austin	reference genome	2024-02-28	28968	Pelargonium cotyledonis			USA	true	false	true
 GCA_036897565.1	Contig	The University of Texas at Austin	reference genome	2024-02-28	59873	Pelargonium exstipulatum			USA	true	false	true
@@ -51773,7 +51851,7 @@ GCA_966183875.1	Chromosome	WELLCOME SANGER INSTITUTE		2025-08-23	244290	Peridrom
 GCA_043678795.1	Contig	West Virginia University	reference genome	2024-10-23	3367737	Periglandula clandestina	39.64521178	-79.96985169	USA	true	true	true
 GCA_000222875.2	Contig	University of Kentucky, Dept of Plant Pathology	reference genome	2011-08-03	1037531	Periglandula ipomoeae IasaF13				false	false	true
 GCA_989516905.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-10-21	495380	Perilissus albitarsis	51.16	0.31	United Kingdom	true	true	true
-GCA_062112556.1	Chromosome	Kangwon National University	reference genome	2026-12-07	48386	Perilla frutescens				true	false	true
+GCA_062112556.1	Chromosome	Kangwon National University	reference genome	2026-12-07	48386	Perilla frutescens			South Korea	true	false	true
 GCA_026008535.1	Scaffold	Laboratory of Genome Informatics Graduate School of Integrated Sciences for Life, Hiroshima University		2022-09-22	48386	Perilla frutescens	34.42	132.7	Japan	true	true	true
 GCA_026074415.1	Contig	Laboratory of Genome Informatics Graduate School of Integrated Sciences for Life, Hiroshima University		2022-09-21	48386	Perilla frutescens	34.42	132.7	Japan	true	true	true
 GCA_019511825.2	Scaffold	Institute of Chinese Materia Medica		2021-11-02	151328	Perilla frutescens var. frutescens			China	false	false	true
@@ -52312,6 +52390,7 @@ GCA_982553125.1	Scaffold	Center for Evolutionary Hologenomics, University of Cop
 GCA_035592055.1	Scaffold	Iridian Genomes	reference genome	2024-01-11	321058	Phalcoboenus megalopterus				true	false	true
 GCA_905147815.2	Chromosome	Wellcome Sanger Institute	reference genome	2021-08-16	753216	Phalera bucephala	51.764	-1.327	United Kingdom	true	true	true
 GCA_905147805.2	Scaffold	Wellcome Sanger Institute		2021-08-16	753216	Phalera bucephala	51.764	-1.327	United Kingdom	true	true	true
+GCA_990211786.1	Chromosome	WELLCOME SANGER INSTITUTE		2026-12-13	2561596	Phalera bucephaloides	47.9539	16.7747	Austria	true	true	true
 GCA_977013135.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-11-08	1470699	Phaleria cadaverina	52.73	1.69	United Kingdom	true	true	true
 GCA_977013325.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-11-08	1470699	Phaleria cadaverina	52.73	1.69	United Kingdom	true	true	true
 GCA_046118275.1	Scaffold	Iridian Genomes	reference genome	2024-12-16	3001649	Phalloceros buckupi			Brazil	true	false	true
@@ -52705,6 +52784,8 @@ GCA_001014415.1	Scaffold	UC Berkeley	reference genome	2015-05-28	462259	Phortica
 GCA_037040045.1	Scaffold	Stanford University	reference genome	2024-03-06	3079902	Phorticella flavipennis			Japan	true	false	true
 GCA_944588485.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2022-07-13	414934	Phosphuga atrata	51.774	-1.337	United Kingdom	true	true	true
 GCA_944567605.1	Scaffold	WELLCOME SANGER INSTITUTE		2022-07-13	414934	Phosphuga atrata	51.774	-1.337	United Kingdom	true	true	true
+GCA_990211835.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-13	1594331	Photedes fluxa	59.836	23.0228	Finland	true	true	true
+GCA_990211784.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-12-13	1594331	Photedes fluxa	59.836	23.0228	Finland	true	true	true
 GCA_964662195.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-01-02	988148	Photedes minima	51.772	-1.338	United Kingdom	true	true	true
 GCA_964662255.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-01-03	988148	Photedes minima	51.772	-1.338	United Kingdom	true	true	true
 GCA_008802855.1	Scaffold	Photinus pyralis genome working group	reference genome	2019-10-02	7054	Photinus pyralis	40.3065	-74.74831	USA	true	true	true
@@ -53311,20 +53392,20 @@ GCA_046861845.1	Scaffold	Oregon State University		2025-01-21	164328	Phytophthora
 GCA_046861995.1	Scaffold	Oregon State University		2025-01-21	164328	Phytophthora ramorum			Japan	true	false	true
 GCA_046862035.1	Scaffold	Oregon State University		2025-01-21	164328	Phytophthora ramorum			Viet Nam	true	false	true
 GCA_062042572.1	Contig	University of California, Davis		2026-10-15	164328	Phytophthora ramorum			USA	true	false	true
-GCA_062115316.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum				true	false	true
-GCA_062115317.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum				true	false	true
-GCA_062115318.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum				true	false	true
-GCA_062115319.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum				true	false	true
-GCA_062115320.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum				true	false	true
-GCA_062115321.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum				true	false	true
-GCA_062115322.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum				true	false	true
-GCA_062115323.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum				true	false	true
-GCA_062115327.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum				true	false	true
-GCA_062115334.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum				true	false	true
-GCA_062115336.1	Complete Genome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum				true	false	true
-GCA_062115337.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum				true	false	true
-GCA_062115346.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum				true	false	true
-GCA_062115349.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum				true	false	true
+GCA_062115316.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum			USA	true	false	true
+GCA_062115317.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum			USA	true	false	true
+GCA_062115318.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum			USA	true	false	true
+GCA_062115319.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum			USA	true	false	true
+GCA_062115320.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum			USA	true	false	true
+GCA_062115321.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum			USA	true	false	true
+GCA_062115322.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum			Canada	true	false	true
+GCA_062115323.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum			USA	true	false	true
+GCA_062115327.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum			USA	true	false	true
+GCA_062115334.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum			Canada	true	false	true
+GCA_062115336.1	Complete Genome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum			Canada	true	false	true
+GCA_062115337.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum			Canada	true	false	true
+GCA_062115346.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum			USA	true	false	true
+GCA_062115349.1	Chromosome	United States department of Agriculture		2026-12-08	164328	Phytophthora ramorum			USA	true	false	true
 GCA_062042574.1	Contig	University of California, Davis	reference genome	2026-10-15	1185511	Phytophthora riparia			USA	true	false	true
 GCA_062042586.1	Contig	University of California, Davis	reference genome	2026-10-15	244167	Phytophthora rosacearum	37.352121	-121.911367	USA	true	true	true
 GCA_042082915.1	Scaffold	Kazimierz Wielki University		2024-09-20	244167	Phytophthora rosacearum			USA	true	false	true
@@ -53374,6 +53455,7 @@ GCA_022496125.1	Scaffold	Oregon State University		2022-03-07	67595	Phytophthora 
 GCA_016169935.1	Contig	Crop Sciences of CAAS		2020-12-21	246205	Phytophthora vignae f. sp. adzukicola			China	false	false	true
 GCA_016169955.1	Contig	Crop Sciences of CAAS	reference genome	2020-12-21	2501433	Phytophthora vignae f. sp. vignae			China	false	false	true
 GCA_000439335.1	Scaffold	Tree Aggressors Identification using Genomic Approaches	reference genome	2013-07-23	299392	Phytophthora x alni				false	false	true
+GCA_990179032.1	Scaffold	Friedrich-Alexander-University Erlangen-Nuremberg	reference genome	2026-12-03	53983	Phytophthora x cambivora			Japan	false	false	true
 GCA_000443045.1	Scaffold	Tree Aggressors Identification using Genomic Approaches		2013-08-07	53983	Phytophthora x cambivora				false	false	true
 GCA_033557925.1	Contig	California State Polytechnic University, Humboldt		2023-11-13	53983	Phytophthora x cambivora			USA	false	false	true
 GCA_042083235.1	Scaffold	Kazimierz Wielki University		2024-09-20	53983	Phytophthora x cambivora			Italy	false	false	true
@@ -53571,7 +53653,7 @@ GCA_001661235.1	Scaffold	JGI-PSF	reference genome	2016-09-09	763406	Pichia membr
 GCA_030570355.1	Scaffold	UW-Madison	reference genome	2023-07-31	53656	Pichia nakasei			USA	true	false	true
 GCA_003705495.1	Scaffold	UW-Madison		2018-10-31	53656	Pichia nakasei			USA	true	false	true
 GCA_030573035.1	Scaffold	UW-Madison	reference genome	2023-07-31	2860398	Pichia nanzhaoensis			USA	true	false	true
-GCA_030570285.1	Scaffold	UW-Madison	reference genome	2023-07-31	4921	Pichia norvegensis			USA	true	false	true
+GCA_030570285.1	Scaffold	UW-Madison		2023-07-31	4921	Pichia norvegensis			USA	true	false	true
 GCA_003339405.1	Scaffold	University College Dublin		2018-07-24	4921	Pichia norvegensis			Norway	true	false	true
 GCA_003705465.1	Scaffold	UW-Madison		2018-10-31	4921	Pichia norvegensis			USA	true	false	true
 GCA_051996985.1	Contig	University of Pavia		2025-08-13	4921	Pichia norvegensis	45.19626912	9.14884092	Italy	true	true	true
@@ -55368,6 +55450,8 @@ GCA_976984665.1	Chromosome	WELLCOME SANGER INSTITUTE		2025-10-26	99363	Potamoget
 GCA_976984765.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-10-27	99363	Potamogeton nodosus	51.436862	-0.90049313	United Kingdom	true	true	true
 GCA_977036025.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-11-13	55320	Potamogeton perfoliatus	55.911282	-2.171141	United Kingdom	true	true	true
 GCA_977036035.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-11-13	55320	Potamogeton perfoliatus	55.911282	-2.171141	United Kingdom	true	true	true
+GCA_990210766.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-08	246704	Potamogeton praelongus	52.14188	-3.45605	United Kingdom	true	true	true
+GCA_990210750.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-12-08	246704	Potamogeton praelongus	52.14188	-3.45605	United Kingdom	true	true	true
 GCA_965644125.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-07-27	246702	Potamogeton pusillus	56.001214	-3.8403892	United Kingdom	true	true	true
 GCA_965644155.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-07-24	246702	Potamogeton pusillus	56.001214	-3.8403892	United Kingdom	true	true	true
 GCA_965663725.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-08-23	397083	Potamogeton trichoides	56.001948	-3.8430061	United Kingdom	true	true	true
@@ -55491,7 +55575,7 @@ GCA_965112465.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-01-23	347445	Prionychus
 GCA_034691745.1	Contig	LOEWE Centre for Translational Biodiversity Genomics	reference genome	2023-12-27	288633	Prismatolaimus dolichurus			Germany	true	false	true
 GCA_060421245.1	Scaffold	National Parks Board Singapore	reference genome	2026-08-25	1504481	Prismatomeris glabra			Singapore	true	false	true
 GCA_045781885.1	Contig	BGI-SZ	reference genome	2024-12-06	681932	Pristella maxillaris			China	true	false	true
-GCA_056506795.1	Chromosome	Minderoo OceanOmics Centre at University of the Western Australia	reference genome	2026-04-01	1609310	Pristigenys meyeri			Australia	true	false	true
+GCA_056506795.1	Chromosome	Minderoo OceanOmics Centre at University of the Western Australia		2026-04-01	1609310	Pristigenys meyeri			Australia	true	false	true
 GCA_056506805.1	Chromosome	Minderoo OceanOmics Centre at University of the Western Australia		2026-04-01	1609310	Pristigenys meyeri			Australia	true	false	true
 GCA_965278355.2	Scaffold	Saint George's University, School of Veterinary Medicine, Department of Pathobiology, Next Generation Sequencing Laboratory	reference genome	2025-05-12	448649	Pristimantis euphronides			Grenada	true	false	true
 GCA_056904375.1	Scaffold	Iridian Genomes	reference genome	2026-04-27	448701	Pristimantis inguinalis			Guyana	true	false	true
@@ -56773,8 +56857,8 @@ GCA_947044835.1	Scaffold	Institute of Biotechnology, University of Helsinki		202
 GCA_059488705.1	Chromosome	University of Oulu	reference genome	2026-07-16	248495	Pusa saimensis	61.78	28.93	Finland	true	true	true
 GCA_947044825.1	Contig	Institute of Biotechnology, University of Helsinki		2023-02-03	248495	Pusa saimensis	29.3	61.8	Finland	true	true	true
 GCA_028975605.1	Chromosome	Institute for Molecular and Cellular biology	reference genome	2023-03-08	9719	Pusa sibirica				true	false	true
-GCA_062087362.1	Scaffold	University of Florida	reference genome	2026-11-16	249565	Puto albicans			USA	true	false	true
-GCA_062087359.1	Scaffold	University of Florida	reference genome	2026-11-16	3739503	Puto arctostaphyli			USA	true	false	true
+GCA_062087362.1	Scaffold	University of Florida		2026-11-16	249565	Puto albicans			USA	true	false	true
+GCA_062087359.1	Scaffold	University of Florida		2026-11-16	3739503	Puto arctostaphyli			USA	true	false	true
 GCA_022814085.1	Scaffold	University of Graz	reference genome	2022-04-04	2918520	Puttea exsequens	56.584167	-119.709717	Canada	true	true	true
 GCA_964257365.1	Scaffold	Spribille Lab		2024-09-21	2918520	Puttea exsequens	56.584167	-119.709717	Canada	true	true	true
 GCA_016920855.2	Contig	South China Botanical Garden	reference genome	2024-08-12	112807	Puya raimondii	-16.166986	-70.582489	Peru	true	true	true
@@ -58076,7 +58160,8 @@ GCA_982319585.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-03-22
 GCA_982319545.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-03-22	223863	Raja microocellata	50.32529	-4.2363	United Kingdom	true	true	true
 GCA_980250545.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-02-28	27588	Raja montagui	50.72	-5.535	United Kingdom	true	true	true
 GCA_980251185.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-02-28	27588	Raja montagui	50.72	-5.535	United Kingdom	true	true	true
-GCA_982398595.1	Scaffold	Centre Balear de Biodiversitat - Universitat de les Illes Balears	reference genome	2026-06-18	223860	Raja radula	39.548251	2.657928	Mediterranean Sea	true	true	true
+GCA_987086435.1	Chromosome	Centre Balear de Biodiversitat - Universitat de les Illes Balears	reference genome	2026-12-10	223860	Raja radula	39.548251	2.657928	Mediterranean Sea	true	true	true
+GCA_982398595.1	Scaffold	Centre Balear de Biodiversitat - Universitat de les Illes Balears		2026-06-18	223860	Raja radula	39.548251	2.657928	Mediterranean Sea	true	true	true
 GCA_980436725.1	Chromosome	Genoscope	reference genome	2026-02-28	182855	Raja undulata			Atlantic Ocean	true	false	true
 GCA_965250365.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-04-20	54496	Rallus aquaticus	50.86	-0.55	United Kingdom	true	true	true
 GCA_045838395.1	Scaffold	Bird 10,000 Genomes (B10K) consortium		2024-12-09	54496	Rallus aquaticus			Denmark	true	false	true
@@ -58135,7 +58220,7 @@ GCA_052815355.1	Chromosome	Hubei Key Laboratory of Genetic Regulation and Integr
 GCA_062067062.1	Complete Genome	Liaoning University of Traditional Chinese Medicine	reference genome	2026-10-28	71582	Rana dybowskii			China	true	false	true
 GCA_982398585.1	Chromosome	Centro Nacional de Análisis Genómico	reference genome	2026-04-12	147302	Rana italica	42.25302	12.06477	Italy	true	true	true
 GCA_982398565.1	Chromosome	Centro Nacional de Análisis Genómico		2026-04-12	147302	Rana italica	42.25302	12.06477	Italy	true	true	true
-GCA_029574335.1	Chromosome	Anhui University	reference genome	2023-04-09	670907	Rana kukunoris			China	true	false	true
+GCA_029574335.1	Chromosome	Anhui University		2023-04-09	670907	Rana kukunoris			China	true	false	true
 GCA_029206835.1	Chromosome	Pacific Biosciences	reference genome	2023-03-14	160500	Rana muscosa				true	false	true
 GCA_009802015.1	Scaffold	University of California, Berkeley		2019-12-27	8407	Rana temporaria			Spain	true	false	true
 GCA_058280865.1	Chromosome	NaN		2026-06-18	8407	Rana temporaria			Turkey	true	false	true
@@ -58387,9 +58472,9 @@ GCA_003343005.1	Scaffold	Harvard University	reference genome	2018-07-26	8797	Rhe
 GCA_003342835.1	Scaffold	Harvard University		2018-07-26	8795	Rhea pennata				true	false	true
 GCA_028389875.1	Chromosome	Vertebrate Genomes Project	reference genome	2023-02-06	8795	Rhea pennata	32.73547391	-117.14903527	USA	true	true	true
 GCA_028389885.1	Contig	Vertebrate Genomes Project		2023-02-01	8795	Rhea pennata	32.73547391	-117.14903527	USA	true	true	true
-GCA_062120660.1	Chromosome	Louisiana State University	reference genome	2026-12-09	468512	Rhegmatorhina hoffmannsi				true	false	true
+GCA_062120660.1	Chromosome	Louisiana State University	reference genome	2026-12-09	468512	Rhegmatorhina hoffmannsi			Brazil	true	false	true
 GCA_013398505.2	Chromosome	Louisiana State University		2021-04-30	468512	Rhegmatorhina hoffmannsi	-7.68	-58.27	Brazil	true	true	true
-GCA_062120659.1	Chromosome	Louisiana State University		2026-12-09	468512	Rhegmatorhina hoffmannsi				true	false	true
+GCA_062120659.1	Chromosome	Louisiana State University		2026-12-09	468512	Rhegmatorhina hoffmannsi			Brazil	true	false	true
 GCA_027886185.1	Contig	Wuhan Botanical Garden	reference genome	2023-01-17	137697	Rheum nobile			China	true	false	true
 GCA_977072125.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2025-12-05	934890	Rheumaptera cervinalis	50.035903	13.872476	Czech Republic	true	true	true
 GCA_977072265.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-12-05	934890	Rheumaptera cervinalis	50.035903	13.872476	Czech Republic	true	true	true
@@ -58398,6 +58483,8 @@ GCA_964273725.1	Scaffold	WELLCOME SANGER INSTITUTE		2024-10-04	691601	Rheumapter
 GCA_964235345.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2024-08-31	572890	Rheumaptera undulata	52.69	1.45	United Kingdom	true	true	true
 GCA_964235355.1	Scaffold	WELLCOME SANGER INSTITUTE		2024-08-29	572890	Rheumaptera undulata	52.69	1.45	United Kingdom	true	true	true
 GCA_020746875.1	Contig	DOE Joint Genome Institute		2021-11-05	2042821	Rhexocercosporidium sp. MPI-PUGE-AT-0058			Germany	false	false	true
+GCA_990210755.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-08	1870287	Rhigognostis incarnatella	61.5529	21.6494	Finland	true	true	true
+GCA_990210753.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-12-08	1870287	Rhigognostis incarnatella	61.5529	21.6494	Finland	true	true	true
 GCA_963989365.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2024-03-14	2922074	Rhimphoctona megacephalus	52.38	-2.42	United Kingdom	true	true	true
 GCA_963989425.1	Contig	WELLCOME SANGER INSTITUTE		2024-03-14	2922074	Rhimphoctona megacephalus	52.38	-2.42	United Kingdom	true	true	true
 GCA_030265395.1	Scaffold	Iridian Genomes	reference genome	2023-06-13	3025902	Rhina ancylostomus				true	false	true
@@ -58554,7 +58641,7 @@ GCA_057929785.1	Contig	Virginia Polytechnic Institute and State University		2026
 GCA_057929855.1	Contig	Virginia Polytechnic Institute and State University		2026-06-04	456999	Rhizoctonia solani			USA	true	false	true
 GCA_057929875.1	Contig	Virginia Polytechnic Institute and State University		2026-06-04	456999	Rhizoctonia solani			USA	true	false	true
 GCA_057929905.1	Contig	Virginia Polytechnic Institute and State University		2026-06-04	456999	Rhizoctonia solani			USA	true	false	true
-GCA_062114611.1	Scaffold	ICAR-IARI, new delhi		2026-12-08	456999	Rhizoctonia solani				true	false	true
+GCA_062114611.1	Scaffold	ICAR-IARI, new delhi		2026-12-08	456999	Rhizoctonia solani	23.914032	91.320966	India	true	true	true
 GCA_905219545.1	Scaffold	KING ABDULLAH UNIVERSITY OF SCIENCE AND TECHNOLOGY		2021-03-19	456999	Rhizoctonia solani				true	false	true
 GCA_905219565.1	Scaffold	KING ABDULLAH UNIVERSITY OF SCIENCE AND TECHNOLOGY		2021-03-19	456999	Rhizoctonia solani				true	false	true
 GCA_905219575.1	Scaffold	KING ABDULLAH UNIVERSITY OF SCIENCE AND TECHNOLOGY		2021-03-19	456999	Rhizoctonia solani				true	false	true
@@ -59407,7 +59494,7 @@ GCA_025331145.1	Scaffold	Beijing Forestry University		2022-09-20	74628	Rosa pers
 GCA_047833095.1	Complete Genome	Beijing Forestry University		2025-02-18	74628	Rosa persica	44.1753	86.7459	China	true	true	true
 GCA_054553905.1	Chromosome	Chinese Academy of Agricultural Sciences	reference genome	2026-01-20	127555	Rosa phoenicia			China	true	false	true
 GCA_054553915.1	Chromosome	Chinese Academy of Agricultural Sciences		2026-01-20	127555	Rosa phoenicia			China	true	false	true
-GCA_062113356.1	Complete Genome	Shanghai Institute for Biomedical and Pharmaceutical Technologies	reference genome	2026-12-08	74654	Rosa roxburghii				true	false	true
+GCA_062113356.1	Complete Genome	Shanghai Institute for Biomedical and Pharmaceutical Technologies	reference genome	2026-12-08	74654	Rosa roxburghii			China	true	false	true
 GCA_054554685.1	Chromosome	Chinese Academy of Agricultural Sciences		2026-01-20	74654	Rosa roxburghii			China	true	false	true
 GCA_054554805.1	Chromosome	Chinese Academy of Agricultural Sciences		2026-01-20	74654	Rosa roxburghii			China	true	false	true
 GCA_982936535.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-06-14	74636	Rosa rubiginosa	51.4774	-0.2922	United Kingdom	true	true	true
@@ -59431,6 +59518,8 @@ GCA_029294465.1	Scaffold	Helmholtz Centre for Environmental Research - UFZ		2023
 GCA_029294495.1	Scaffold	Helmholtz Centre for Environmental Research - UFZ		2023-03-20	2922363	Rosaceae sp.			France	false	false	true
 GCA_029294505.1	Scaffold	Helmholtz Centre for Environmental Research - UFZ		2023-03-20	2922363	Rosaceae sp.			France	false	false	true
 GCA_029294515.1	Scaffold	Helmholtz Centre for Environmental Research - UFZ		2023-03-20	2922363	Rosaceae sp.			France	false	false	true
+GCA_990211487.1	Chromosome	Swiss Institute of Bioinformatics	reference genome	2026-12-10	1400418	Rosalia alpina	46.1327	7.03163	Switzerland	true	true	true
+GCA_990211485.1	Chromosome	Swiss Institute of Bioinformatics		2026-12-10	1400418	Rosalia alpina	46.1327	7.03163	Switzerland	true	true	true
 GCA_037954035.1	Contig	University of Memphis	reference genome	2024-04-05	3116773	Rosalia funebris			USA	true	false	true
 GCA_021209875.1	Contig	Wageningen University and Research	reference genome	2021-12-14	77044	Rosellinia necatrix	18.963769	-99.612868	Mexico	true	true	true
 GCA_001445595.3	Scaffold	NARO Institute of Fruit Tree Science		2017-02-01	77044	Rosellinia necatrix			Japan	true	false	true
@@ -62336,7 +62425,7 @@ GCA_046244995.1	Scaffold	Iridian Genomes	reference genome	2024-12-21	143165	Sarg
 GCA_964261315.1	Contig	Genoscope		2024-09-07	143165	Sargassum natans				true	false	true
 GCA_046269565.1	Scaffold	Iridian Genomes	reference genome	2024-12-24	115959	Sargassum obtusifolium				true	false	true
 GCA_046270705.1	Scaffold	Iridian Genomes	reference genome	2024-12-25	143166	Sargassum platycarpum			Puerto Rico	true	false	true
-GCA_978015465.1	Contig	Indian Biological Data Centre	reference genome	2026-02-01	1442163	Sargassum wightii			India	true	false	true
+GCA_978015465.1	Contig	Indian Biological Data Centre		2026-02-01	1442163	Sargassum wightii			India	true	false	true
 GCA_051994385.1	Scaffold	Fish10K	reference genome	2025-08-13	47712	Sargocentron spiniferum			Indian Ocean	true	false	true
 GCA_015106635.1	Scaffold	"""CICHLID~X"""	reference genome	2020-10-29	311502	Sargochromis carlottae				true	false	true
 GCA_978965805.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-02-26	931498	Sargus bipunctatus	51.764	-1.337	United Kingdom	true	true	true
@@ -64210,6 +64299,8 @@ GCA_009849815.1	Contig	McGill University		2020-01-10	172263	Solanum bukasovii			
 GCA_037074985.1	Chromosome	Obihiro Univerisity of Agriculture and Veterinary Medicine	reference genome	2024-03-13	147425	Solanum bulbocastanum			Japan	true	false	true
 GCA_035048845.1	Chromosome	Oregon state university		2024-01-04	147425	Solanum bulbocastanum	19.8333	-101.7167	Mexico	true	true	true
 GCA_036250365.1	Contig	McGill University		2024-01-29	147425	Solanum bulbocastanum			Mexico	true	false	true
+GCA_965648605.1	Contig	James Hutton Institute		2026-11-27	147425	Solanum bulbocastanum			United Kingdom	true	false	true
+GCA_965648675.1	Scaffold	James Hutton Institute		2026-11-27	147425	Solanum bulbocastanum			United Kingdom	true	false	true
 GCA_052675115.1	Contig	Chinese Academy of Agricultural Sciences	reference genome	2025-09-16	856892	Solanum cajamarquense			Peru	true	false	true
 GCA_055798155.1	Contig	McGill University		2026-03-11	856892	Solanum cajamarquense			Peru	true	false	true
 GCA_052675075.1	Contig	Chinese Academy of Agricultural Sciences	reference genome	2025-09-16	315336	Solanum candolleanum			Peru	true	false	true
@@ -64511,6 +64602,7 @@ GCA_947439655.1	Contig	James Hutton Institute		2023-12-11	4113	Solanum tuberosum
 GCA_965362155.1	Contig	James Hutton Institute		2025-08-12	4113	Solanum tuberosum				true	false	true
 GCA_965362165.1	Contig	James Hutton Institute		2025-06-06	4113	Solanum tuberosum				true	false	true
 GCA_965363215.1	Scaffold	James Hutton Institute		2025-08-12	4113	Solanum tuberosum			United Kingdom	true	false	true
+GCA_989187385.1	Scaffold	James Hutton Institute		2026-11-27	4113	Solanum tuberosum			United Kingdom	true	false	true
 GCA_009849705.1	Scaffold	McGill University		2020-01-10	80418	Solanum tuberosum subsp. andigenum			Peru	false	false	true
 GCA_009849725.1	Contig	McGill University		2020-01-10	80418	Solanum tuberosum subsp. andigenum			Peru	false	false	true
 GCA_041222595.1	Chromosome	Corporacion Colombiana de Investigacion Agropecuaria (AGROSAVIA)		2024-08-13	80418	Solanum tuberosum subsp. andigenum			Colombia	false	false	true
@@ -65001,9 +65093,9 @@ GCA_965284705.1	Scaffold	WELLCOME SANGER INSTITUTE		2025-05-20	3562	Spinacia ole
 GCA_965284715.1	Chromosome	WELLCOME SANGER INSTITUTE		2025-05-31	3562	Spinacia oleracea	52.994	-4.4363	United Kingdom	true	true	true
 GCA_058226115.1	Chromosome	Institute of Vegetables and Flowers, CAAS	reference genome	2026-06-16	1072235	Spinacia tetrandra			Turkmenistan	true	false	true
 GCA_025094145.1	Contig	DOE Joint Genome Institute	reference genome	2022-09-08	101115	Spinellus fusiger				true	false	true
+GCA_057929085.1	Chromosome	Sun Yat-san Univerity	reference genome	2026-06-04	221414	Spinibarbus caldwelli			China	true	false	true
 GCA_039654775.1	Chromosome	Xiamen University		2024-05-17	221414	Spinibarbus caldwelli			China	true	false	true
 GCA_044721935.1	Contig	Nanchang University		2024-11-08	221414	Spinibarbus caldwelli			China	true	false	true
-GCA_057929085.1	Chromosome	Sun Yat-san Univerity	reference genome	2026-06-04	221414	Spinibarbus caldwelli			China	true	false	true
 GCA_055683245.1	Chromosome	CSIRO	reference genome	2026-03-04	420296	Spinifex sericeus	-33.97737	151.22804	Australia	true	true	true
 GCA_055683215.1	Chromosome	CSIRO		2026-03-04	420296	Spinifex sericeus	-33.97737	151.22804	Australia	true	true	true
 GCA_034780675.1	Scaffold	Iridian Genomes	reference genome	2023-12-28	175928	Spinus atriceps				true	false	true
@@ -65704,7 +65796,7 @@ GCA_041731375.1	Scaffold	Iridian Genomes	reference genome	2024-09-03	127944	Stiz
 GCA_053541775.1	Contig	Okinawa Institute of Science and Technology OIST	reference genome	2025-11-18	2910475	Stolotermes victoriensis			Australia	true	false	true
 GCA_051403535.1	Scaffold	Canada's national platform for genome sequencing and analysis	reference genome	2025-07-18	61748	Stoloteuthis leucoptera			Canada	true	false	true
 GCA_051403515.1	Scaffold	Canada's national platform for genome sequencing and analysis		2025-07-18	61748	Stoloteuthis leucoptera			Canada	true	false	true
-GCA_062087360.1	Scaffold	University of Florida	reference genome	2026-11-16	3686943	Stomacoccus platani			USA	true	false	true
+GCA_062087360.1	Scaffold	University of Florida		2026-11-16	3686943	Stomacoccus platani			USA	true	false	true
 GCA_015708495.1	Scaffold	"""CICHLID~X"""	reference genome	2020-12-01	143659	Stomatepia pindu				true	false	true
 GCA_019775895.2	Scaffold	IRIDIAN GENOMES	reference genome	2022-09-26	112284	Stomatorhinus ivindoensis				true	false	true
 GCA_026784285.1	Scaffold	IRIDIAN GENOMES	reference genome	2022-12-09	112160	Stomatorhinus walkeri				true	false	true
@@ -67875,6 +67967,7 @@ GCA_059628265.1	Contig	Harvard University	reference genome	2026-07-27	94827	Tina
 GCA_032466555.1	Scaffold	Iridian Genomes	reference genome	2023-10-10	30468	Tinamus major				true	false	true
 GCA_061535325.1	Complete Genome	Onemore Technology Co., Ltd.	reference genome	2026-09-21	27717	Tinca tinca				true	false	true
 GCA_037022345.1	Contig	CSIRO Applied Genomics Initiative		2024-03-05	27717	Tinca tinca	-37.250281	144.440324	Australia	true	true	true
+GCA_986639505.1	Chromosome	Hunan Normal University, College of Life Sciences		2026-11-30	27717	Tinca tinca			China	true	false	true
 GCA_948150575.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2023-01-18	41014	Tinea pellionella	51.772	-1.338	United Kingdom	true	true	true
 GCA_948150625.1	Contig	WELLCOME SANGER INSTITUTE		2023-01-18	41014	Tinea pellionella	51.772	-1.338	United Kingdom	true	true	true
 GCA_910589645.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2021-07-06	1101063	Tinea semifulvella	51.775	-1.323	United Kingdom	true	true	true
@@ -70132,6 +70225,7 @@ GCA_964341025.1	Scaffold	WELLCOME SANGER INSTITUTE	reference genome	2024-11-21	1
 GCA_964340995.1	Chromosome	WELLCOME SANGER INSTITUTE		2024-11-21	1002969	Udea numeralis	41.640539	2.350776	Spain	true	true	true
 GCA_947369235.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2022-12-04	1002971	Udea olivalis	51.775	-1.315	United Kingdom	true	true	true
 GCA_947369245.1	Contig	WELLCOME SANGER INSTITUTE		2022-11-27	1002971	Udea olivalis	51.775	-1.315	United Kingdom	true	true	true
+GCA_990210553.1	Chromosome	WELLCOME SANGER INSTITUTE	reference genome	2026-12-07	1002996	Udea uliginosalis	46.7344564	10.4376759	Italy	true	true	true
 GCA_990210558.1	Scaffold	WELLCOME SANGER INSTITUTE		2026-12-06	1002996	Udea uliginosalis	46.7344564	10.4376759	Italy	true	true	true
 GCA_039545415.1	Scaffold	RIKEN Center for Life Science Technologies, Division of Genomic Technologies	reference genome	2024-04-04	42659	Udeniomyces megalosporus				true	false	true
 GCA_039545295.1	Scaffold	RIKEN Center for Life Science Technologies, Division of Genomic Technologies	reference genome	2024-04-04	42661	Udeniomyces pyricola				true	false	true
@@ -71597,7 +71691,7 @@ GCA_055697545.1	Contig	University of Potsdam		2026-03-05	524081	Wachendorfia pan
 GCA_055697705.1	Contig	University of Potsdam	reference genome	2026-03-05	95970	Wachendorfia thyrsiflora			Germany	true	false	true
 GCA_055697685.1	Contig	University of Potsdam		2026-03-05	95970	Wachendorfia thyrsiflora			Germany	true	false	true
 GCA_055697725.1	Contig	University of Potsdam		2026-03-05	95970	Wachendorfia thyrsiflora			Germany	true	false	true
-GCA_056506175.1	Scaffold	Evolutionary Biology, Adam Mickiewicz University	reference genome	2026-04-01	1005581	Wahlenbergia ceracea			Australia	true	false	true
+GCA_056506175.1	Scaffold	Evolutionary Biology, Adam Mickiewicz University		2026-04-01	1005581	Wahlenbergia ceracea			Australia	true	false	true
 GCA_018248855.1	Contig	Florida Museum of Natural History	reference genome	2021-05-03	2201723	Wahydra kenava			Venezuela	true	false	true
 GCA_037855215.1	Contig	University of Nebraska-Lincoln	reference genome	2024-03-29	49569	Waitea zeae			USA	true	false	true
 GCA_037855235.1	Contig	University of Nebraska-Lincoln		2024-03-29	49569	Waitea zeae			USA	true	false	true

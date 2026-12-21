@@ -1,34 +1,34 @@
 taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_count	biosamples_with_coordinates_count	rank	scientific_name
-2759		73389	73389	5876	246	24415	domain	Eukaryota
-33154	2759	59701	59701	4526	242	20843	clade	Opisthokonta
-33208	33154	32408	32408	2627	219	12689	kingdom	Metazoa
-6072	33208	32159	32159	2621	219	12460	clade	Eumetazoa
-33213	6072	31580	31580	2577	218	12197	clade	Bilateria
-33511	33213	16270	16270	1517	179	3729	clade	Deuterostomia
-7711	33511	16051	16051	1481	179	3638	phylum	Chordata
-89593	7711	15904	15904	1464	179	3537	subphylum	Craniata
-7742	89593	15904	15904	1464	179	3537	clade	Vertebrata
-7776	7742	15858	15858	1460	179	3515	clade	Gnathostomata
-117570	7776	15643	15643	1442	178	3432	clade	Teleostomi
-117571	117570	15643	15643	1442	178	3432	clade	Euteleostomi
-8287	117571	10822	10822	990	158	2473	superclass	Sarcopterygii
-1338369	8287	10818	10818	990	157	2471	clade	Dipnotetrapodomorpha
-32523	1338369	10812	10812	989	157	2471	clade	Tetrapoda
-32524	32523	10423	10423	961	156	2335	clade	Amniota
-40674	32524	5758	5758	642	109	937	class	Mammalia
-32525	40674	5751	5751	642	109	935	clade	Theria
-9347	32525	5348	5348	632	106	651	clade	Eutheria
-1437010	9347	5265	5265	625	106	622	clade	Boreoeutheria
-314146	1437010	3598	3598	311	68	218	superorder	Euarchontoglires
-9443	314146	3085	3085	156	50	93	order	Primates
-376913	9443	2997	2997	147	49	83	suborder	Haplorrhini
-314293	376913	2990	2990	147	49	81	infraorder	Simiiformes
-9526	314293	2846	2846	131	46	11	parvorder	Catarrhini
-314295	9526	2670	2670	99	37	3	superfamily	Hominoidea
-9604	314295	2644	2644	95	37	3	family	Hominidae
-207598	9604	2631	2631	90	37	2	subfamily	Homininae
-9605	207598	2590	2590	77	34	2	genus	Homo
-9606	9605	2590	2590	77	34	2	species	Homo sapiens
+2759		73483	73483	5884	246	24500	domain	Eukaryota
+33154	2759	59778	59778	4531	242	20919	clade	Opisthokonta
+33208	33154	32486	32486	2631	219	12757	kingdom	Metazoa
+6072	33208	32236	32236	2625	219	12527	clade	Eumetazoa
+33213	6072	31657	31657	2581	218	12264	clade	Bilateria
+33511	33213	16303	16303	1521	179	3752	clade	Deuterostomia
+7711	33511	16083	16083	1485	179	3660	phylum	Chordata
+89593	7711	15935	15935	1468	179	3558	subphylum	Craniata
+7742	89593	15935	15935	1468	179	3558	clade	Vertebrata
+7776	7742	15889	15889	1464	179	3536	clade	Gnathostomata
+117570	7776	15672	15672	1446	178	3451	clade	Teleostomi
+117571	117570	15672	15672	1446	178	3451	clade	Euteleostomi
+8287	117571	10845	10845	993	158	2489	superclass	Sarcopterygii
+1338369	8287	10841	10841	993	157	2487	clade	Dipnotetrapodomorpha
+32523	1338369	10835	10835	992	157	2487	clade	Tetrapoda
+32524	32523	10446	10446	964	156	2351	clade	Amniota
+40674	32524	5774	5774	643	109	948	class	Mammalia
+32525	40674	5767	5767	643	109	946	clade	Theria
+9347	32525	5363	5363	633	106	661	clade	Eutheria
+1437010	9347	5280	5280	626	106	632	clade	Boreoeutheria
+314146	1437010	3613	3613	312	68	228	superorder	Euarchontoglires
+9443	314146	3100	3100	157	50	103	order	Primates
+376913	9443	3012	3012	148	49	93	suborder	Haplorrhini
+314293	376913	3005	3005	148	49	91	infraorder	Simiiformes
+9526	314293	2861	2861	132	46	21	parvorder	Catarrhini
+314295	9526	2685	2685	100	37	13	superfamily	Hominoidea
+9604	314295	2659	2659	96	37	13	family	Hominidae
+207598	9604	2646	2646	91	37	12	subfamily	Homininae
+9605	207598	2605	2605	78	34	12	genus	Homo
+9606	9605	2605	2605	78	34	12	species	Homo sapiens
 9596	207598	22	22	9	4	0	genus	Pan
 9598	9596	14	14	7	4	0	species	Pan troglodytes
 37012	9598	1	1	1	0	0	subspecies	Pan troglodytes verus
@@ -1912,9 +1912,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 9359	948951	4	4	3	1	3	family	Dasypodidae
 9360	9359	4	4	3	1	3	genus	Dasypus
 9361	9360	4	4	3	1	3	species	Dasypus novemcinctus
-9263	32525	403	403	26	10	284	clade	Metatheria
-38609	9263	224	224	14	5	165	order	Diprotodontia
-9307	38609	127	127	5	3	105	family	Macropodidae
+9263	32525	404	404	27	11	285	clade	Metatheria
+38609	9263	225	225	15	6	166	order	Diprotodontia
+9307	38609	128	128	6	4	106	family	Macropodidae
 65623	9307	70	70	2	1	66	genus	Lagorchestes
 65632	65623	66	66	2	1	64	species	Lagorchestes hirsutus
 65624	65623	4	4	1	1	2	species	Lagorchestes conspicillatus
@@ -1939,11 +1939,11 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 65614	9324	1	1	1	1	1	species	Petrogale persephone
 175627	9324	1	1	1	1	1	species	Petrogale purpureicollis
 1648445	9324	1	1	1	1	1	species	Petrogale wilkinsi
-1960649	9307	11	11	4	3	7	genus	Notamacropus
+1960649	9307	12	12	5	4	8	genus	Notamacropus
 9315	1960649	7	7	4	2	4	species	Notamacropus eugenii
 1960664	9315	1	1	1	1	1	subspecies	Notamacropus eugenii derbianus
 1960642	9315	1	1	1	1	1	subspecies	Notamacropus eugenii eugenii
-1960652	1960649	2	2	1	1	1	species	Notamacropus rufogriseus
+1960652	1960649	3	3	2	2	2	species	Notamacropus rufogriseus
 88868	1960652	1	1	1	1	1	subspecies	Notamacropus rufogriseus banksianus
 88869	1960652	1	1	1	1	0	subspecies	Notamacropus rufogriseus rufogriseus
 9313	1960649	1	1	1	1	1	species	Notamacropus agilis
@@ -2215,23 +2215,23 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 9259	9255	3	3	3	1	2	family	Tachyglossidae
 9260	9259	3	3	3	1	2	genus	Tachyglossus
 9261	9260	3	3	3	1	2	species	Tachyglossus aculeatus
-8457	32524	4665	4665	448	133	1398	clade	Sauropsida
-32561	8457	4665	4665	448	133	1398	clade	Sauria
-1329799	32561	4073	4073	342	112	1203	clade	Archelosauria
-8492	1329799	3944	3944	318	108	1150	clade	Archosauria
-436486	8492	3922	3922	310	107	1143	clade	Dinosauria
-436489	436486	3922	3922	310	107	1143	clade	Saurischia
-436491	436489	3922	3922	310	107	1143	clade	Theropoda
-436492	436491	3922	3922	310	107	1143	clade	Coelurosauria
-8782	436492	3922	3922	310	107	1143	class	Aves
-8825	8782	3874	3874	308	107	1133	infraclass	Neognathae
-3078114	8825	3346	3346	232	104	1019	clade	Neoaves
-3073808	3078114	2469	2469	185	87	690	clade	Telluraves
-3073809	3073808	1952	1952	156	83	606	clade	Australaves
-9126	3073809	1595	1595	135	77	558	order	Passeriformes
-175121	9126	394	394	46	32	156	superfamily	Passeroidea
-9133	175121	184	184	24	18	79	family	Fringillidae
-37599	9133	116	116	17	9	63	subfamily	Carduelinae
+8457	32524	4672	4672	450	133	1403	clade	Sauropsida
+32561	8457	4672	4672	450	133	1403	clade	Sauria
+1329799	32561	4079	4079	343	112	1208	clade	Archelosauria
+8492	1329799	3950	3950	319	108	1155	clade	Archosauria
+436486	8492	3928	3928	311	107	1148	clade	Dinosauria
+436489	436486	3928	3928	311	107	1148	clade	Saurischia
+436491	436489	3928	3928	311	107	1148	clade	Theropoda
+436492	436491	3928	3928	311	107	1148	clade	Coelurosauria
+8782	436492	3928	3928	311	107	1148	class	Aves
+8825	8782	3880	3880	309	107	1138	infraclass	Neognathae
+3078114	8825	3352	3352	233	104	1024	clade	Neoaves
+3073808	3078114	2475	2475	186	87	695	clade	Telluraves
+3073809	3073808	1958	1958	157	83	611	clade	Australaves
+9126	3073809	1601	1601	136	77	563	order	Passeriformes
+175121	9126	397	397	46	32	159	superfamily	Passeroidea
+9133	175121	187	187	24	18	82	family	Fringillidae
+37599	9133	119	119	17	9	66	subfamily	Carduelinae
 1523891	37599	35	35	3	1	34	genus	Haemorhous
 30427	1523891	35	35	3	1	34	species	Haemorhous mexicanus
 1647189	37599	22	22	6	4	8	genus	Spinus
@@ -2262,11 +2262,11 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 36252	37599	6	6	4	2	2	genus	Carduelis
 37600	36252	5	5	4	2	2	species	Carduelis carduelis
 632109	36252	1	1	1	0	0	species	Carduelis corsicana
+1897773	37599	6	6	4	3	4	genus	Chloris
+37601	1897773	6	6	4	3	4	species	Chloris chloris
 37606	37599	5	5	4	3	3	genus	Pyrrhula
 37607	37606	4	4	3	2	2	species	Pyrrhula pyrrhula
 928672	37606	1	1	1	1	1	species	Pyrrhula murina
-1897773	37599	4	4	3	2	2	genus	Chloris
-37601	1897773	4	4	3	2	2	species	Chloris chloris
 1930290	37599	4	4	3	1	2	genus	Linaria
 160757	1930290	4	4	3	1	2	species	Linaria cannabina
 64794	37599	4	4	2	1	2	genus	Loxia
@@ -2275,8 +2275,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 127974	64794	1	1	1	0	0	species	Loxia pytyopsittacus
 30426	37599	3	3	2	2	2	genus	Carpodacus
 175930	30426	3	3	2	2	2	species	Carpodacus erythrinus
-37608	37599	2	2	2	2	1	genus	Coccothraustes
-37609	37608	2	2	2	2	1	species	Coccothraustes coccothraustes
+37608	37599	3	3	2	2	2	genus	Coccothraustes
+37609	37608	3	3	2	2	2	species	Coccothraustes coccothraustes
 175944	37599	2	2	2	0	0	genus	Mycerobas
 175945	175944	2	2	2	0	0	species	Mycerobas affinis
 190693	37599	1	1	1	1	1	genus	Leucosticte
@@ -2508,8 +2508,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 667167	175121	1	1	1	1	1	family	Dicaeidae
 135426	667167	1	1	1	1	1	genus	Dicaeum
 667154	135426	1	1	1	1	1	species	Dicaeum eximium
-192204	9126	293	293	29	26	64	superfamily	Corvoidea
-28725	192204	198	198	23	13	35	family	Corvidae
+192204	9126	294	294	30	26	64	superfamily	Corvoidea
+28725	192204	199	199	24	14	35	family	Corvidae
 39616	28725	136	136	4	1	5	genus	Aphelocoma
 39617	39616	45	45	3	1	3	species	Aphelocoma coerulescens
 247969	39616	45	45	1	1	0	species	Aphelocoma insularis
@@ -2541,6 +2541,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 34924	34923	4	4	3	1	2	species	Pica pica
 54578	28725	3	3	1	1	0	genus	Cyanocorax
 402026	54578	3	3	1	1	0	species	Cyanocorax yucatanicus
+98139	28725	2	2	2	2	1	genus	Oriolus
+181099	98139	1	1	1	1	1	species	Oriolus oriolus
+292210	98139	1	1	1	1	0	species	Oriolus xanthornus
 56788	28725	2	2	1	1	2	genus	Pyrrhocorax
 56790	56788	2	2	1	1	2	species	Pyrrhocorax pyrrhocorax
 56795	28725	2	2	2	0	0	genus	Urocissa
@@ -2549,8 +2552,6 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 54581	54580	1	1	1	0	0	species	Calocitta formosa
 108822	28725	1	1	1	1	1	genus	Cnemophilus
 254448	108822	1	1	1	1	1	species	Cnemophilus loriae
-98139	28725	1	1	1	1	1	genus	Oriolus
-181099	98139	1	1	1	1	1	species	Oriolus oriolus
 54572	28725	1	1	1	1	1	genus	Perisoreus
 54573	54572	1	1	1	1	1	species	Perisoreus canadensis
 28731	192204	27	27	6	3	1	family	Vireonidae
@@ -3485,6 +3486,10 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 665150	254639	1	1	1	1	1	species	Peneothello sigillata
 228563	38563	1	1	1	1	0	genus	Petroica
 228564	228563	1	1	1	1	0	species	Petroica traversi
+127873	9126	7	7	5	4	5	family	Cinclidae
+127874	127873	7	7	5	4	5	genus	Cinclus
+127875	127874	6	6	4	3	4	species	Cinclus cinclus
+161649	127874	1	1	1	1	1	species	Cinclus mexicanus
 50247	9126	7	7	4	3	6	family	Sittidae
 50248	50247	6	6	4	3	5	genus	Sitta
 50250	50248	3	3	2	1	2	species	Sitta carolinensis
@@ -3521,10 +3526,6 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 190295	190294	1	1	1	1	1	species	Campylorhamphus procurvoides
 75970	75967	1	1	1	0	0	genus	Lepidocolaptes
 75976	75970	1	1	1	0	0	species	Lepidocolaptes lacrymiger
-127873	9126	5	5	4	3	3	family	Cinclidae
-127874	127873	5	5	4	3	3	genus	Cinclus
-127875	127874	4	4	3	2	2	species	Cinclus cinclus
-161649	127874	1	1	1	1	1	species	Cinclus mexicanus
 81928	9126	5	5	3	4	3	family	Eurylaimidae
 81929	81928	2	2	2	1	1	genus	Smithornis
 363769	81929	1	1	1	1	1	species	Smithornis capensis
@@ -5761,9 +5762,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 44522	44521	1	1	1	0	0	species	Pelomedusa subrufa
 44525	44515	1	1	1	0	0	genus	Pelusios
 367368	44525	1	1	1	0	0	species	Pelusios castaneus
-8504	32561	592	592	138	61	195	class	Lepidosauria
-8509	8504	591	591	137	60	195	order	Squamata
-1329961	8509	589	589	137	60	193	clade	Bifurcata
+8504	32561	593	593	139	62	195	class	Lepidosauria
+8509	8504	592	592	138	61	195	order	Squamata
+1329961	8509	590	590	138	61	193	clade	Bifurcata
 1329950	1329961	520	520	121	58	181	clade	Unidentata
 1329912	1329950	449	449	111	51	171	clade	Episquamata
 1329911	1329912	379	379	97	41	127	clade	Toxicofera
@@ -6443,12 +6444,12 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 8540	8536	4	4	2	1	1	subfamily	Xantusiinae
 8543	8540	4	4	2	1	1	genus	Xantusia
 8547	8543	4	4	2	1	1	species	Xantusia vigilis
-8560	1329961	69	69	25	14	12	infraorder	Gekkota
-8561	8560	37	37	14	7	4	family	Gekkonidae
-385256	8561	37	37	14	7	4	subfamily	Gekkoninae
-47727	385256	14	14	2	1	0	genus	Hemidactylus
+8560	1329961	70	70	26	15	12	infraorder	Gekkota
+8561	8560	38	38	15	8	4	family	Gekkonidae
+385256	8561	38	38	15	8	4	subfamily	Gekkoninae
+47727	385256	15	15	3	2	0	genus	Hemidactylus
+51756	47727	3	3	3	2	0	species	Hemidactylus mabouia
 47729	47727	2	2	2	0	0	species	Hemidactylus frenatus
-51756	47727	2	2	2	1	0	species	Hemidactylus mabouia
 343441	47727	1	1	1	1	0	species	Hemidactylus angulatus
 1643447	47727	1	1	1	1	0	species	Hemidactylus awashensis
 153723	47727	1	1	1	0	0	species	Hemidactylus brookii
@@ -7084,19 +7085,19 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 7895	7894	4	4	3	2	2	family	Coelacanthidae
 7896	7895	4	4	3	2	2	genus	Latimeria
 7897	7896	4	4	3	2	2	species	Latimeria chalumnae
-7898	117571	4821	4821	625	109	959	superclass	Actinopterygii
-186623	7898	4816	4816	625	109	959	class	Actinopteri
-41665	186623	4793	4793	615	109	954	subclass	Neopterygii
-32443	41665	4779	4779	613	109	944	infraclass	Teleostei
-1489341	32443	4718	4718	605	108	920	clade	Osteoglossocephalai
-186625	1489341	4624	4624	603	108	910	clade	Clupeocephala
-1489388	186625	3586	3586	427	85	740	cohort	Euteleosteomorpha
-123365	1489388	3412	3412	391	83	661	clade	Neoteleostei
-123366	123365	3411	3411	391	83	661	clade	Eurypterygia
-123367	123366	3393	3393	391	83	657	clade	Ctenosquamata
-123368	123367	3375	3375	391	83	643	clade	Acanthomorphata
-123369	123368	3227	3227	382	82	602	clade	Euacanthomorphacea
-1489872	123369	3184	3184	379	82	594	clade	Percomorphaceae
+7898	117571	4827	4827	626	109	962	superclass	Actinopterygii
+186623	7898	4822	4822	626	109	962	class	Actinopteri
+41665	186623	4799	4799	616	109	957	subclass	Neopterygii
+32443	41665	4785	4785	614	109	947	infraclass	Teleostei
+1489341	32443	4724	4724	606	108	923	clade	Osteoglossocephalai
+186625	1489341	4630	4630	604	108	913	clade	Clupeocephala
+1489388	186625	3591	3591	428	85	743	cohort	Euteleosteomorpha
+123365	1489388	3416	3416	391	83	664	clade	Neoteleostei
+123366	123365	3415	3415	391	83	664	clade	Eurypterygia
+123367	123366	3397	3397	391	83	660	clade	Ctenosquamata
+123368	123367	3377	3377	391	83	644	clade	Acanthomorphata
+123369	123368	3229	3229	382	82	603	clade	Euacanthomorphacea
+1489872	123369	3186	3186	379	82	595	clade	Percomorphaceae
 1489922	1489872	1300	1300	197	45	329	clade	Eupercaria
 8111	1489922	570	570	107	31	206	order	Perciformes
 8100	8111	164	164	42	17	40	suborder	Cottioidei
@@ -8464,12 +8465,12 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 428446	428445	2	2	1	1	2	species	Datnioides polota
 1411154	428445	1	1	1	0	0	species	Datnioides pulcher
 1333648	428445	1	1	1	1	0	species	Datnioides undecimradiatus
-1489908	1489872	1262	1262	130	46	127	clade	Ovalentaria
-1489910	1489908	744	744	43	16	31	superorder	Cichlomorphae
-1489911	1489910	744	744	43	16	31	order	Cichliformes
-8113	1489911	742	742	42	15	29	family	Cichlidae
-319095	8113	703	703	32	13	25	clade	African cichlids
-318546	319095	701	701	32	13	25	subfamily	Pseudocrenilabrinae
+1489908	1489872	1263	1263	130	46	127	clade	Ovalentaria
+1489910	1489908	745	745	43	16	31	superorder	Cichlomorphae
+1489911	1489910	745	745	43	16	31	order	Cichliformes
+8113	1489911	743	743	42	15	29	family	Cichlidae
+319095	8113	704	704	32	13	25	clade	African cichlids
+318546	319095	702	702	32	13	25	subfamily	Pseudocrenilabrinae
 319069	318546	224	224	5	0	0	tribe	Lamprologini
 32506	319069	123	123	5	0	0	genus	Neolamprologus
 2641500	32506	18	18	1	0	0	no rank	unclassified Neolamprologus
@@ -8806,11 +8807,11 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 286577	319072	4	4	1	0	0	genus	Hemibates
 2126561	286577	2	2	1	0	0	species	Hemibates koningsi
 286578	286577	2	2	1	0	0	species	Hemibates stenosoma
-1315725	318546	30	30	18	6	2	tribe	Oreochromini
-8139	1315725	20	20	16	5	1	genus	Oreochromis
+1315725	318546	31	31	18	6	2	tribe	Oreochromini
+8139	1315725	21	21	17	5	1	genus	Oreochromis
 8128	8139	7	7	7	1	0	species	Oreochromis niloticus
 47969	8139	4	4	4	0	0	species	Oreochromis aureus
-8127	8139	2	2	2	2	0	species	Oreochromis mossambicus
+8127	8139	3	3	3	3	0	species	Oreochromis mossambicus
 8142	8139	2	2	1	0	0	species	Oreochromis tanganicae
 40168	8139	1	1	1	0	0	subgenus	Alcolapia
 87886	40168	1	1	1	0	0	species	Oreochromis grahami
@@ -9616,9 +9617,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1111475	1111474	1	1	1	0	0	species	Ellochelon vaigiensis
 1935872	8189	1	1	1	1	0	genus	Planiliza
 370040	1935872	1	1	1	1	0	species	Planiliza haematocheilus
-1489904	1489872	206	206	72	22	46	clade	Carangaria
-8252	1489904	89	89	35	16	32	order	Pleuronectiformes
-30942	8252	87	87	35	15	31	suborder	Pleuronectoidei
+1489904	1489872	207	207	72	22	47	clade	Carangaria
+8252	1489904	90	90	35	16	33	order	Pleuronectiformes
+30942	8252	88	88	35	15	32	suborder	Pleuronectoidei
 8256	30942	34	34	17	9	16	family	Pleuronectidae
 8259	8256	6	6	4	2	2	genus	Platichthys
 8260	8259	3	3	2	1	2	species	Platichthys flesus
@@ -9658,7 +9659,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 367197	171415	1	1	1	0	0	species	Pseudorhombus dupliciocellatus
 1680616	171415	1	1	1	0	0	species	Pseudorhombus jenynsii
 2578339	171415	1	1	1	1	0	species	Pseudorhombus spinosus
-30948	30942	12	12	6	4	6	family	Soleidae
+30948	30942	13	13	7	5	7	family	Soleidae
 28828	30948	4	4	3	2	2	genus	Solea
 28829	28828	2	2	2	1	0	species	Solea senegalensis
 90069	28828	2	2	1	1	2	species	Solea solea
@@ -9670,6 +9671,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 90074	90072	2	2	1	1	2	species	Microchirus variegatus
 244453	30948	2	2	1	1	0	genus	Zebrias
 1302775	244453	2	2	1	1	0	species	Zebrias zebrinus
+432165	30948	1	1	1	1	1	genus	Pegusa
+90068	432165	1	1	1	1	1	species	Pegusa lascaris
 52902	30942	11	11	6	3	5	family	Scophthalmidae
 52903	52902	8	8	5	2	3	genus	Scophthalmus
 52904	52903	8	8	5	2	3	species	Scophthalmus maximus
@@ -10541,18 +10544,18 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 143326	81384	4	4	2	2	2	species	Polymixia lowei
 3239838	81384	2	2	1	1	0	species	Polymixia cf. hollisterae
 81385	81384	1	1	1	0	0	species	Polymixia japonica
-123354	123367	18	18	5	4	14	clade	Myctophata
-68514	123354	18	18	5	4	14	order	Myctophiformes
-68515	68514	18	18	5	4	14	family	Myctophidae
+123354	123367	20	20	6	5	16	clade	Myctophata
+68514	123354	20	20	6	5	16	order	Myctophiformes
+68515	68514	20	20	6	5	16	family	Myctophidae
+123334	68515	4	4	3	2	2	genus	Benthosema
+125796	123334	3	3	2	1	2	species	Benthosema glaciale
+1069390	123334	1	1	1	1	0	species	Benthosema pterotum
 123324	68515	4	4	1	1	4	genus	Gymnoscopelus
 948025	123324	2	2	1	1	2	species	Gymnoscopelus braueri
 1090481	123324	2	2	1	1	2	species	Gymnoscopelus microlampas
 91655	68515	4	4	1	1	4	genus	Protomyctophum
 443714	91655	2	2	1	1	2	species	Protomyctophum bolini
 1091426	91655	2	2	1	1	2	species	Protomyctophum parallelum
-123334	68515	2	2	2	1	0	genus	Benthosema
-125796	123334	1	1	1	0	0	species	Benthosema glaciale
-1069390	123334	1	1	1	1	0	species	Benthosema pterotum
 68518	68515	2	2	1	1	2	genus	Electrona
 206093	68518	2	2	1	1	2	species	Electrona antarctica
 153158	68515	2	2	1	1	2	genus	Nannobrachium
@@ -10754,17 +10757,17 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 882896	68500	1	1	1	1	0	subfamily	Sternoptychinae
 68503	882896	1	1	1	1	0	genus	Argyropelecus
 68504	68503	1	1	1	1	0	species	Argyropelecus hemigymnus
-1489794	1489388	1	1	1	0	0	clade	Lepidogalaxii
-1489795	1489794	1	1	1	0	0	order	Lepidogalaxiiformes
-130262	1489795	1	1	1	0	0	subfamily	Lepidogalaxiidae
-89577	130262	1	1	1	0	0	genus	Lepidogalaxias
-89578	89577	1	1	1	0	0	species	Lepidogalaxias salamandroides
-186634	186625	1038	1038	269	65	170	cohort	Otomorpha
-32519	186634	931	931	244	58	113	subcohort	Ostariophysi
-186626	32519	927	927	243	58	113	clade	Otophysi
-186627	186626	497	497	181	26	75	superorder	Cypriniphysae
-7952	186627	497	497	181	26	75	order	Cypriniformes
-30727	7952	430	430	156	22	65	suborder	Cyprinoidei
+1489794	1489388	2	2	2	1	0	clade	Lepidogalaxii
+1489795	1489794	2	2	2	1	0	order	Lepidogalaxiiformes
+130262	1489795	2	2	2	1	0	subfamily	Lepidogalaxiidae
+89577	130262	2	2	2	1	0	genus	Lepidogalaxias
+89578	89577	2	2	2	1	0	species	Lepidogalaxias salamandroides
+186634	186625	1039	1039	270	65	170	cohort	Otomorpha
+32519	186634	932	932	245	58	113	subcohort	Ostariophysi
+186626	32519	928	928	244	58	113	clade	Otophysi
+186627	186626	498	498	182	26	75	superorder	Cypriniphysae
+7952	186627	498	498	182	26	75	order	Cypriniformes
+30727	7952	431	431	157	22	65	suborder	Cyprinoidei
 7953	30727	189	189	76	12	12	family	Cyprinidae
 2743694	7953	49	49	29	6	5	subfamily	Cyprininae
 7956	2743694	17	17	11	4	3	genus	Carassius
@@ -11134,9 +11137,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 3802735	564289	1	1	1	1	0	species	Cyprinus carpio var. Quanzhounensis
 3391605	564289	1	1	1	1	0	species	Cyprinus rubrofuscus x Sinocyclocheilus grahami
 1200843	564289	1	1	1	1	0	species	tetraploid Carassius auratus red var. x Megalobrama amblycephala
-2743744	30727	2	2	2	1	1	family	Tincidae
-27716	2743744	2	2	2	1	1	genus	Tinca
-27717	27716	2	2	2	1	1	species	Tinca tinca
+2743744	30727	3	3	3	2	1	family	Tincidae
+27716	2743744	3	3	3	2	1	genus	Tinca
+27717	27716	3	3	3	2	1	species	Tinca tinca
 2743741	30727	1	1	1	0	0	family	Sundadanionidae
 432425	2743741	1	1	1	0	0	genus	Sundadanio
 3361322	432425	1	1	1	0	0	species	Sundadanio atomus
@@ -12148,12 +12151,12 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 764549	31136	1	1	1	0	0	subspecies	Polypterus bichir lapradei
 27686	8289	2	2	1	0	0	genus	Erpetoichthys
 27687	27686	2	2	1	0	0	species	Erpetoichthys calabaricus
-7777	7776	215	215	45	19	83	class	Chondrichthyes
-7778	7777	206	206	41	19	77	subclass	Elasmobranchii
-119203	7778	120	120	27	13	35	infraclass	Selachii
-119197	119203	105	105	23	11	26	clade	Galeomorphii
-119195	119197	99	99	23	11	24	superorder	Galeoidea
-30483	119195	62	62	15	8	11	order	Carcharhiniformes
+7777	7776	217	217	45	19	85	class	Chondrichthyes
+7778	7777	208	208	41	19	79	subclass	Elasmobranchii
+119203	7778	121	121	27	13	36	infraclass	Selachii
+119197	119203	106	106	23	11	27	clade	Galeomorphii
+119195	119197	100	100	23	11	25	superorder	Galeoidea
+30483	119195	63	63	15	8	12	order	Carcharhiniformes
 7805	30483	49	49	8	5	5	family	Carcharhinidae
 7806	7805	25	25	4	3	2	genus	Carcharhinus
 263684	7806	11	11	2	2	0	species	Carcharhinus amblyrhynchos
@@ -12176,9 +12179,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 7815	7814	2	2	2	2	1	species	Prionace glauca
 496412	7805	1	1	1	0	0	genus	Triaenodon
 496413	496412	1	1	1	0	0	species	Triaenodon obesus
-7839	30483	8	8	4	2	6	family	Triakidae
-7874	7839	6	6	3	1	4	genus	Galeorhinus
-86063	7874	6	6	3	1	4	species	Galeorhinus galeus
+7839	30483	9	9	4	2	7	family	Triakidae
+7874	7839	7	7	3	1	5	genus	Galeorhinus
+86063	7874	7	7	3	1	5	species	Galeorhinus galeus
 7811	7839	2	2	1	1	2	genus	Mustelus
 112232	7811	2	2	1	1	2	species	Mustelus asterias
 7826	30483	5	5	5	2	0	family	Scyliorhinidae
@@ -12254,15 +12257,15 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 55140	55139	1	1	1	0	0	family	Squatinidae
 55141	55140	1	1	1	0	0	genus	Squatina
 263718	55141	1	1	1	0	0	species	Squatina squatina
-117893	7778	86	86	22	13	42	superorder	Batoidea
-7858	117893	33	33	14	9	22	order	Rajiformes
-30475	7858	29	29	11	8	20	family	Rajidae
-7780	30475	12	12	3	3	11	genus	Raja
+117893	7778	87	87	22	13	43	superorder	Batoidea
+7858	117893	34	34	14	9	23	order	Rajiformes
+30475	7858	30	30	11	8	21	family	Rajidae
+7780	30475	13	13	3	3	12	genus	Raja
 223862	7780	4	4	1	1	4	species	Raja brachyura
 7781	7780	2	2	1	1	2	species	Raja clavata
 223863	7780	2	2	1	1	2	species	Raja microocellata
 27588	7780	2	2	1	1	2	species	Raja montagui
-223860	7780	1	1	1	1	1	species	Raja radula
+223860	7780	2	2	1	1	2	species	Raja radula
 182855	7780	1	1	1	1	0	species	Raja undulata
 117861	30475	8	8	6	3	2	genus	Leucoraja
 7782	117861	3	3	3	1	0	species	Leucoraja erinaceus
@@ -12420,8 +12423,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 110551	7762	3	3	2	2	2	subfamily	Myxininae
 110555	110551	3	3	2	2	2	genus	Myxine
 7769	110555	3	3	2	2	2	species	Myxine glutinosa
-7712	7711	125	125	29	12	97	subphylum	Tunicata
-7713	7712	110	110	24	10	93	class	Ascidiacea
+7712	7711	126	126	29	12	98	subphylum	Tunicata
+7713	7712	111	111	24	10	94	class	Ascidiacea
 32436	7713	38	38	6	8	36	order	Aplousobranchia
 107393	32436	19	19	3	4	19	family	Didemnidae
 168634	107393	6	6	1	2	6	genus	Diplosoma
@@ -12463,7 +12466,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 260822	32436	1	1	1	1	1	family	Polycitoridae
 260823	260822	1	1	1	1	1	genus	Cystodytes
 260824	260823	1	1	1	1	1	species	Cystodytes dellechiajei
-7716	7713	36	36	13	8	27	order	Phlebobranchia
+7716	7713	37	37	13	8	28	order	Phlebobranchia
 30274	7716	15	15	6	5	12	family	Ascidiidae
 56696	30274	7	7	5	5	5	genus	Phallusia
 59560	56696	3	3	2	2	3	species	Phallusia mammillata
@@ -12476,11 +12479,13 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 30275	30274	3	3	2	2	3	genus	Ascidia
 38561	30275	2	2	1	1	2	species	Ascidia mentula
 79729	30275	1	1	1	1	1	species	Ascidia sydneiensis
-7717	7716	13	13	8	6	7	family	Cionidae
-7718	7717	13	13	8	6	7	genus	Ciona
+7717	7716	14	14	8	6	8	family	Cionidae
+7718	7717	14	14	8	6	8	genus	Ciona
 7719	7718	9	9	4	4	6	species	Ciona intestinalis
 51511	7718	3	3	3	1	0	species	Ciona savignyi
 2079803	7718	1	1	1	1	1	species	Ciona edwardsi
+2619915	7718	1	1	1	1	1	no rank	unclassified Ciona
+3900385	2619915	1	1	1	1	1	species	Ciona sp. A-HT8O99VYG
 71175	7716	4	4	1	1	4	family	Corellidae
 111869	71175	4	4	1	1	4	genus	Corella
 431183	111869	2	2	1	1	2	species	Corella eumyota
@@ -12563,8 +12568,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 7739	7737	1	1	1	1	0	species	Branchiostoma floridae
 355595	7736	1	1	1	1	0	genus	Asymmetron
 223987	355595	1	1	1	1	0	species	Asymmetron lucayanum
-7586	33511	211	211	66	25	88	phylum	Echinodermata
-133551	7586	198	198	65	25	82	clade	Eleutherozoa
+7586	33511	212	212	66	25	89	phylum	Echinodermata
+133551	7586	199	199	65	25	83	clade	Eleutherozoa
 7624	133551	108	108	45	20	34	superclass	Echinozoa
 7705	7624	59	59	24	12	16	class	Holothuroidea
 7681	7705	41	41	20	10	13	subclass	Aspidochirotacea
@@ -12746,7 +12751,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1105222	1105221	2	2	2	1	2	species	Stylocidaris affinis
 7631	7630	1	1	1	0	0	genus	Eucidaris
 7632	7631	1	1	1	0	0	species	Eucidaris tribuloides
-7587	133551	90	90	30	16	48	superclass	Asterozoa
+7587	133551	91	91	30	16	49	superclass	Asterozoa
 7588	7587	65	65	24	13	35	class	Asteroidea
 41243	7588	39	39	16	12	26	superorder	Valvatacea
 41166	41243	30	30	16	12	17	order	Valvatida
@@ -12833,7 +12838,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1106094	2628518	2	2	1	1	0	species	Henricia sp. BOLD:AAB3569
 72720	60576	1	1	1	1	0	genus	Echinaster
 72721	72720	1	1	1	1	0	species	Echinaster sepositus
-7618	7587	25	25	12	9	13	class	Ophiuroidea
+7618	7587	26	26	12	10	14	class	Ophiuroidea
 2594221	7618	22	22	12	9	11	subclass	Myophiuroidea
 2594222	2594221	22	22	12	9	11	infraclass	Metophiurida
 2594223	2594222	22	22	12	9	11	superorder	Ophintegrida
@@ -12879,11 +12884,13 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 72726	133738	2	2	2	2	1	genus	Ophioderma
 335713	72726	1	1	1	1	0	species	Ophioderma brevispina
 72727	72726	1	1	1	1	1	species	Ophioderma longicauda
-133710	7618	3	3	2	2	2	subclass	Ophiuridea
-55618	133710	3	3	2	2	2	order	Euryalida
-105882	55618	3	3	2	2	2	family	Gorgonocephalidae
+133710	7618	4	4	3	3	3	subclass	Ophiuridea
+55618	133710	4	4	3	3	3	order	Euryalida
+105882	55618	4	4	3	3	3	family	Gorgonocephalidae
 105880	105882	2	2	1	1	2	genus	Gorgonocephalus
 869193	105880	2	2	1	1	2	species	Gorgonocephalus arcticus
+545849	105882	1	1	1	1	1	genus	Astrophyton
+941138	545849	1	1	1	1	1	species	Astrophyton muricatum
 545854	105882	1	1	1	1	0	genus	Astrospartus
 691888	545854	1	1	1	1	0	species	Astrospartus mediterraneus
 133550	7586	13	13	8	6	6	clade	Pelmatozoa
@@ -12932,32 +12939,32 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1118796	10220	1	1	1	1	1	family	Spengelidae
 1118797	1118796	1	1	1	1	1	genus	Glandiceps
 1443217	1118797	1	1	1	1	1	species	Glandiceps talaboti
-33317	33213	15296	15296	1421	183	8460	clade	Protostomia
-1206794	33317	13740	13740	1205	175	7742	clade	Ecdysozoa
-88770	1206794	12944	12944	1073	171	7603	clade	Panarthropoda
-6656	88770	12933	12933	1068	171	7600	phylum	Arthropoda
-197563	6656	12419	12419	986	170	7411	clade	Mandibulata
-197562	197563	12334	12334	983	170	7383	clade	Pancrustacea
-3701028	197562	12330	12330	982	170	7382	clade	Altocrustacea
-3701030	3701028	12101	12101	921	165	7312	clade	Allotriocarida
-6960	3701030	11942	11942	890	163	7248	subphylum	Hexapoda
-50557	6960	11727	11727	881	163	7205	class	Insecta
-85512	50557	11726	11726	881	163	7205	clade	Dicondylia
-7496	85512	11721	11721	881	162	7201	subclass	Pterygota
-33340	7496	11621	11621	874	162	7135	infraclass	Neoptera
-3701061	33340	11324	11324	836	161	7038	clade	Eumetabola
-33392	3701061	10724	10724	737	160	6769	cohort	Endopterygota
-3701062	33392	9037	9037	598	154	5857	clade	Aparaglossata
-3701063	3701062	7717	7717	461	148	5035	clade	Panorpida
-85604	3701063	5488	5488	239	120	3935	superorder	Amphiesmenoptera
-7088	85604	5386	5386	231	119	3853	order	Lepidoptera
-41191	7088	5382	5382	231	119	3850	suborder	Glossata
-41196	41191	5371	5371	230	119	3840	infraorder	Neolepidoptera
-41197	41196	5365	5365	229	119	3835	parvorder	Heteroneura
-37567	41197	5316	5316	229	119	3787	clade	Ditrysia
-104431	37567	4113	4113	198	117	2631	clade	Obtectomera
-37572	104431	1487	1487	77	90	542	superfamily	Papilionoidea
-33415	37572	874	874	51	52	340	family	Nymphalidae
+33317	33213	15340	15340	1421	183	8504	clade	Protostomia
+1206794	33317	13782	13782	1205	175	7784	clade	Ecdysozoa
+88770	1206794	12986	12986	1073	171	7645	clade	Panarthropoda
+6656	88770	12975	12975	1068	171	7642	phylum	Arthropoda
+197563	6656	12460	12460	986	170	7452	clade	Mandibulata
+197562	197563	12375	12375	983	170	7424	clade	Pancrustacea
+3701028	197562	12371	12371	982	170	7423	clade	Altocrustacea
+3701030	3701028	12142	12142	921	165	7353	clade	Allotriocarida
+6960	3701030	11983	11983	890	163	7289	subphylum	Hexapoda
+50557	6960	11768	11768	881	163	7246	class	Insecta
+85512	50557	11767	11767	881	163	7246	clade	Dicondylia
+7496	85512	11762	11762	881	162	7242	subclass	Pterygota
+33340	7496	11660	11660	874	162	7174	infraclass	Neoptera
+3701061	33340	11362	11362	836	161	7076	clade	Eumetabola
+33392	3701061	10762	10762	737	160	6807	cohort	Endopterygota
+3701062	33392	9075	9075	598	154	5895	clade	Aparaglossata
+3701063	3701062	7751	7751	461	148	5069	clade	Panorpida
+85604	3701063	5522	5522	239	120	3969	superorder	Amphiesmenoptera
+7088	85604	5420	5420	231	119	3887	order	Lepidoptera
+41191	7088	5416	5416	231	119	3884	suborder	Glossata
+41196	41191	5405	5405	230	119	3874	infraorder	Neolepidoptera
+41197	41196	5397	5397	229	119	3867	parvorder	Heteroneura
+37567	41197	5348	5348	229	119	3819	clade	Ditrysia
+104431	37567	4131	4131	198	117	2649	clade	Obtectomera
+37572	104431	1490	1490	77	90	545	superfamily	Papilionoidea
+33415	37572	876	876	51	52	342	family	Nymphalidae
 40037	33415	310	310	18	18	84	subfamily	Heliconiinae
 127322	40037	260	260	15	12	42	tribe	Heliconiini
 33416	127322	239	239	14	12	42	genus	Heliconius
@@ -13187,8 +13194,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 171594	442324	2	2	1	1	2	species	Nymphalis polychloros
 171574	171576	2	2	1	1	2	genus	Araschnia
 171575	171574	2	2	1	1	2	species	Araschnia levana
-42282	33415	184	184	22	21	141	subfamily	Satyrinae
-127320	42282	95	95	16	16	80	tribe	Satyrini
+42282	33415	186	186	22	21	143	subfamily	Satyrinae
+127320	42282	97	97	16	16	82	tribe	Satyrini
 150886	127320	32	32	5	10	30	subtribe	Satyrina
 111908	150886	19	19	3	7	18	genus	Hipparchia
 2828945	111908	2	2	1	1	2	species	Hipparchia cypriensis
@@ -13213,14 +13220,15 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 111891	111890	2	2	1	1	2	species	Brintesia circe
 270471	150886	1	1	1	1	0	genus	Minois
 3143474	270471	1	1	1	1	0	species	Minois aurata
-150878	127320	19	19	3	6	17	subtribe	Coenonymphina
-111893	150878	19	19	3	6	17	genus	Coenonympha
+150878	127320	21	21	3	7	19	subtribe	Coenonymphina
+111893	150878	21	21	3	7	19	genus	Coenonympha
 111894	111893	4	4	2	2	2	species	Coenonympha arcania
 554481	111893	4	4	2	2	4	species	Coenonympha gardetta
 2505772	111893	3	3	2	1	3	species	Coenonympha darwiniana
 242261	111893	3	3	2	2	3	species	Coenonympha glycerion
 3111137	111893	2	2	1	1	2	species	Coenonympha cephalidarwiniana
 111896	111893	2	2	1	1	2	species	Coenonympha dorus
+132697	111893	2	2	1	1	2	species	Coenonympha tullia
 554486	111893	1	1	1	1	1	species	Coenonympha oedippus
 150883	127320	17	17	6	4	13	subtribe	Maniolina
 111919	150883	13	13	6	3	9	genus	Maniola
@@ -13418,7 +13426,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 215786	247971	1	1	1	1	0	tribe	Pseudergolini
 224123	215786	1	1	1	1	0	genus	Stibochiona
 224124	224123	1	1	1	1	0	species	Stibochiona nicea
-7143	37572	273	273	28	55	16	family	Papilionidae
+7143	37572	274	274	28	55	17	family	Papilionidae
 42289	7143	244	244	23	49	9	subfamily	Papilioninae
 189314	42289	174	174	8	42	0	tribe	Leptocircini
 76204	189314	109	109	5	28	0	genus	Graphium
@@ -13722,13 +13730,13 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 95568	95567	1	1	1	1	0	species	Euryades corethrus
 95576	189317	1	1	1	1	0	genus	Pharmacophagus
 95577	95576	1	1	1	1	0	species	Pharmacophagus antenor
-42290	7143	27	27	9	12	7	subfamily	Parnassiinae
-213899	42290	16	16	7	9	5	tribe	Parnassini
-42291	213899	13	13	7	7	5	genus	Parnassius
-447236	42291	8	8	4	5	4	subgenus	Parnassius
+42290	7143	28	28	9	13	8	subfamily	Parnassiinae
+213899	42290	17	17	8	10	6	tribe	Parnassini
+42291	213899	14	14	8	8	6	genus	Parnassius
+447236	42291	9	9	5	6	5	subgenus	Parnassius
 93715	447236	5	5	3	2	4	species	Parnassius smintheus
 447138	93715	2	2	1	1	2	subspecies	Parnassius smintheus behrii
-110799	447236	2	2	2	2	0	species	Parnassius apollo
+110799	447236	3	3	3	3	1	species	Parnassius apollo
 214010	447236	1	1	1	1	0	species	Parnassius honrathi
 447264	42291	4	4	4	2	1	subgenus	Driopa
 213957	447264	2	2	2	1	0	species	Parnassius orleans
@@ -14094,10 +14102,10 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 717276	124345	1	1	1	1	0	species	Euselasia chrysippe
 328886	378408	1	1	1	1	0	genus	Styx
 328887	328886	1	1	1	1	0	species	Styx infernalis
-37570	104431	975	975	66	33	850	superfamily	Noctuoidea
-7100	37570	679	679	46	27	579	family	Noctuidae
-95179	7100	291	291	12	16	276	subfamily	Noctuinae
-95244	95179	103	103	8	11	94	tribe	Hadenini
+37570	104431	982	982	66	33	857	superfamily	Noctuoidea
+7100	37570	685	685	46	27	585	family	Noctuidae
+95179	7100	297	297	12	16	282	subfamily	Noctuinae
+95244	95179	105	105	8	11	96	tribe	Hadenini
 103830	95244	34	34	6	5	26	genus	Mythimna
 271217	103830	7	7	4	2	0	species	Mythimna separata
 987983	103830	2	2	1	1	2	species	Mythimna albipuncta
@@ -14127,9 +14135,10 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1869462	685401	2	2	1	1	2	species	Anarta stigmosa
 987454	685401	2	2	1	1	2	species	Anarta trifolii
 3437166	685401	1	1	1	1	1	species	Anarta pugnax
-691642	95244	4	4	1	1	4	genus	Hadena
+691642	95244	6	6	1	2	6	genus	Hadena
 987947	691642	2	2	1	1	2	species	Hadena bicruris
 987949	691642	2	2	1	1	2	species	Hadena compta
+1869979	691642	2	2	1	1	2	species	Hadena irregularis
 988123	95244	4	4	1	1	4	genus	Hecatera
 988124	988123	2	2	1	1	2	species	Hecatera bicolorata
 988125	988123	2	2	1	1	2	species	Hecatera dysodea
@@ -14234,8 +14243,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 244290	244289	2	2	1	1	2	species	Peridroma saucia
 989107	2555566	1	1	1	1	1	genus	Dichagyris
 1869804	989107	1	1	1	1	1	species	Dichagyris forcipula
-2555556	95179	52	52	1	3	52	tribe	Apameini
-95189	2555556	22	22	1	2	22	genus	Apamea
+2555556	95179	56	56	1	4	56	tribe	Apameini
+95189	2555556	24	24	1	3	24	genus	Apamea
 997526	95189	2	2	1	1	2	species	Apamea anceps
 753153	95189	2	2	1	1	2	species	Apamea crenata
 987880	95189	2	2	1	1	2	species	Apamea epomidion
@@ -14243,6 +14252,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 997528	95189	2	2	1	1	2	species	Apamea lateritia
 987881	95189	2	2	1	1	2	species	Apamea lithoxylaea
 875885	95189	2	2	1	1	2	species	Apamea monoglypha
+987883	95189	2	2	1	1	2	species	Apamea platinea
 987886	95189	2	2	1	1	2	species	Apamea scolopacina
 689061	95189	2	2	1	1	2	species	Apamea sordens
 987887	95189	2	2	1	1	2	species	Apamea sublustris
@@ -14261,12 +14271,13 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 882791	2555556	4	4	1	1	4	genus	Luperina
 882792	882791	2	2	1	1	2	species	Luperina nickerlii
 988174	882791	2	2	1	1	2	species	Luperina testacea
+988146	2555556	4	4	1	2	4	genus	Photedes
+1594331	988146	2	2	1	1	2	species	Photedes fluxa
+988148	988146	2	2	1	1	2	species	Photedes minima
 997546	2555556	2	2	1	1	2	genus	Archanara
 1219316	997546	2	2	1	1	2	species	Archanara dissoluta
 988128	2555556	2	2	1	1	2	genus	Mesapamea
 988129	988128	2	2	1	1	2	species	Mesapamea secalis
-988146	2555556	2	2	1	1	2	genus	Photedes
-988148	988146	2	2	1	1	2	species	Photedes minima
 988155	2555556	2	2	1	1	2	genus	Rhizedra
 988156	988155	2	2	1	1	2	species	Rhizedra lutosa
 1485889	2555556	2	2	1	1	2	genus	Xylomoia
@@ -14785,7 +14796,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 2823207	695564	2	2	1	1	2	subfamily	Rivulinae (moth)
 1932642	2823207	2	2	1	1	2	genus	Zebeeba
 1932643	1932642	2	2	1	1	2	species	Zebeeba falsalis
-37571	37570	58	58	6	11	56	family	Notodontidae
+37571	37570	59	59	6	11	57	family	Notodontidae
 319765	37571	22	22	3	4	22	subfamily	Notodontinae
 988175	319765	6	6	1	2	6	genus	Drymonia
 988176	988175	2	2	1	1	2	species	Drymonia dodonaea
@@ -14837,9 +14848,10 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 499230	208015	2	2	1	1	2	species	Thaumetopoea processionea
 408244	208015	2	2	1	1	2	species	Thaumetopoea wilkinsoni
 208016	208015	1	1	1	1	0	species	Thaumetopoea pityocampa
-319773	37571	2	2	1	1	2	subfamily	Phalerinae
-13633	319773	2	2	1	1	2	genus	Phalera
+319773	37571	3	3	2	2	3	subfamily	Phalerinae
+13633	319773	3	3	2	2	3	genus	Phalera
 753216	13633	2	2	1	1	2	species	Phalera bucephala
+2561596	13633	1	1	1	1	1	species	Phalera bucephaloides
 319783	37570	21	21	2	4	21	family	Nolidae
 95245	319783	12	12	1	4	12	subfamily	Nolinae
 56393	95245	6	6	1	3	6	genus	Meganola
@@ -14860,8 +14872,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 656906	656902	3	3	2	2	3	genus	Earias
 753175	656906	2	2	1	1	2	species	Earias clorana
 1869821	656906	1	1	1	1	1	species	Earias vernana
-82592	104431	564	564	10	16	558	superfamily	Geometroidea
-82593	82592	564	564	10	16	558	family	Geometridae
+82592	104431	566	566	10	16	560	superfamily	Geometroidea
+82593	82592	566	566	10	16	560	family	Geometridae
 104450	82593	256	256	3	11	253	subfamily	Larentiinae
 214137	104450	70	70	1	4	70	genus	Eupithecia
 934840	214137	2	2	1	1	2	species	Eupithecia abbreviata
@@ -15040,7 +15052,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 934961	934960	2	2	1	1	2	species	Triphosa dubitata
 572910	104450	2	2	1	1	2	genus	Venusia
 572911	572910	2	2	1	1	2	species	Venusia cambrica
-82596	82593	187	187	8	15	184	subfamily	Ennominae
+82596	82593	189	189	8	15	186	subfamily	Ennominae
 393392	82596	12	12	1	3	12	genus	Macaria
 934878	393392	2	2	1	1	2	species	Macaria alternata
 685373	393392	2	2	1	1	2	species	Macaria brunneata
@@ -15055,8 +15067,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 934814	214128	2	2	1	1	2	species	Ennomos erosarius
 722662	214128	2	2	1	1	2	species	Ennomos fuscantarius
 875883	214128	2	2	1	1	2	species	Ennomos quercinarius
-104475	82596	6	6	1	1	6	genus	Agriopis
+104475	82596	8	8	1	2	8	genus	Agriopis
 104476	104475	2	2	1	1	2	species	Agriopis aurantiaria
+986869	104475	2	2	1	1	2	species	Agriopis bajaria
 934821	104475	2	2	1	1	2	species	Agriopis leucophaearia
 190331	104475	2	2	1	1	2	species	Agriopis marginaria
 393334	82596	4	4	1	1	4	genus	Abraxas
@@ -16056,8 +16069,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 2615229	40093	2	2	1	1	2	no rank	Hesperiidae incertae sedis
 2233768	2615229	2	2	1	1	2	genus	Tiana
 2233769	2233768	2	2	1	1	2	species	Tiana niger
-37573	104431	364	364	48	21	298	superfamily	Pyraloidea
-268499	37573	237	237	35	17	196	family	Crambidae
+37573	104431	370	370	48	21	304	superfamily	Pyraloidea
+268499	37573	240	240	35	17	199	family	Crambidae
 40080	268499	69	69	14	9	46	subfamily	Pyraustinae
 29056	40080	19	19	10	4	2	genus	Ostrinia
 29057	29056	10	10	4	3	2	species	Ostrinia nubilalis
@@ -16099,7 +16112,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 2078669	582086	1	1	1	1	0	species	Eumorphobotys obscuralis
 2927320	40080	1	1	1	1	0	genus	Marasmia
 1555629	2927320	1	1	1	1	0	species	Marasmia exigua
-40081	268499	55	55	6	9	50	subfamily	Crambinae
+40081	268499	57	57	6	10	52	subfamily	Crambinae
 572821	40081	15	15	1	4	15	genus	Catoptria
 1241338	572821	2	2	1	1	2	species	Catoptria furcatella
 1869553	572821	2	2	1	1	2	species	Catoptria maculalis
@@ -16130,6 +16143,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 2231905	2231904	2	2	1	1	2	species	Angustalius malacellus
 1368975	40081	2	2	1	1	2	genus	Calamotropha
 1371681	1368975	2	2	1	1	2	species	Calamotropha paludella
+2231911	40081	2	2	1	1	2	genus	Chrysocrambus
+2566427	2231911	2	2	1	1	2	species	Chrysocrambus craterella
 572825	40081	2	2	1	1	2	genus	Chrysoteuchia
 1594250	572825	2	2	1	1	2	species	Chrysoteuchia culmella
 40084	40081	2	2	2	1	0	genus	Diatraea
@@ -16138,8 +16153,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1888541	1369192	2	2	1	1	2	species	Euchromius ocelleus
 1369569	40081	2	2	1	1	2	genus	Platytes
 1870246	1369569	2	2	1	1	2	species	Platytes cerussella
-581380	268499	49	49	11	10	40	subfamily	Spilomelinae
-572908	581380	19	19	1	5	19	genus	Udea
+581380	268499	50	50	11	10	41	subfamily	Spilomelinae
+572908	581380	20	20	1	5	20	genus	Udea
 1002940	572908	2	2	1	1	2	species	Udea alpinalis
 1002951	572908	2	2	1	1	2	species	Udea decrepitalis
 1002954	572908	2	2	1	1	2	species	Udea ferrugalis
@@ -16149,7 +16164,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1002967	572908	2	2	1	1	2	species	Udea nebulalis
 1002969	572908	2	2	1	1	2	species	Udea numeralis
 1002971	572908	2	2	1	1	2	species	Udea olivalis
-1002996	572908	1	1	1	1	1	species	Udea uliginosalis
+1002996	572908	2	2	1	1	2	species	Udea uliginosalis
 259328	581380	5	5	4	3	2	genus	Glyphodes
 1078807	259328	3	3	2	2	2	species	Glyphodes perspectalis
 1242752	259328	2	2	2	1	0	species	Glyphodes pyloalis
@@ -16237,24 +16252,25 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 753371	753370	2	2	1	1	2	species	Musotima nitidalis
 1053286	299372	1	1	1	1	1	genus	Neomusotima
 1053287	1053286	1	1	1	1	1	species	Neomusotima conspurcatalis
-7135	37573	127	127	17	16	102	family	Pyralidae
-40083	7135	94	94	10	10	76	subfamily	Phycitinae
-943732	40083	13	13	3	3	5	genus	Ephestia
+7135	37573	130	130	17	16	105	family	Pyralidae
+40083	7135	97	97	10	10	79	subfamily	Phycitinae
+943732	40083	14	14	3	3	6	genus	Ephestia
 40079	943732	9	9	2	1	2	species	Ephestia kuehniella
 1869848	943732	2	2	1	1	2	species	Ephestia unicolorella
+3119731	943732	2	2	1	1	2	species	Ephestia welseriella
 1373157	943732	1	1	1	1	0	species	Ephestia elutella
-3119731	943732	1	1	1	1	1	species	Ephestia welseriella
 687068	40083	8	8	1	2	8	genus	Acrobasis
 1100900	687068	2	2	1	1	2	species	Acrobasis consociella
 1100902	687068	2	2	1	1	2	species	Acrobasis repandana
 1857951	687068	2	2	1	1	2	species	Acrobasis suavella
 1100903	687068	2	2	1	1	2	species	Acrobasis tumidana
-58823	40083	7	7	4	2	2	genus	Plodia
-58824	58823	7	7	4	2	2	species	Plodia interpunctella
-305659	40083	6	6	1	2	6	genus	Dioryctria
+305659	40083	8	8	1	3	8	genus	Dioryctria
 305662	305659	2	2	1	1	2	species	Dioryctria abietella
 500707	305659	2	2	1	1	2	species	Dioryctria mendacella
 500708	305659	2	2	1	1	2	species	Dioryctria simplicella
+357121	305659	2	2	1	1	2	species	Dioryctria sylvestrella
+58823	40083	7	7	4	2	2	genus	Plodia
+58824	58823	7	7	4	2	2	species	Plodia interpunctella
 1870685	40083	4	4	1	2	4	genus	Pempelia
 1870686	1870685	2	2	1	1	2	species	Pempelia genistella
 1870687	1870685	2	2	1	1	2	species	Pempelia palumbella
@@ -16576,12 +16592,12 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 268500	104494	1	1	1	1	0	family	Hyblaeidae
 268501	268500	1	1	1	1	0	genus	Hyblaea
 268502	268501	1	1	1	1	0	species	Hyblaea puera
-104430	37567	570	570	19	23	550	clade	Apoditrysia
-37568	104430	479	479	14	16	462	superfamily	Tortricoidea
-7139	37568	479	479	14	16	462	family	Tortricidae
-81687	7139	284	284	9	12	274	subfamily	Olethreutinae
-581385	81687	96	96	3	7	96	tribe	Eucosmini
-29054	581385	38	38	1	5	38	genus	Epinotia
+104430	37567	579	579	19	23	559	clade	Apoditrysia
+37568	104430	488	488	14	16	471	superfamily	Tortricoidea
+7139	37568	488	488	14	16	471	family	Tortricidae
+81687	7139	287	287	9	13	277	subfamily	Olethreutinae
+581385	81687	97	97	3	8	97	tribe	Eucosmini
+29054	581385	39	39	1	6	39	genus	Epinotia
 1594292	29054	2	2	1	1	2	species	Epinotia abbreviana
 1594293	29054	2	2	1	1	2	species	Epinotia bilunana
 2566568	29054	2	2	1	1	2	species	Epinotia brunnichana
@@ -16601,6 +16617,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1391527	29054	2	2	1	1	2	species	Epinotia tetraquetrana
 2561289	29054	2	2	1	1	2	species	Epinotia thapsiana
 989771	29054	2	2	1	1	2	species	Epinotia trigonella
+1100983	29054	1	1	1	1	1	species	Epinotia festivana
 111440	581385	12	12	1	3	12	genus	Epiblema
 1869849	111440	2	2	1	1	2	species	Epiblema cirsiana
 1869850	111440	2	2	1	1	2	species	Epiblema costipunctana
@@ -16742,14 +16759,15 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1101145	1101144	2	2	1	1	2	species	Piniphila bifasciana
 581708	581389	2	2	1	1	2	genus	Pseudosciaphila
 1101040	581708	2	2	1	1	2	species	Pseudosciaphila branderiana
-581383	81687	21	21	1	2	21	tribe	Enarmoniini
-581395	581383	19	19	1	2	19	genus	Ancylis
+581383	81687	23	23	1	3	23	tribe	Enarmoniini
+581395	581383	21	21	1	3	21	genus	Ancylis
 1869464	581395	2	2	1	1	2	species	Ancylis achatana
 1594233	581395	2	2	1	1	2	species	Ancylis diminutana
 1660584	581395	2	2	1	1	2	species	Ancylis geminana
 2560956	581395	2	2	1	1	2	species	Ancylis kenneli
 1100911	581395	2	2	1	1	2	species	Ancylis laetana
 909812	581395	2	2	1	1	2	species	Ancylis mitterbacheriana
+2560957	581395	2	2	1	1	2	species	Ancylis paludana
 942940	581395	2	2	1	1	2	species	Ancylis tineana
 1391524	581395	2	2	1	1	2	species	Ancylis unculana
 2560959	581395	2	2	1	1	2	species	Ancylis upupana
@@ -16765,15 +16783,16 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 581438	581384	4	4	1	1	4	genus	Endothenia
 1030483	581438	2	2	1	1	2	species	Endothenia marginana
 1660621	581438	2	2	1	1	2	species	Endothenia ustulana
-65022	7139	192	192	6	11	186	subfamily	Tortricinae
-572921	65022	63	63	1	4	63	tribe	Cochylini
-572702	572921	24	24	1	3	24	genus	Aethes
+65022	7139	198	198	6	11	192	subfamily	Tortricinae
+572921	65022	65	65	1	4	65	tribe	Cochylini
+572702	572921	26	26	1	3	26	genus	Aethes
 1869410	572702	2	2	1	1	2	species	Aethes beatricella
 753148	572702	2	2	1	1	2	species	Aethes cnicana
 1195447	572702	2	2	1	1	2	species	Aethes deutschiana
 1869411	572702	2	2	1	1	2	species	Aethes francillana
 758719	572702	2	2	1	1	2	species	Aethes hartmanniana
 2420069	572702	2	2	1	1	2	species	Aethes kindermanniana
+2566234	572702	2	2	1	1	2	species	Aethes kyrkii
 2560911	572702	2	2	1	1	2	species	Aethes margaritana
 1594218	572702	2	2	1	1	2	species	Aethes rubigana
 1594219	572702	2	2	1	1	2	species	Aethes rutilana
@@ -16812,13 +16831,15 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 2769456	688937	2	2	1	1	2	species	Hysterophora maculosana
 2769474	572921	2	2	1	1	2	genus	Neocochylis
 2769477	2769474	2	2	1	1	2	species	Neocochylis molliculana
-81689	65022	52	52	6	6	46	tribe	Archipini
-140032	81689	10	10	1	3	10	genus	Clepsis
+81689	65022	54	54	6	6	48	tribe	Archipini
+140032	81689	12	12	1	3	12	genus	Clepsis
 1100947	140032	2	2	1	1	2	species	Clepsis consimilana
 2561093	140032	2	2	1	1	2	species	Clepsis dumicolana
 2561094	140032	2	2	1	1	2	species	Clepsis lindebergi
 1144648	140032	2	2	1	1	2	species	Clepsis rurinana
 1869585	140032	2	2	1	1	2	species	Clepsis senecionana
+1857982	140032	1	1	1	1	1	species	Clepsis pallidana
+1144650	140032	1	1	1	1	1	species	Clepsis spectrana
 139973	81689	8	8	1	2	8	genus	Archips
 1857967	139973	2	2	1	1	2	species	Archips crataeganus
 1100917	139973	2	2	1	1	2	species	Archips oporana
@@ -16880,14 +16901,15 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 758722	688916	2	2	1	1	2	species	Spatalistis bifasciana
 311327	173709	2	2	1	1	2	genus	Tortrix
 311328	311327	2	2	1	1	2	species	Tortrix viridana
-688896	65022	15	15	1	4	15	tribe	Cnephasiini
+688896	65022	17	17	1	5	17	tribe	Cnephasiini
 688897	688896	8	8	1	3	8	genus	Cnephasia
 1594251	688897	2	2	1	1	2	species	Cnephasia asseclana
 1869587	688897	2	2	1	1	2	species	Cnephasia incertana
 1869588	688897	2	2	1	1	2	species	Cnephasia longana
 1116892	688897	2	2	1	1	2	species	Cnephasia stephensiana
-688900	688896	5	5	1	3	5	genus	Eana
+688900	688896	7	7	1	4	7	genus	Eana
 943742	688900	2	2	1	1	2	species	Eana argentana
+2561235	688900	2	2	1	1	2	species	Eana derivana
 1594282	688900	2	2	1	1	2	species	Eana incanana
 1869820	688900	1	1	1	1	1	species	Eana penziana
 688899	688896	2	2	1	1	2	genus	Neosphaleroptera
@@ -17012,8 +17034,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 252293	104437	1	1	1	1	1	family	Carposinidae
 252294	252293	1	1	1	1	1	genus	Carposina
 252295	252294	1	1	1	1	1	species	Carposina sasakii
-37581	37567	391	391	18	17	377	superfamily	Gelechioidea
-32434	37581	177	177	12	14	165	family	Gelechiidae
+37581	37567	394	394	18	17	380	superfamily	Gelechioidea
+32434	37581	180	180	12	14	168	family	Gelechiidae
 347697	32434	73	73	7	10	66	subfamily	Gelechiinae
 687130	347697	9	9	2	3	8	genus	Scrobipalpa
 1858070	687130	2	2	1	1	2	species	Scrobipalpa costella
@@ -17107,16 +17129,17 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1280457	1280456	2	2	1	1	2	species	Isophrictis striatella
 1280478	3444125	1	1	1	1	1	genus	Megacraspedus
 2498468	1280478	1	1	1	1	1	species	Megacraspedus dolosellus
-347701	32434	27	27	1	4	27	subfamily	Anacampsinae
+347701	32434	29	29	1	4	29	subfamily	Anacampsinae
+1280450	347701	8	8	1	2	8	genus	Aproaerema
+2566302	1280450	2	2	1	1	2	species	Aproaerema cinctella
+2566307	1280450	2	2	1	1	2	species	Aproaerema sangiella
+2566309	1280450	2	2	1	1	2	species	Aproaerema taeniolella
+2727444	1280450	2	2	1	1	2	species	Aproaerema vinella
 700132	347701	7	7	1	3	7	genus	Anacampsis
 1594228	700132	2	2	1	1	2	species	Anacampsis blattariella
 753152	700132	2	2	1	1	2	species	Anacampsis populella
 2560951	700132	2	2	1	1	2	species	Anacampsis temerella
 2560952	700132	1	1	1	1	1	species	Anacampsis timidella
-1280450	347701	6	6	1	2	6	genus	Aproaerema
-2566302	1280450	2	2	1	1	2	species	Aproaerema cinctella
-2566309	1280450	2	2	1	1	2	species	Aproaerema taeniolella
-2727444	1280450	2	2	1	1	2	species	Aproaerema vinella
 1101130	347701	6	6	1	2	6	genus	Neofaculta
 1101131	1101130	2	2	1	1	2	species	Neofaculta ericetella
 1101132	1101130	2	2	1	1	2	species	Neofaculta infernella
@@ -17128,17 +17151,18 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1073641	1073640	2	2	1	1	2	species	Hypatima rhomboidella
 1280466	347701	2	2	1	1	2	genus	Nothris
 1280467	1280466	2	2	1	1	2	species	Nothris verbascella
-689154	32434	23	23	2	4	22	subfamily	Dichomeridinae
+689154	32434	24	24	2	5	23	subfamily	Dichomeridinae
 347742	689154	10	10	1	3	10	genus	Dichomeris
 753173	347742	2	2	1	1	2	species	Dichomeris juniperella
 1100968	347742	2	2	1	1	2	species	Dichomeris latipennella
 1594275	347742	2	2	1	1	2	species	Dichomeris limosellus
 1869806	347742	2	2	1	1	2	species	Dichomeris marginella
 1858007	347742	2	2	1	1	2	species	Dichomeris rasilella
-1280446	689154	6	6	1	2	6	genus	Acompsia
+1280446	689154	7	7	1	3	7	genus	Acompsia
 1280447	1280446	2	2	1	1	2	species	Acompsia cinerella
 1869396	1280446	2	2	1	1	2	species	Acompsia schmidtiellus
 2560885	1280446	2	2	1	1	2	species	Acompsia subpunctella
+1869397	1280446	1	1	1	1	1	species	Acompsia tripunctella
 1280452	689154	4	4	1	2	4	genus	Brachmia
 1280453	1280452	2	2	1	1	2	species	Brachmia blandella
 1594239	1280452	2	2	1	1	2	species	Brachmia inornatella
@@ -17444,7 +17468,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 198968	41011	2	2	1	1	2	family	Roeslerstammiidae
 198974	198968	2	2	1	1	2	genus	Roeslerstammia
 753225	198974	2	2	1	1	2	species	Roeslerstammia erxlebella
-37582	37567	103	103	7	7	97	superfamily	Yponomeutoidea
+37582	37567	105	105	7	7	99	superfamily	Yponomeutoidea
 33464	37582	32	32	1	3	32	family	Yponomeutidae
 397427	33464	32	32	1	3	32	subfamily	Yponomeutinae
 33465	397427	12	12	1	1	12	genus	Yponomeuta
@@ -17481,6 +17505,18 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 753155	572706	2	2	1	1	2	species	Argyresthia semifusca
 1100922	572706	2	2	1	1	2	species	Argyresthia sorbiella
 1178059	572706	1	1	1	1	1	species	Argyresthia brockeella
+51653	37582	17	17	6	5	12	family	Plutellidae
+51654	51653	9	9	6	4	4	genus	Plutella
+51655	51654	7	7	6	3	2	species	Plutella xylostella
+1405359	51654	2	2	1	1	2	species	Plutella hyperboreella
+1178206	51653	2	2	1	1	2	genus	Acrolepia
+1291411	1178206	2	2	1	1	2	species	Acrolepia autumnitella
+57685	51653	2	2	1	1	2	genus	Acrolepiopsis
+57686	57685	2	2	1	1	2	species	Acrolepiopsis assectella
+1178254	51653	2	2	1	1	2	genus	Digitivalva
+2561220	1178254	2	2	1	1	2	species	Digitivalva pulicariae
+1101150	51653	2	2	1	1	2	genus	Rhigognostis
+1870287	1101150	2	2	1	1	2	species	Rhigognostis incarnatella
 687156	37582	16	16	1	2	16	family	Ypsolophidae
 687147	687156	14	14	1	2	14	genus	Ypsolopha
 1870431	687147	2	2	1	1	2	species	Ypsolopha asperella
@@ -17492,16 +17528,6 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1858087	687147	2	2	1	1	2	species	Ypsolopha sylvella
 753384	687156	2	2	1	1	2	genus	Ochsenheimeria
 753385	753384	2	2	1	1	2	species	Ochsenheimeria urella
-51653	37582	15	15	6	5	10	family	Plutellidae
-51654	51653	9	9	6	4	4	genus	Plutella
-51655	51654	7	7	6	3	2	species	Plutella xylostella
-1405359	51654	2	2	1	1	2	species	Plutella hyperboreella
-1178206	51653	2	2	1	1	2	genus	Acrolepia
-1291411	1178206	2	2	1	1	2	species	Acrolepia autumnitella
-57685	51653	2	2	1	1	2	genus	Acrolepiopsis
-57686	57685	2	2	1	1	2	species	Acrolepiopsis assectella
-1178254	51653	2	2	1	1	2	genus	Digitivalva
-2561220	1178254	2	2	1	1	2	species	Digitivalva pulicariae
 687330	37582	10	10	1	2	10	family	Glyphipterigidae
 687496	687330	10	10	1	2	10	genus	Glyphipterix
 1869956	687496	2	2	1	1	2	species	Glyphipterix bergstraesserella
@@ -17567,13 +17593,14 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 41017	41016	4	4	1	2	4	genus	Tischeria
 909823	41017	2	2	1	1	2	species	Tischeria dodonaea
 683971	41017	2	2	1	1	2	species	Tischeria ekebladella
-41020	41196	6	6	3	4	5	parvorder	Exoporia
-92005	41020	6	6	3	4	5	superfamily	Hepialoidea
-41021	92005	6	6	3	4	5	family	Hepialidae
+41020	41196	8	8	3	4	7	parvorder	Exoporia
+92005	41020	8	8	3	4	7	superfamily	Hepialoidea
+41021	92005	8	8	3	4	7	family	Hepialidae
+41185	41021	4	4	1	1	4	genus	Korscheltellus
+3112337	41185	2	2	1	1	2	species	Korscheltellus fusconebulosus
+214181	41185	2	2	1	1	2	species	Korscheltellus lupulinus
 691636	41021	2	2	1	1	2	genus	Gazoryctra
 2561339	691636	2	2	1	1	2	species	Gazoryctra fuscoargenteus
-41185	41021	2	2	1	1	2	genus	Korscheltellus
-214181	41185	2	2	1	1	2	species	Korscheltellus lupulinus
 1216434	41021	1	1	1	1	1	genus	Druceiella
 3102772	1216434	1	1	1	1	1	species	Druceiella hillmani
 92010	41021	1	1	1	1	0	genus	Hepialus
@@ -19849,11 +19876,11 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 476427	7511	1	1	1	1	0	subfamily	Xenopsyllinae
 163158	476427	1	1	1	1	0	genus	Xenopsylla
 163159	163158	1	1	1	1	0	species	Xenopsylla cheopis
-3701064	3701062	1320	1320	193	69	822	clade	Neuropteroidea
-7041	3701064	1160	1160	183	56	794	order	Coleoptera
-41084	7041	1029	1029	174	52	681	suborder	Polyphaga
-41088	41084	652	652	123	41	452	infraorder	Cucujiformia
-71528	41088	238	238	44	19	164	superfamily	Chrysomeloidea
+3701064	3701062	1324	1324	193	69	826	clade	Neuropteroidea
+7041	3701064	1164	1164	183	56	798	order	Coleoptera
+41084	7041	1033	1033	175	52	685	suborder	Polyphaga
+41088	41084	655	655	124	42	455	infraorder	Cucujiformia
+71528	41088	240	240	45	20	166	superfamily	Chrysomeloidea
 27439	71528	174	174	36	15	121	family	Chrysomelidae
 63710	27439	71	71	13	7	47	subfamily	Galerucinae
 131578	63710	30	30	3	3	26	tribe	Alticini
@@ -20038,7 +20065,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 2488261	284369	1	1	1	1	0	species	Basilepta melanopus
 284416	107214	1	1	1	1	0	genus	Colaspoides
 3342242	284416	1	1	1	1	0	species	Colaspoides femoralis
-34667	71528	64	64	12	8	43	family	Cerambycidae
+34667	71528	66	66	13	9	45	family	Cerambycidae
 79514	34667	25	25	11	8	13	subfamily	Lamiinae
 192380	79514	6	6	4	3	1	tribe	Monochamini
 192381	192380	5	5	3	2	1	genus	Monochamus
@@ -20101,10 +20128,14 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 295679	41156	2	2	1	1	2	species	Rhagium mordax
 1586633	294823	1	1	1	1	0	genus	Rhamnusium
 1586634	1586633	1	1	1	1	0	species	Rhamnusium bicolor
-79510	34667	10	10	4	4	6	subfamily	Cerambycinae
+79510	34667	12	12	5	5	8	subfamily	Cerambycinae
 320464	79510	3	3	2	2	2	tribe	Callichromatini
 320465	320464	3	3	2	2	2	genus	Aromia
 1265417	320465	3	3	2	2	2	species	Aromia moschata
+584258	79510	3	3	2	2	2	tribe	Compsocerini
+558737	584258	3	3	2	2	2	genus	Rosalia
+1400418	558737	2	2	1	1	2	species	Rosalia alpina
+3116773	558737	1	1	1	1	0	species	Rosalia funebris
 584248	79510	2	2	1	1	2	tribe	Anaglyptini
 877855	584248	2	2	1	1	2	genus	Anaglyptus
 877856	877855	2	2	1	1	2	species	Anaglyptus mysticus
@@ -20118,9 +20149,6 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 376229	79512	1	1	1	1	0	genus	Neoclytus
 376230	376229	1	1	1	1	0	species	Neoclytus acuminatus
 376231	376230	1	1	1	1	0	subspecies	Neoclytus acuminatus acuminatus
-584258	79510	1	1	1	1	0	tribe	Compsocerini
-558737	584258	1	1	1	1	0	genus	Rosalia
-3116773	558737	1	1	1	1	0	species	Rosalia funebris
 131588	34667	6	6	3	2	4	subfamily	Aseminae
 294798	131588	6	6	3	2	4	tribe	Asemini
 256646	294798	4	4	3	2	2	genus	Arhopalus
@@ -20138,8 +20166,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 294804	34667	1	1	1	1	1	subfamily	Disteniinae
 376222	294804	1	1	1	1	1	genus	Distenia
 1498004	376222	1	1	1	1	1	species	Distenia gracilis
-71529	41088	186	186	49	23	139	superfamily	Curculionoidea
-7042	71529	154	154	47	23	111	family	Curculionidae
+71529	41088	187	187	49	23	140	superfamily	Curculionoidea
+7042	71529	155	155	47	23	112	family	Curculionidae
 39814	7042	48	48	6	5	46	subfamily	Entiminae
 465383	39814	14	14	1	1	14	tribe	Polydrusini
 122852	465383	12	12	1	1	12	genus	Polydrusus
@@ -20190,10 +20218,11 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1482350	39814	1	1	1	1	0	tribe	Pachyrhynchini
 1932965	1482350	1	1	1	1	0	genus	Pachyrhynchus
 2840399	1932965	1	1	1	1	0	species	Pachyrhynchus sulphureomaculatus
-55867	7042	36	36	20	11	16	subfamily	Scolytinae
-77156	55867	12	12	6	3	10	genus	Dendroctonus
+55867	7042	37	37	20	11	17	subfamily	Scolytinae
+77156	55867	13	13	6	3	11	genus	Dendroctonus
 77166	77156	10	10	4	2	9	species	Dendroctonus ponderosae
 77161	77156	1	1	1	1	1	species	Dendroctonus frontalis
+77170	77156	1	1	1	1	1	species	Dendroctonus rufipennis
 77173	77156	1	1	1	1	0	species	Dendroctonus valens
 124011	55867	8	8	3	3	0	genus	Euwallacea
 995702	124011	6	6	3	3	0	species	Euwallacea fornicatus
@@ -21061,9 +21090,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 110058	107943	2	2	1	1	2	family	Dascillidae
 285222	110058	2	2	1	1	2	genus	Dascillus
 285223	285222	2	2	1	1	2	species	Dascillus cervinus
-41086	41084	106	106	41	19	41	infraorder	Scarabaeiformia
-75546	41086	106	106	41	19	41	superfamily	Scarabaeoidea
-7055	75546	88	88	33	14	33	family	Scarabaeidae
+41086	41084	107	107	41	19	42	infraorder	Scarabaeiformia
+75546	41086	107	107	41	19	42	superfamily	Scarabaeoidea
+7055	75546	89	89	33	14	34	family	Scarabaeidae
 41142	7055	28	28	8	7	7	subfamily	Scarabaeinae
 569640	41142	9	9	4	4	1	tribe	Onthophagini
 166331	569640	7	7	4	3	1	genus	Onthophagus
@@ -21134,20 +21163,20 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 273928	273927	3	3	3	1	0	species	Trypoxylus dichotomus
 2654887	50519	1	1	1	0	0	genus	Marronus
 2654888	2654887	1	1	1	0	0	species	Marronus borbonicus
-166306	7055	14	14	2	2	13	subfamily	Aphodiinae
-166307	166306	10	10	2	2	9	genus	Aphodius
+166306	7055	15	15	2	2	14	subfamily	Aphodiinae
+166307	166306	11	11	2	2	10	genus	Aphodius
 225247	166307	2	2	1	1	2	subgenus	Agrilinus
 207123	225247	2	2	1	1	2	species	Aphodius ater
 225253	166307	2	2	1	1	2	subgenus	Aphodius
 207148	225253	2	2	1	1	2	species	Aphodius fimetarius
 225256	166307	2	2	1	1	2	subgenus	Calamosternus
 207157	225256	2	2	1	1	2	species	Aphodius granarius
+225262	166307	2	2	1	1	2	subgenus	Esymus
+207199	225262	2	2	1	1	2	species	Aphodius pusillus
 225319	166307	2	2	1	1	2	subgenus	Volinus
 207213	225319	2	2	1	1	2	species	Aphodius sticticus
 225232	166307	1	1	1	1	0	subgenus	Acanthobodilus
 225233	225232	1	1	1	1	0	species	Aphodius immundus
-225262	166307	1	1	1	1	1	subgenus	Esymus
-207199	225262	1	1	1	1	1	species	Aphodius pusillus
 206942	166306	2	2	1	1	2	genus	Aegialia
 206943	206942	2	2	1	1	2	species	Aegialia arenaria
 225274	166306	2	2	1	1	2	genus	Melinopterus
@@ -24034,7 +24063,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 249531	479500	3	3	2	2	2	genus	Icerya
 249532	249531	3	3	2	2	2	species	Icerya purchasi
 479505	479500	2	2	1	1	1	genus	Crypticerya
-479549	479505	1	1	1	0	0	species	Crypticerya genistae
+479549	479505	1	1	1	1	0	species	Crypticerya genistae
 479553	479505	1	1	1	1	1	species	Crypticerya rileyi
 3041020	479500	1	1	1	1	0	genus	Coronaproctus
 3041021	3041020	1	1	1	1	0	species	Coronaproctus castanopsis
@@ -24627,9 +24656,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 453038	38137	2	2	1	1	0	subfamily	Phlaeothripinae
 754116	453038	2	2	1	1	0	genus	Liothrips
 3457330	754116	2	2	1	1	0	species	Liothrips russelli
-33341	33340	297	297	78	33	97	cohort	Polyneoptera
-6970	33341	117	117	29	23	10	superorder	Dictyoptera
-85823	6970	105	105	23	21	8	order	Blattodea
+33341	33340	298	298	78	33	98	cohort	Polyneoptera
+6970	33341	118	118	29	23	11	superorder	Dictyoptera
+85823	6970	106	106	23	21	9	order	Blattodea
 1049657	85823	84	84	17	19	3	superfamily	Blattoidea
 1912919	1049657	70	70	12	15	3	no rank	Termitoidae
 46569	1912919	32	32	4	10	1	family	Termitidae
@@ -24796,7 +24825,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1560744	1049657	1	1	1	1	0	family	Tryonicidae
 508029	1560744	1	1	1	1	0	genus	Tryonicus
 1554535	508029	1	1	1	1	0	species	Tryonicus parvus
-1049656	85823	20	20	8	5	5	superfamily	Blaberoidea
+1049656	85823	21	21	8	5	6	superfamily	Blaberoidea
 6979	1049656	12	12	4	3	0	family	Blaberidae
 112912	6979	5	5	2	1	0	subfamily	Geoscapheinae
 112922	112912	2	2	2	1	0	genus	Neogeoscapheus
@@ -24821,13 +24850,13 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 344697	6979	1	1	1	1	0	subfamily	Diplopterinae
 6983	344697	1	1	1	1	0	genus	Diploptera
 6984	6983	1	1	1	1	0	species	Diploptera punctata
-3046527	1049656	6	6	4	2	3	family	Blattellidae
-6972	3046527	3	3	3	1	0	genus	Blattella
-6973	6972	3	3	3	1	0	species	Blattella germanica
-242712	3046527	3	3	1	1	3	genus	Loboptera
+3046527	1049656	7	7	4	2	4	family	Blattellidae
+242712	3046527	4	4	1	1	4	genus	Loboptera
+3054492	242712	2	2	1	1	2	species	Loboptera troglobia
 242713	242712	1	1	1	1	1	species	Loboptera decipiens
 3078426	242712	1	1	1	1	1	species	Loboptera subterranea
-3054492	242712	1	1	1	1	1	species	Loboptera troglobia
+6972	3046527	3	3	3	1	0	genus	Blattella
+6973	6972	3	3	3	1	0	species	Blattella germanica
 1049651	1049656	2	2	1	1	2	family	Ectobiidae
 406634	1049651	2	2	1	1	2	subfamily	Ectobiinae
 406636	406634	2	2	1	1	2	genus	Ectobius
@@ -25156,10 +25185,10 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 3435242	2982326	1	1	1	1	0	no rank	Brazilozoros sp. CCY13
 2705130	2982325	1	1	1	1	0	genus	Latinozoros
 2951789	2705130	1	1	1	1	0	species	Latinozoros cacaoensis
-33339	7496	100	100	25	13	66	infraclass	Palaeoptera
-6961	33339	58	58	15	10	46	order	Odonata
-2510002	6961	32	32	9	7	23	suborder	Epiprocta
-6962	2510002	32	32	9	7	23	infraorder	Anisoptera
+33339	7496	102	102	25	13	68	infraclass	Palaeoptera
+6961	33339	60	60	15	10	48	order	Odonata
+2510002	6961	34	34	9	7	25	suborder	Epiprocta
+6962	2510002	34	34	9	7	25	infraorder	Anisoptera
 3425628	6962	16	16	6	5	12	superfamily	Libelluloidea
 6964	3425628	12	12	4	4	9	family	Libellulidae
 6968	6964	4	4	1	1	4	genus	Sympetrum
@@ -25203,6 +25232,10 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 107811	3425629	2	2	1	1	2	family	Cordulegastridae
 126172	107811	2	2	1	1	2	genus	Cordulegaster
 126173	126172	2	2	1	1	2	species	Cordulegaster boltonii
+3425631	6962	2	2	1	1	2	superfamily	Gomphoidea
+107808	3425631	2	2	1	1	2	family	Gomphidae
+107809	107808	2	2	1	1	2	genus	Gomphus
+126241	107809	2	2	1	1	2	species	Gomphus vulgatissimus
 50488	6961	26	26	7	6	23	suborder	Zygoptera
 70894	50488	13	13	2	3	12	superfamily	Coenagrionoidea
 70895	70894	11	11	2	3	10	family	Coenagrionidae
@@ -26414,8 +26447,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 61989	2082948	1	1	1	1	0	family	Pauropodidae
 244970	61989	1	1	1	1	0	genus	Allopauropus
 2905841	244970	1	1	1	1	0	species	Allopauropus danicus
-6843	6656	514	514	162	45	189	subphylum	Chelicerata
-6854	6843	503	503	154	45	188	class	Arachnida
+6843	6656	515	515	162	45	190	subphylum	Chelicerata
+6854	6843	504	504	154	45	189	class	Arachnida
 6933	6854	274	274	97	31	38	subclass	Acari
 6946	6933	150	150	48	20	27	superorder	Acariformes
 83137	6946	114	114	26	12	17	order	Sarcoptiformes
@@ -26845,9 +26878,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 118550	1723665	1	1	1	1	0	family	Zerconidae
 118551	118550	1	1	1	1	0	genus	Zercon
 2905853	118551	1	1	1	1	0	species	Zercon vagabundus
-6893	6854	195	195	49	23	129	order	Araneae
-6905	6893	180	180	44	20	122	suborder	Araneomorphae
-74971	6905	160	160	41	18	109	clade	Entelegynae
+6893	6854	196	196	49	23	130	order	Araneae
+6905	6893	181	181	44	20	123	suborder	Araneomorphae
+74971	6905	161	161	41	18	110	clade	Entelegynae
 74974	74971	86	86	27	13	56	clade	Orbiculariae
 74975	74974	80	80	25	13	53	superfamily	Araneoidea
 6913	74975	26	26	9	8	19	family	Araneidae
@@ -26947,8 +26980,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 327109	94032	2	2	2	1	0	species	Uloborus diversus
 198411	93708	1	1	1	1	0	genus	Octonoba
 198412	198411	1	1	1	1	0	species	Octonoba sinensis
-94020	74971	59	59	13	7	49	clade	RTA clade
-94015	94020	31	31	4	4	29	clade	Dionycha
+94020	74971	60	60	13	7	50	clade	RTA clade
+94015	94020	32	32	4	4	30	clade	Dionycha
 243501	94015	8	8	1	1	8	family	Philodromidae
 336567	243501	4	4	1	1	4	genus	Philodromus
 336569	336567	2	2	1	1	2	species	Philodromus cespitum
@@ -26957,11 +26990,12 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 3402495	2204283	2	2	1	1	2	species	Rhysodromus fallax
 336684	243501	2	2	1	1	2	genus	Tibellus
 336685	336684	2	2	1	1	2	species	Tibellus oblongus
-210000	94015	6	6	1	1	6	family	Clubionidae
-286075	210000	6	6	1	1	6	genus	Clubiona
+210000	94015	7	7	1	1	7	family	Clubionidae
+286075	210000	7	7	1	1	7	genus	Clubiona
 1926167	286075	2	2	1	1	2	species	Clubiona comta
 1107588	286075	2	2	1	1	2	species	Clubiona pallidula
 1906981	286075	2	2	1	1	2	species	Clubiona phragmitis
+1107591	286075	1	1	1	1	1	species	Clubiona trivialis
 94017	94015	6	6	3	3	5	family	Salticidae
 243364	94017	5	5	2	2	5	subfamily	Salticinae
 243881	243364	5	5	2	2	5	clade	Salticoida
@@ -27941,13 +27975,13 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 121010	2082909	1	1	1	1	1	family	Tubiluchidae
 121011	121010	1	1	1	1	1	genus	Tubiluchus
 121012	121011	1	1	1	1	1	species	Tubiluchus corallicola
-2697495	33317	1556	1556	336	80	718	clade	Spiralia
-1206795	2697495	1449	1449	323	77	714	clade	Lophotrochozoa
-6447	1206795	959	959	215	57	465	phylum	Mollusca
-6448	6447	435	435	101	37	194	class	Gastropoda
-216305	6448	205	205	50	20	83	subclass	Heterobranchia
-216307	216305	200	200	50	20	83	clade	Euthyneura
-977775	216307	109	109	43	18	51	clade	Panpulmonata
+2697495	33317	1558	1558	336	80	720	clade	Spiralia
+1206795	2697495	1451	1451	323	77	716	clade	Lophotrochozoa
+6447	1206795	960	960	215	58	466	phylum	Mollusca
+6448	6447	435	435	101	38	194	class	Gastropoda
+216305	6448	205	205	50	21	83	subclass	Heterobranchia
+216307	216305	200	200	50	21	83	clade	Euthyneura
+977775	216307	109	109	43	19	51	clade	Panpulmonata
 120490	977775	53	53	21	14	29	superorder	Eupulmonata
 6527	120490	46	46	20	13	27	order	Stylommatophora
 216366	6527	45	45	19	13	27	clade	Helicina
@@ -28058,9 +28092,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 69683	145629	1	1	1	1	0	family	Ellobiidae
 120491	69683	1	1	1	1	0	genus	Ellobium
 1628040	120491	1	1	1	1	0	species	Ellobium chinense
-977779	977775	39	39	15	7	11	clade	Hygrophila
-216441	977779	39	39	15	7	11	superfamily	Lymnaeoidea
-6524	216441	29	29	10	7	6	family	Planorbidae
+977779	977775	39	39	15	8	11	clade	Hygrophila
+216441	977779	39	39	15	8	11	superfamily	Lymnaeoidea
+6524	216441	29	29	10	8	6	family	Planorbidae
 6525	6524	18	18	8	5	1	genus	Biomphalaria
 6526	6525	14	14	4	2	0	species	Biomphalaria glabrata
 112526	6525	2	2	2	2	0	species	Biomphalaria straminea
@@ -28069,8 +28103,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 271028	6524	4	4	1	2	4	genus	Anisus
 271030	271028	2	2	1	1	2	species	Anisus vortex
 3071549	271028	2	2	1	1	2	species	Anisus vorticulus
-157969	6524	4	4	3	1	1	genus	Bulinus
-55810	157969	3	3	2	0	0	species	Bulinus truncatus
+157969	6524	4	4	3	2	1	genus	Bulinus
+55810	157969	3	3	2	1	0	species	Bulinus truncatus
 191775	157969	1	1	1	1	1	species	Bulinus ugandae
 271026	6524	1	1	1	1	0	genus	Armiger
 271027	271026	1	1	1	1	0	species	Armiger crista
@@ -28741,8 +28775,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 200187	977769	1	1	1	1	0	family	Hydrocenidae
 200188	200187	1	1	1	1	0	genus	Georissa
 2067674	200188	1	1	1	1	0	species	Georissa laseroni
-6544	6447	398	398	119	42	227	class	Bivalvia
-2785011	6544	395	395	117	42	227	subclass	Autobranchia
+6544	6447	399	399	119	42	228	class	Bivalvia
+2785011	6544	396	396	117	42	228	subclass	Autobranchia
 6599	2785011	225	225	66	31	141	clade	Heteroconchia
 735337	6599	206	206	53	29	136	infraclass	Euheterodonta
 2785015	735337	202	202	52	28	133	superorder	Imparidentia
@@ -29042,7 +29076,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 457647	52615	2	2	2	1	0	species	Cardita leana
 1582121	52614	1	1	1	1	1	genus	Centrocardita
 1582122	1582121	1	1	1	1	1	species	Centrocardita aculeata
-6545	2785011	170	170	67	24	86	clade	Pteriomorphia
+6545	2785011	171	171	67	24	87	clade	Pteriomorphia
 6546	6545	62	62	27	16	38	order	Mytilida
 106220	6546	62	62	27	16	38	superfamily	Mytiloidea
 6547	106220	40	40	22	13	19	family	Mytilidae
@@ -29172,7 +29206,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 3186388	3164083	1	1	1	1	0	species	Enigmonia aenigmatica
 102292	102289	1	1	1	0	0	genus	Pododesmus
 114961	102292	1	1	1	0	0	species	Pododesmus macrochisma
-44598	6545	18	18	12	9	10	order	Pterioida
+44598	6545	19	19	12	9	11	order	Pterioida
 50424	44598	11	11	7	7	5	superfamily	Pterioidea
 102312	50424	10	10	7	6	4	family	Pteriidae
 50425	102312	8	8	5	5	3	genus	Pinctada
@@ -29187,15 +29221,16 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 66826	50424	1	1	1	1	1	family	Isognomonidae
 66827	66826	1	1	1	1	1	genus	Isognomon
 66828	66827	1	1	1	1	1	species	Isognomon alatus
-102311	44598	7	7	6	6	5	superfamily	Pinnoidea
-44599	102311	7	7	6	6	5	family	Pinnidae
-102330	44599	4	4	3	3	4	genus	Pinna
-111169	102330	2	2	2	2	2	species	Pinna nobilis
-1380992	102330	2	2	2	1	2	species	Pinna rudis
-49197	44599	3	3	3	3	1	genus	Atrina
+102311	44598	8	8	6	6	6	superfamily	Pinnoidea
+44599	102311	8	8	6	6	6	family	Pinnidae
+49197	44599	4	4	3	3	2	genus	Atrina
+192015	49197	1	1	1	1	1	species	Atrina fragilis
 366651	49197	1	1	1	1	0	species	Atrina japonica
 49198	49197	1	1	1	1	0	species	Atrina pectinata
 926810	49197	1	1	1	1	1	species	Atrina seminuda
+102330	44599	4	4	3	3	4	genus	Pinna
+111169	102330	2	2	2	2	2	species	Pinna nobilis
+1380992	102330	2	2	2	1	2	species	Pinna rudis
 6552	6545	11	11	7	6	5	order	Arcoida
 106221	6552	11	11	7	6	5	superfamily	Arcoidea
 6553	106221	8	8	7	5	2	family	Arcidae
@@ -29457,8 +29492,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 3161547	1082332	1	1	1	1	0	no rank	unclassified Veleropilina
 3401147	3161547	1	1	1	1	0	species	Veleropilina sp. TBG_4354
 2053990	1082332	1	1	1	1	1	species	Veleropilina oligotropha
-6340	1206795	263	263	54	28	183	phylum	Annelida
-6341	6340	184	184	29	22	143	class	Polychaeta
+6340	1206795	264	264	54	28	184	phylum	Annelida
+6341	6340	185	185	29	22	144	class	Polychaeta
 105389	6341	98	98	23	15	74	subclass	Sedentaria
 105391	105389	85	85	22	15	65	infraclass	Canalipalpata
 6362	105391	58	58	16	14	45	order	Sabellida
@@ -29713,17 +29748,17 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 65492	65495	1	1	1	1	1	family	Oenonidae
 2734184	65492	1	1	1	1	1	genus	Halla
 3089405	2734184	1	1	1	1	1	species	Halla parthenopeia
-6427	6341	4	4	3	3	3	subclass	Echiura
-41798	6427	3	3	2	2	3	order	Echiuroidea
+6427	6341	5	5	3	4	4	subclass	Echiura
+41798	6427	4	4	2	3	4	order	Echiuroidea
+47116	41798	2	2	2	2	2	family	Bonelliidae
+47117	47116	2	2	2	2	2	genus	Bonellia
+47118	47117	2	2	2	2	2	species	Bonellia viridis
 2589731	41798	2	2	1	1	2	family	Thalassematidae
 1544303	2589731	1	1	1	1	1	genus	Anelassorhynchus
 3682676	1544303	1	1	1	1	1	no rank	Anelassorhynchus sp. A-YGR7WVOHU
 41800	2589731	1	1	1	1	1	genus	Ochetostoma
 2637596	41800	1	1	1	1	1	no rank	unclassified Ochetostoma
 3465828	2637596	1	1	1	1	1	species	Ochetostoma sp. New Caledonia
-47116	41798	1	1	1	1	1	family	Bonelliidae
-47117	47116	1	1	1	1	1	genus	Bonellia
-47118	47117	1	1	1	1	1	species	Bonellia viridis
 6428	6427	1	1	1	1	0	order	Xenopneusta
 6429	6428	1	1	1	1	0	family	Urechidae
 6430	6429	1	1	1	1	0	genus	Urechis
@@ -31159,9 +31194,43 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 3459202	401701	1	1	1	0	0	species	Placozoa sp. H24
 2546582	10226	1	1	1	1	0	genus	Polyplacotoma
 2283839	2546582	1	1	1	1	0	species	Polyplacotoma mediterranea
-6040	33208	249	249	21	21	229	phylum	Porifera
-6042	6040	220	220	19	21	202	class	Demospongiae
-1779146	6042	167	167	15	20	157	subclass	Heteroscleromorpha
+6040	33208	250	250	21	21	230	phylum	Porifera
+6042	6040	221	221	19	21	203	class	Demospongiae
+1779146	6042	168	168	15	20	158	subclass	Heteroscleromorpha
+6049	1779146	40	40	6	11	35	order	Haplosclerida
+178475	6049	14	14	4	3	10	family	Niphatidae
+178546	178475	6	6	1	1	6	genus	Niphates
+295244	178546	4	4	1	1	4	species	Niphates digitalis
+458509	178546	2	2	1	1	2	species	Niphates erecta
+178513	178475	4	4	3	2	4	genus	Amphimedon
+3122426	178513	2	2	1	1	2	species	Amphimedon nodosa
+400682	178513	2	2	2	1	2	species	Amphimedon queenslandica
+1986213	178475	4	4	1	1	0	no rank	unclassified Niphatidae
+2922390	1986213	4	4	1	1	0	species	Niphatidae sp.
+6056	6049	12	12	3	6	11	family	Chalinidae
+6057	6056	11	11	2	6	11	genus	Haliclona
+3898761	6057	2	2	1	1	2	species	Haliclona cf. arcuarius
+3415240	6057	2	2	1	1	2	species	Haliclona cf. cnidata
+608205	6057	2	2	1	1	2	species	Haliclona indistincta
+178543	6057	2	2	1	1	2	species	Haliclona vansoesti
+177572	6057	2	2	1	1	2	species	Haliclona xena
+2600287	6057	1	1	1	1	1	no rank	unclassified Haliclona
+3900422	2600287	1	1	1	1	1	species	Haliclona sp. A-9NQMB700M
+412831	6056	1	1	1	0	0	genus	Chalinula
+2606644	412831	1	1	1	0	0	species	Chalinula nematifera
+68562	6049	8	8	1	4	8	family	Petrosiidae
+68563	68562	4	4	1	2	4	genus	Petrosia
+3115543	68563	2	2	1	1	2	species	Petrosia crassa
+68564	68563	2	2	1	1	2	species	Petrosia ficiformis
+178550	68562	4	4	1	2	4	genus	Xestospongia
+1088918	178550	2	2	1	1	2	species	Xestospongia bergquistia
+178552	178550	2	2	1	1	2	species	Xestospongia muta
+178536	6049	4	4	1	2	4	family	Callyspongiidae
+178537	178536	4	4	1	2	4	genus	Callyspongia
+3290968	178537	2	2	1	1	2	species	Callyspongia tubulosa
+178540	178537	2	2	1	1	2	species	Callyspongia vaginalis
+283395	6049	2	2	1	1	2	no rank	unclassified Haplosclerida
+3378732	283395	2	2	1	1	2	species	Haplosclerida sp. GHC0000330
 1779164	1779146	40	40	3	8	40	order	Tetractinellida
 1779168	1779164	32	32	3	7	32	suborder	Astrophorina
 6045	1779168	12	12	3	4	12	family	Geodiidae
@@ -31209,38 +31278,6 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 496416	76780	4	4	1	2	4	genus	Craniella
 3115544	496416	2	2	1	1	2	species	Craniella infrequens
 885873	496416	2	2	1	1	2	species	Craniella zetlandica
-6049	1779146	39	39	5	10	34	order	Haplosclerida
-178475	6049	14	14	4	3	10	family	Niphatidae
-178546	178475	6	6	1	1	6	genus	Niphates
-295244	178546	4	4	1	1	4	species	Niphates digitalis
-458509	178546	2	2	1	1	2	species	Niphates erecta
-178513	178475	4	4	3	2	4	genus	Amphimedon
-3122426	178513	2	2	1	1	2	species	Amphimedon nodosa
-400682	178513	2	2	2	1	2	species	Amphimedon queenslandica
-1986213	178475	4	4	1	1	0	no rank	unclassified Niphatidae
-2922390	1986213	4	4	1	1	0	species	Niphatidae sp.
-6056	6049	11	11	2	5	10	family	Chalinidae
-6057	6056	10	10	1	5	10	genus	Haliclona
-3898761	6057	2	2	1	1	2	species	Haliclona cf. arcuarius
-3415240	6057	2	2	1	1	2	species	Haliclona cf. cnidata
-608205	6057	2	2	1	1	2	species	Haliclona indistincta
-178543	6057	2	2	1	1	2	species	Haliclona vansoesti
-177572	6057	2	2	1	1	2	species	Haliclona xena
-412831	6056	1	1	1	0	0	genus	Chalinula
-2606644	412831	1	1	1	0	0	species	Chalinula nematifera
-68562	6049	8	8	1	4	8	family	Petrosiidae
-68563	68562	4	4	1	2	4	genus	Petrosia
-3115543	68563	2	2	1	1	2	species	Petrosia crassa
-68564	68563	2	2	1	1	2	species	Petrosia ficiformis
-178550	68562	4	4	1	2	4	genus	Xestospongia
-1088918	178550	2	2	1	1	2	species	Xestospongia bergquistia
-178552	178550	2	2	1	1	2	species	Xestospongia muta
-178536	6049	4	4	1	2	4	family	Callyspongiidae
-178537	178536	4	4	1	2	4	genus	Callyspongia
-3290968	178537	2	2	1	1	2	species	Callyspongia tubulosa
-178540	178537	2	2	1	1	2	species	Callyspongia vaginalis
-283395	6049	2	2	1	1	2	no rank	unclassified Haplosclerida
-3378732	283395	2	2	1	1	2	species	Haplosclerida sp. GHC0000330
 27925	1779146	19	19	3	9	19	order	Poecilosclerida
 68559	27925	4	4	2	2	4	family	Cladorhizidae
 1924464	68559	2	2	1	1	2	genus	Lycopodina
@@ -31463,25 +31500,25 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 2020472	45128	1	1	1	1	0	species	Clathrina lutea
 1853778	45127	1	1	1	0	0	genus	Nicola
 1853779	1853778	1	1	1	0	0	species	Nicola tetela
-4751	33154	27268	27268	2388	182	8151	kingdom	Fungi
-451864	4751	26108	26108	2319	181	7602	subkingdom	Dikarya
-4890	451864	22325	22325	1971	175	6294	phylum	Ascomycota
-716545	4890	22150	22150	1956	175	6266	clade	saccharomyceta
-147538	716545	14321	14321	1515	157	4682	subphylum	Pezizomycotina
-716546	147538	14065	14065	1495	157	4597	clade	leotiomyceta
-715989	716546	7004	7004	919	141	1826	clade	sordariomyceta
-147550	715989	6530	6530	838	138	1682	class	Sordariomycetes
-222543	147550	4626	4626	677	128	1212	subclass	Hypocreomycetidae
-5125	222543	3845	3845	567	115	972	order	Hypocreales
-110618	5125	2427	2427	300	89	696	family	Nectriaceae
-5506	110618	2241	2241	272	87	649	genus	Fusarium
-171631	5506	918	918	104	41	346	species group	Fusarium oxysporum species complex
-5507	171631	900	900	102	38	336	species	Fusarium oxysporum
+4751	33154	27267	27267	2389	182	8159	kingdom	Fungi
+451864	4751	26107	26107	2320	181	7610	subkingdom	Dikarya
+4890	451864	22322	22322	1971	175	6299	phylum	Ascomycota
+716545	4890	22147	22147	1956	175	6271	clade	saccharomyceta
+147538	716545	14318	14318	1515	157	4683	subphylum	Pezizomycotina
+716546	147538	14062	14062	1495	157	4598	clade	leotiomyceta
+715989	716546	7001	7001	919	141	1827	clade	sordariomyceta
+147550	715989	6527	6527	838	138	1683	class	Sordariomycetes
+222543	147550	4623	4623	677	128	1213	subclass	Hypocreomycetidae
+5125	222543	3842	3842	567	115	973	order	Hypocreales
+110618	5125	2424	2424	300	89	697	family	Nectriaceae
+5506	110618	2238	2238	272	87	650	genus	Fusarium
+171631	5506	914	914	104	41	346	species group	Fusarium oxysporum species complex
+5507	171631	896	896	102	38	336	species	Fusarium oxysporum
 61369	5507	61	61	4	11	0	forma specialis	Fusarium oxysporum f. sp. melonis
 1089452	61369	2	2	2	0	0	strain	Fusarium oxysporum f. sp. melonis 26406
-61374	5507	46	46	9	4	10	forma specialis	Fusarium oxysporum f. sp. vasinfectum
-1089449	61374	1	1	1	0	0	strain	Fusarium oxysporum f. sp. vasinfectum 25433
 100903	5507	43	43	4	6	4	forma specialis	Fusarium oxysporum f. sp. fragariae
+61374	5507	42	42	9	4	10	forma specialis	Fusarium oxysporum f. sp. vasinfectum
+1089449	61374	1	1	1	0	0	strain	Fusarium oxysporum f. sp. vasinfectum 25433
 59765	5507	34	34	8	8	2	forma specialis	Fusarium oxysporum f. sp. lycopersici
 426428	59765	4	4	3	1	0	strain	Fusarium oxysporum f. sp. lycopersici 4287
 1080343	59765	1	1	1	0	0	strain	Fusarium oxysporum f. sp. lycopersici MN25
@@ -31648,7 +31685,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 192009	171627	1	1	1	1	0	species	Fusarium sterilihyphosum
 42666	171627	1	1	1	1	0	species	Fusarium succisae
 1235837	171627	1	1	1	1	0	species	Fusarium tupiense
-232080	5506	182	182	47	28	126	species group	Fusarium solani species complex
+232080	5506	183	183	48	28	127	species group	Fusarium solani species complex
 2748175	232080	44	44	4	5	43	no rank	unclassified Fusarium solani species complex
 1715230	2748175	24	24	2	4	24	species	Fusarium cf. solani
 3469074	2748175	7	7	1	1	7	species	[Neocosmospora] sp. B6999-1
@@ -31666,9 +31703,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1147111	232080	7	7	4	3	6	species	Fusarium euwallaceae
 131363	232080	5	5	2	2	5	species	Fusarium ambrosium
 1325733	232080	5	5	2	1	5	species	Fusarium floridanum
-232081	232080	4	4	2	1	0	species	Fusarium tucumaniae
-2747968	232080	4	4	4	4	3	species	Fusarium vanettenii
+2747968	232080	5	5	5	4	4	species	Fusarium vanettenii
 660122	2747968	1	1	1	1	0	strain	Fusarium vanettenii 77-13-4
+232081	232080	4	4	2	1	0	species	Fusarium tucumaniae
 1325734	232080	3	3	2	1	3	species	Fusarium duplospermum
 984957	232080	3	3	2	2	2	species	Fusarium haematococcum
 1328300	232080	3	3	2	3	2	species	Fusarium keratoplasticum
@@ -37617,12 +37654,12 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 150231	147538	2	2	2	2	2	no rank	unclassified Pezizomycotina
 1427494	150231	1	1	1	1	1	species	Pezizomycotina sp. ARF18
 3414987	150231	1	1	1	1	1	species	Pezizomycotina sp. MK-2025a
-147537	716545	7829	7829	620	112	1584	subphylum	Saccharomycotina
-3239874	147537	3787	3787	314	74	1151	class	Pichiomycetes
-2916678	3239874	3107	3107	248	67	1050	order	Serinales
-27319	2916678	1931	1931	121	52	638	family	Metschnikowiaceae
-3303203	27319	1593	1593	73	41	542	genus	Candidozyma
-498019	3303203	1557	1557	66	37	534	species	Candidozyma auris
+147537	716545	7829	7829	620	112	1588	subphylum	Saccharomycotina
+3239874	147537	3787	3787	314	74	1154	class	Pichiomycetes
+2916678	3239874	3107	3107	248	67	1053	order	Serinales
+27319	2916678	1931	1931	121	52	639	family	Metschnikowiaceae
+3303203	27319	1593	1593	73	41	543	genus	Candidozyma
+498019	3303203	1557	1557	66	37	535	species	Candidozyma auris
 3712126	498019	1	1	1	1	0	strain	Candidozyma auris B8441
 45357	3303203	10	10	7	7	5	species	Candidozyma haemuli
 1231523	45357	3	3	2	2	2	varietas	Candidozyma haemuli var. vulneris
@@ -37807,9 +37844,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 45588	3315604	1	1	1	1	0	species	Soucietia sequanensis
 3315610	27319	1	1	1	1	0	genus	Tanozyma
 1142140	3315610	1	1	1	1	0	species	Tanozyma kutaoensis
-766764	2916678	1167	1167	156	45	412	family	Debaryomycetaceae
-5475	766764	321	321	64	28	163	genus	Candida
-5476	5475	149	149	30	19	60	species	Candida albicans
+766764	2916678	1167	1167	156	45	414	family	Debaryomycetaceae
+5475	766764	321	321	64	28	165	genus	Candida
+5476	5475	149	149	30	19	61	species	Candida albicans
 237561	5476	3	3	2	1	0	strain	Candida albicans SC5314
 1182532	5476	2	2	2	1	1	strain	Candida albicans CHN1
 1094981	5476	1	1	1	0	0	strain	Candida albicans 12C
@@ -37844,7 +37881,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1094984	5476	1	1	1	0	0	strain	Candida albicans P87
 1094983	5476	1	1	1	1	0	strain	Candida albicans P94015
 294748	5476	1	1	1	0	0	strain	Candida albicans WO-1
-5482	5475	121	121	28	13	78	species	Candida tropicalis
+5482	5475	121	121	28	13	79	species	Candida tropicalis
 294747	5482	2	2	2	0	0	strain	Candida tropicalis MYA-3404
 5486	5475	13	13	3	2	11	species	Candida viswanathii
 2688313	5475	11	11	5	2	9	no rank	unclassified Candida
@@ -38477,9 +38514,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1196393	3243782	3	3	1	1	0	genus	Peterozyma
 1337056	1196393	2	2	1	1	0	species	Peterozyma xylosa
 1196395	1196393	1	1	1	1	0	species	Peterozyma toletana
-4891	147537	3497	3497	355	88	376	class	Saccharomycetes
-4892	4891	3091	3091	301	83	330	order	Saccharomycetales
-4893	4892	3067	3067	301	83	330	family	Saccharomycetaceae
+4891	147537	3497	3497	355	88	377	class	Saccharomycetes
+4892	4891	3091	3091	301	83	331	order	Saccharomycetales
+4893	4892	3067	3067	301	83	331	family	Saccharomycetaceae
 4930	4893	2058	2058	183	65	215	genus	Saccharomyces
 4932	4930	1785	1785	157	61	162	species	Saccharomyces cerevisiae
 559292	4932	3	3	3	2	0	strain	Saccharomyces cerevisiae S288C
@@ -38752,8 +38789,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 2619250	300275	2	2	2	1	0	no rank	unclassified Lachancea
 1230904	2619250	1	1	1	0	0	species	Lachancea sp. 'fantastica'
 2866345	2619250	1	1	1	1	0	species	Lachancea sp. yHQL494
-374468	4893	123	123	32	21	53	genus	Nakaseomyces
-5478	374468	109	109	29	20	52	species	Nakaseomyces glabratus
+374468	4893	123	123	32	21	54	genus	Nakaseomyces
+5478	374468	109	109	29	20	53	species	Nakaseomyces glabratus
 284593	5478	1	1	1	1	0	strain	Nakaseomyces glabratus CBS 138
 1406948	5478	1	1	1	1	0	strain	Nakaseomyces glabratus CCTCC M202019
 273131	374468	5	5	4	3	1	species	Nakaseomyces bracarensis
@@ -39599,11 +39636,11 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 129384	4890	1	1	1	0	0	no rank	Ascomycota incertae sedis
 1090492	129384	1	1	1	0	0	genus	Aristastoma
 2074774	1090492	1	1	1	0	0	species	Aristastoma oeconomicum
-5204	451864	3782	3782	619	92	1308	phylum	Basidiomycota
-5302	5204	2761	2761	445	72	1057	subphylum	Agaricomycotina
-155619	5302	2088	2088	336	67	829	class	Agaricomycetes
-452333	155619	1486	1486	190	60	592	subclass	Agaricomycetidae
-5338	452333	942	942	168	52	275	order	Agaricales
+5204	451864	3784	3784	620	92	1311	phylum	Basidiomycota
+5302	5204	2763	2763	446	72	1060	subphylum	Agaricomycotina
+155619	5302	2090	2090	337	67	832	class	Agaricomycetes
+452333	155619	1488	1488	191	60	594	subclass	Agaricomycetidae
+5338	452333	944	944	169	52	277	order	Agaricales
 2982305	5338	422	422	70	27	123	suborder	Agaricineae
 3710399	2982305	153	153	12	6	10	family	Agrocybaceae
 71950	3710399	146	146	9	4	7	genus	Psilocybe
@@ -39898,7 +39935,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 2614740	2982305	1	1	1	1	0	family	Tubariaceae
 110246	2614740	1	1	1	1	0	genus	Tubaria
 110255	110246	1	1	1	1	0	species	Tubaria furfuracea
-2982316	5338	186	186	61	26	49	suborder	Marasmiineae
+2982316	5338	188	188	62	26	51	suborder	Marasmiineae
 72117	2982316	58	58	22	18	13	family	Omphalotaceae
 5352	72117	40	40	13	15	8	genus	Lentinula
 5353	5352	21	21	12	8	6	species	Lentinula edodes
@@ -39938,9 +39975,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 206335	71917	1	1	1	0	0	species	Rhodocollybia butyracea
 71957	72117	1	1	1	1	0	genus	Neonothopanus
 71958	71957	1	1	1	1	0	species	Neonothopanus nambi
-862241	2982316	54	54	23	8	15	family	Physalacriaceae
-47424	862241	26	26	11	7	9	genus	Armillaria
-47427	47424	5	5	5	1	1	species	Armillaria gallica
+862241	2982316	55	55	24	8	16	family	Physalacriaceae
+47424	862241	27	27	12	7	10	genus	Armillaria
+47427	47424	6	6	6	1	2	species	Armillaria gallica
 47428	47424	4	4	2	1	2	species	Armillaria ostoyae
 1076256	47424	3	3	2	1	2	species	Armillaria solidipes
 47425	47424	2	2	2	1	0	species	Armillaria borealis
@@ -39979,8 +40016,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 856835	866547	1	1	1	0	0	species	Guyanagaster necrorhizus
 937601	862241	1	1	1	0	0	genus	Mucidula
 139077	937601	1	1	1	0	0	species	Mucidula mucida
-2024004	2982316	45	45	12	8	8	family	Mycenaceae
-41247	2024004	38	38	9	7	5	genus	Mycena
+2024004	2982316	46	46	12	8	9	family	Mycenaceae
+41247	2024004	39	39	9	7	6	genus	Mycena
 2631581	41247	4	4	4	2	0	no rank	unclassified Mycena
 1325293	2631581	1	1	1	1	0	species	Mycena kentingensis (nom. inval.)
 1940295	2631581	1	1	1	0	0	species	Mycena sp. CBHHK59/15
@@ -39989,13 +40026,13 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 71905	41247	3	3	2	1	2	species	Mycena galericulata
 658473	41247	2	2	2	2	1	species	Mycena chlorophos
 2018698	41247	2	2	2	2	1	species	Mycena citricolor
+220801	41247	2	2	2	1	1	species	Mycena crocata
 230812	41247	2	2	2	1	0	species	Mycena sanguinolenta
 1033008	41247	1	1	1	0	0	species	Mycena albidolilacea
 1745969	41247	1	1	1	0	0	species	Mycena alexandri
 380012	41247	1	1	1	0	0	species	Mycena amicta
 1033014	41247	1	1	1	0	0	species	Mycena belliarum
 230804	41247	1	1	1	1	0	species	Mycena capillaripes
-220801	41247	1	1	1	0	0	species	Mycena crocata
 230806	41247	1	1	1	0	0	species	Mycena epipterygia
 858877	41247	1	1	1	0	0	species	Mycena filopes
 1033242	41247	1	1	1	0	0	species	Mycena floridula
@@ -40917,7 +40954,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 202696	721929	1	1	1	0	0	genus	Jaapia
 202697	202696	1	1	1	0	0	species	Jaapia argillacea
 933084	202697	1	1	1	0	0	strain	Jaapia argillacea MUCL 33604
-355688	155619	583	583	179	37	225	no rank	Agaricomycetes incertae sedis
+355688	155619	583	583	179	37	226	no rank	Agaricomycetes incertae sedis
 5303	355688	227	227	106	32	80	order	Polyporales
 5317	5303	105	105	56	19	40	family	Polyporaceae
 5324	5317	31	31	20	9	9	genus	Trametes
@@ -41278,10 +41315,10 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1239388	452342	1	1	1	0	0	no rank	Russulales incertae sedis
 205760	1239388	1	1	1	0	0	genus	Gloeopeniophorella
 205761	205760	1	1	1	0	0	species	Gloeopeniophorella convolvens
-36064	355688	114	114	45	12	40	order	Cantharellales
-5250	36064	82	82	39	11	27	family	Ceratobasidiaceae
-1322061	5250	52	52	27	8	13	genus	Rhizoctonia
-456999	1322061	52	52	27	8	13	species	Rhizoctonia solani
+36064	355688	114	114	45	12	41	order	Cantharellales
+5250	36064	82	82	39	11	28	family	Ceratobasidiaceae
+1322061	5250	52	52	27	8	14	genus	Rhizoctonia
+456999	1322061	52	52	27	8	14	species	Rhizoctonia solani
 2501646	456999	6	6	4	2	2	no rank	Rhizoctonia solani AG-1
 1108050	2501646	4	4	2	1	1	no rank	Rhizoctonia solani AG-1 IB
 983506	2501646	2	2	2	1	1	no rank	Rhizoctonia solani AG-1 IA
@@ -43437,12 +43474,12 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1264872	1399768	24	24	5	7	6	order	Basidiobolales
 4858	1264872	24	24	5	7	6	family	Basidiobolaceae
 4859	4858	24	24	5	7	6	genus	Basidiobolus
-2621805	4859	5	5	1	0	0	no rank	unclassified Basidiobolus
-3395436	2621805	1	1	1	0	0	species	Basidiobolus sp. ARSEF 9887
-3395437	2621805	1	1	1	0	0	species	Basidiobolus sp. ARSEF 9890
-3395439	2621805	1	1	1	0	0	species	Basidiobolus sp. ARSEF 9892
-3395441	2621805	1	1	1	0	0	species	Basidiobolus sp. ARSEF 9898
-3395446	2621805	1	1	1	0	0	species	Basidiobolus sp. ARSEF 9904
+2621805	4859	5	5	1	3	0	no rank	unclassified Basidiobolus
+3395436	2621805	1	1	1	1	0	species	Basidiobolus sp. ARSEF 9887
+3395437	2621805	1	1	1	1	0	species	Basidiobolus sp. ARSEF 9890
+3395439	2621805	1	1	1	1	0	species	Basidiobolus sp. ARSEF 9892
+3395441	2621805	1	1	1	1	0	species	Basidiobolus sp. ARSEF 9898
+3395446	2621805	1	1	1	1	0	species	Basidiobolus sp. ARSEF 9904
 423460	4859	3	3	3	2	1	species	Basidiobolus meristosporus
 1357683	423460	1	1	1	1	0	strain	Basidiobolus meristosporus B9252
 1314790	423460	1	1	1	0	0	strain	Basidiobolus meristosporus CBS 931.73
@@ -43643,20 +43680,20 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 42461	33154	1	1	1	1	0	no rank	Opisthokonta incertae sedis
 98350	42461	1	1	1	1	0	genus	Corallochytrium
 98351	98350	1	1	1	1	0	species	Corallochytrium limacisporum
-33090	2759	10563	10563	1625	163	2785	kingdom	Viridiplantae
-35493	33090	9953	9953	1488	154	2516	phylum	Streptophyta
-131221	35493	9942	9942	1486	154	2516	subphylum	Streptophytina
-3193	131221	9925	9925	1482	154	2513	clade	Embryophyta
-58023	3193	9542	9542	1465	154	2291	clade	Tracheophyta
-78536	58023	9531	9531	1462	154	2289	clade	Euphyllophyta
-58024	78536	9501	9501	1460	154	2281	clade	Spermatophyta
-3398	58024	9424	9424	1436	154	2246	class	Magnoliopsida
-1437183	3398	9407	9407	1434	154	2238	clade	Mesangiospermae
-71240	1437183	7038	7038	1129	122	1655	clade	eudicotyledons
-91827	71240	7038	7038	1129	122	1655	clade	Gunneridae
-1437201	91827	7036	7036	1129	122	1655	clade	Pentapetalae
-71275	1437201	4444	4444	777	111	918	clade	rosids
-91835	71275	2423	2423	509	89	521	clade	fabids
+33090	2759	10577	10577	1628	163	2793	kingdom	Viridiplantae
+35493	33090	9967	9967	1491	154	2524	phylum	Streptophyta
+131221	35493	9956	9956	1489	154	2524	subphylum	Streptophytina
+3193	131221	9939	9939	1485	154	2521	clade	Embryophyta
+58023	3193	9556	9556	1468	154	2299	clade	Tracheophyta
+78536	58023	9545	9545	1465	154	2297	clade	Euphyllophyta
+58024	78536	9515	9515	1463	154	2289	clade	Spermatophyta
+3398	58024	9437	9437	1438	154	2253	class	Magnoliopsida
+1437183	3398	9420	9420	1436	154	2245	clade	Mesangiospermae
+71240	1437183	7049	7049	1131	122	1660	clade	eudicotyledons
+91827	71240	7049	7049	1131	122	1660	clade	Gunneridae
+1437201	91827	7047	7047	1131	122	1660	clade	Pentapetalae
+71275	1437201	4450	4450	779	111	921	clade	rosids
+91835	71275	2427	2427	511	90	524	clade	fabids
 3744	91835	690	690	180	28	155	order	Rosales
 3745	3744	522	522	118	22	119	family	Rosaceae
 171637	3745	328	328	84	18	48	subfamily	Amygdaloideae
@@ -44018,14 +44055,14 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 63058	24735	1	1	1	1	0	species	Ulmus parvifolia
 45186	3474	1	1	1	1	1	genus	Zelkova
 160988	45186	1	1	1	1	1	species	Zelkova abelicea
-72025	91835	580	580	218	51	122	order	Fabales
-3803	72025	572	572	217	51	120	family	Fabaceae
-3814	3803	502	502	197	46	118	subfamily	Papilionoideae
-2231393	3814	499	499	195	45	118	clade	50 kb inversion clade
-2231382	2231393	375	375	156	32	101	clade	NPAAA clade
-2233838	2231382	211	211	56	18	95	clade	Hologalegina
-2233839	2233838	186	186	53	15	75	clade	IRL clade
-163742	2233839	105	105	22	11	43	tribe	Trifolieae
+72025	91835	582	582	218	51	124	order	Fabales
+3803	72025	574	574	217	51	122	family	Fabaceae
+3814	3803	504	504	197	46	120	subfamily	Papilionoideae
+2231393	3814	501	501	195	45	120	clade	50 kb inversion clade
+2231382	2231393	377	377	156	32	103	clade	NPAAA clade
+2233838	2231382	213	213	56	18	97	clade	Hologalegina
+2233839	2233838	188	188	53	15	77	clade	IRL clade
+163742	2233839	107	107	22	11	45	tribe	Trifolieae
 3898	163742	51	51	11	7	31	genus	Trifolium
 57577	3898	9	9	5	4	1	species	Trifolium pratense
 3899	3898	8	8	4	4	2	species	Trifolium repens
@@ -44044,11 +44081,12 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 97043	3898	2	2	1	1	2	species	Trifolium striatum
 97047	3898	2	2	1	1	2	species	Trifolium vesiculosum
 97028	3898	1	1	1	1	0	species	Trifolium medium
-3877	163742	48	48	10	6	8	genus	Medicago
+3877	163742	50	50	10	6	10	genus	Medicago
 3879	3877	32	32	4	3	0	species	Medicago sativa
 3880	3877	6	6	3	2	0	species	Medicago truncatula
 47085	3877	3	3	2	2	2	species	Medicago lupulina
 70936	3877	2	2	1	1	2	species	Medicago arabica
+75626	3877	2	2	1	1	2	species	Medicago littoralis
 47084	3877	2	2	1	1	2	species	Medicago polymorpha
 75628	3877	2	2	1	1	2	species	Medicago tornata
 70973	3877	1	1	1	1	0	species	Medicago ruthenica
@@ -44892,7 +44930,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 112824	3646	1	1	1	1	0	family	Ixonanthaceae
 112825	112824	1	1	1	1	0	genus	Ixonanthes
 112826	112825	1	1	1	1	0	species	Ixonanthes icosandra
-71239	91835	408	408	53	35	10	order	Cucurbitales
+71239	91835	409	409	54	36	10	order	Cucurbitales
 3650	71239	393	393	48	34	10	family	Cucurbitaceae
 1003877	3650	287	287	31	25	4	tribe	Benincaseae
 3653	1003877	171	171	6	6	1	genus	Citrullus
@@ -45105,14 +45143,15 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 200023	2203182	1	1	1	1	0	species	Begonia loranthoides
 48235	3680	1	1	1	1	0	genus	Hillebrandia
 48236	48235	1	1	1	1	0	species	Hillebrandia sandwicensis
-3458	71239	2	2	1	1	0	family	Coriariaceae
-3459	3458	2	2	1	1	0	genus	Coriaria
+3458	71239	3	3	2	2	0	family	Coriariaceae
+3459	3458	3	3	2	2	0	genus	Coriaria
 79760	3459	2	2	1	1	0	species	Coriaria nepalensis
+3460	3459	1	1	1	1	0	species	Coriaria myrtifolia
 25931	71239	1	1	1	0	0	family	Datiscaceae
 25932	25931	1	1	1	0	0	genus	Datisca
 34297	25932	1	1	1	0	0	species	Datisca glomerata
-3502	91835	229	229	68	16	90	order	Fagales
-3503	3502	120	120	38	12	56	family	Fagaceae
+3502	91835	230	230	69	17	91	order	Fagales
+3503	3502	121	121	39	13	57	family	Fagaceae
 3511	3503	87	87	22	9	47	genus	Quercus
 39471	3511	6	6	3	3	6	species	Quercus pubescens
 38942	3511	6	6	4	3	5	species	Quercus robur
@@ -45165,9 +45204,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 3015496	3511	1	1	1	0	0	species	Quercus transmontana
 33126	3511	1	1	1	0	0	species	Quercus turbinella
 1435026	3511	1	1	1	0	0	species	Quercus vaseyana
-21019	3503	15	15	10	5	2	genus	Castanea
+21019	3503	16	16	11	6	3	genus	Castanea
 60419	21019	7	7	5	2	0	species	Castanea mollissima
-21020	21019	5	5	3	2	2	species	Castanea sativa
+21020	21019	6	6	4	3	3	species	Castanea sativa
 103480	21019	2	2	2	1	0	species	Castanea crenata
 134033	21019	1	1	1	1	0	species	Castanea dentata
 21024	3503	8	8	5	4	7	genus	Fagus
@@ -45287,12 +45326,12 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 490001	123411	1	1	1	1	0	species	Denhamia bilocularis
 123423	4305	1	1	1	1	0	genus	Gymnosporia
 3814940	123423	1	1	1	1	0	species	Gymnosporia berberoides
-91836	71275	1660	1660	345	73	386	clade	malvids
-3699	91836	994	994	176	60	286	order	Brassicales
-3700	3699	947	947	162	56	281	family	Brassicaceae
-980083	3700	525	525	62	46	206	tribe	Camelineae
-3701	980083	500	500	50	45	206	genus	Arabidopsis
-3702	3701	427	427	35	45	200	species	Arabidopsis thaliana
+91836	71275	1662	1662	345	73	386	clade	malvids
+3699	91836	996	996	176	60	286	order	Brassicales
+3700	3699	949	949	162	56	281	family	Brassicaceae
+980083	3700	527	527	62	46	206	tribe	Camelineae
+3701	980083	502	502	50	45	206	genus	Arabidopsis
+3702	3701	429	429	36	45	200	species	Arabidopsis thaliana
 59689	3701	54	54	7	5	1	species	Arabidopsis lyrata
 59691	59689	3	3	3	2	0	subspecies	Arabidopsis lyrata subsp. petraea
 81972	59689	1	1	1	0	0	subspecies	Arabidopsis lyrata subsp. lyrata
@@ -45549,9 +45588,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 947475	3700	2	2	1	1	2	tribe	Anchonieae
 3723	947475	2	2	1	1	2	genus	Matthiola
 500837	3723	2	2	1	1	2	species	Matthiola sinuata
-983290	3700	2	2	2	0	0	no rank	Brassicaceae incertae sedis
-457777	983290	1	1	1	0	0	genus	Asperuginoides
-457778	457777	1	1	1	0	0	species	Asperuginoides axillaris
+983290	3700	2	2	2	1	0	no rank	Brassicaceae incertae sedis
+457777	983290	1	1	1	1	0	genus	Asperuginoides
+457778	457777	1	1	1	1	0	species	Asperuginoides axillaris
 1394723	983290	1	1	1	0	0	genus	Schrenkiella
 98039	1394723	1	1	1	0	0	species	Schrenkiella parvula
 947477	3700	2	2	2	1	0	tribe	Euclidieae
@@ -46280,11 +46319,185 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 2304099	3602	1	1	1	0	0	tribe	Parthenocisseae
 3606	2304099	1	1	1	0	0	genus	Parthenocissus
 345127	3606	1	1	1	0	0	species	Parthenocissus tricuspidata
-71274	1437201	1837	1837	434	55	576	clade	asterids
-91888	71274	1112	1112	276	48	255	clade	lamiids
-4143	91888	480	480	132	34	165	order	Lamiales
-4136	4143	145	145	51	16	43	family	Lamiaceae
-216706	4136	99	99	38	14	15	subfamily	Nepetoideae
+71274	1437201	1842	1842	434	55	578	clade	asterids
+91888	71274	1115	1115	275	48	255	clade	lamiids
+4069	91888	482	482	107	28	50	order	Solanales
+4070	4069	454	454	95	28	39	family	Solanaceae
+424551	4070	419	419	83	25	34	subfamily	Solanoideae
+424574	424551	362	362	62	23	30	tribe	Solaneae
+4107	424574	361	361	62	23	30	genus	Solanum
+49274	4107	98	98	29	9	5	subgenus	Solanum subgen. Lycopersicon
+4081	49274	45	45	19	6	1	species	Solanum lycopersicum
+195583	4081	7	7	3	2	0	varietas	Solanum lycopersicum var. cerasiforme
+4084	49274	15	15	9	4	0	species	Solanum pimpinellifolium
+28526	49274	6	6	5	2	1	species	Solanum pennellii
+62890	49274	5	5	4	2	0	species	Solanum habrochaites
+4083	49274	4	4	4	2	1	species	Solanum chilense
+142759	49274	3	3	3	3	1	species	Solanum cheesmaniae
+315350	49274	3	3	3	2	0	species	Solanum galapagense
+62891	49274	3	3	2	1	0	species	Solanum neorickii
+4082	49274	3	3	3	2	0	species	Solanum peruvianum
+376710	49274	2	2	2	1	0	species	Solanum arcanum
+62889	49274	2	2	2	1	0	species	Solanum chmielewskii
+230663	49274	2	2	2	1	0	species	Solanum corneliomulleri
+315349	49274	2	2	2	2	1	species	Solanum sitiens
+588598	49274	1	1	1	1	0	species	Solanum huaylasense
+205559	49274	1	1	1	1	0	species	Solanum juglandifolium
+154974	49274	1	1	1	1	0	species	Solanum ochranthum
+4113	4107	98	98	12	14	1	species	Solanum tuberosum
+80418	4113	3	3	2	2	0	subspecies	Solanum tuberosum subsp. andigenum
+4111	4107	38	38	4	4	0	species	Solanum melongena
+315347	4107	21	21	3	2	19	species	Solanum verrucosum
+109975	4107	11	11	3	1	0	species	Solanum americanum
+4109	4107	6	6	5	3	0	species	Solanum commersonii
+103871	4107	5	5	1	1	0	species	Solanum acaule
+147425	4107	5	5	4	3	1	species	Solanum bulbocastanum
+329779	4107	4	4	1	1	0	species	Solanum incanum
+50273	4107	4	4	4	3	0	species	Solanum pinnatisectum
+172797	4107	4	4	2	2	0	species	Solanum stenotomum
+1050191	172797	2	2	1	1	0	subspecies	Solanum stenotomum subsp. goniocalyx
+2650462	172797	1	1	1	1	0	subspecies	Solanum stenotomum subsp. stenotomum
+45834	4107	3	3	2	1	2	species	Solanum dulcamara
+2056095	4107	3	3	1	1	0	species	Solanum insanum
+142760	4107	3	3	3	2	0	species	Solanum lycopersicoides
+4112	4107	3	3	2	1	2	species	Solanum nigrum
+73575	4107	3	3	1	1	0	species	Solanum okadae
+205524	4107	2	2	1	1	0	species	Solanum aethiopicum
+172263	4107	2	2	1	1	0	species	Solanum bukasovii
+856892	4107	2	2	2	1	0	species	Solanum cajamarquense
+4108	4107	2	2	2	1	0	species	Solanum chacoense
+50514	4107	2	2	2	2	0	species	Solanum demissum
+73574	4107	2	2	2	2	0	species	Solanum microdontum
+172264	4107	2	2	1	1	0	species	Solanum raphanifolium
+2898762	4107	2	2	1	1	0	species	Solanum tacnaense
+267265	4107	1	1	1	0	0	species	Solanum aculeatissimum
+875672	4107	1	1	1	1	0	species	Solanum ahanhuiri
+115661	4107	1	1	1	1	0	species	Solanum appendiculatum
+561126	4107	1	1	1	1	0	species	Solanum boliviense
+315336	4107	1	1	1	1	0	species	Solanum candolleanum
+160510	4107	1	1	1	1	0	species	Solanum cardiophyllum
+682313	4107	1	1	1	1	0	species	Solanum chaucha
+856890	4107	1	1	1	1	0	species	Solanum chiquidenum
+329767	4107	1	1	1	1	0	species	Solanum clarkiae
+2898757	4107	1	1	1	1	0	species	Solanum commersonii x Solanum andigenum
+856895	4107	1	1	1	1	0	species	Solanum dolichocremastrum
+200525	4107	1	1	1	1	0	species	Solanum etuberosum
+561127	4107	1	1	1	1	0	species	Solanum gandarillasii
+2898761	4107	1	1	1	1	0	species	Solanum gracilifrons
+1117114	4107	1	1	1	1	0	species	Solanum hintonii
+315340	4107	1	1	1	1	0	species	Solanum infundibuliforme
+315341	4107	1	1	1	1	0	species	Solanum lignicaule
+2570596	4107	1	1	1	1	0	species	Solanum medicagineum
+445678	4107	1	1	1	1	0	species	Solanum megistacrolobum
+2898758	4107	1	1	1	1	0	species	Solanum oplocense x Solanum tuberosum
+2570597	4107	1	1	1	1	0	species	Solanum ossicruentum
+856984	4107	1	1	1	1	0	species	Solanum paucissectum
+172790	4107	1	1	1	1	0	species	Solanum phureja
+205571	4107	1	1	1	1	0	species	Solanum piurae
+45839	4107	1	1	1	1	0	species	Solanum rostratum
+329799	4107	1	1	1	1	0	species	Solanum sejunctum
+172796	4107	1	1	1	1	0	species	Solanum sparsipilum
+62892	4107	1	1	1	1	0	species	Solanum stoloniferum
+2898763	4107	1	1	1	1	0	species	Solanum tarapatanum
+257458	4107	1	1	1	1	0	species	Solanum tarijense
+2898759	4107	1	1	1	1	0	species	Solanum tarnii x Solanum tuberosum
+2898760	4107	1	1	1	1	0	species	Solanum tuberosum x Solanum microdontum
+223891	4107	1	1	1	0	0	species	Solanum virginianum
+875673	4107	1	1	1	1	0	species	Solanum x curtilobum
+136614	4107	1	1	1	1	0	species	Solanum x juzepczukii
+271694	4107	1	1	1	1	0	no rank	unclassified Solanum
+310796	271694	1	1	1	1	0	species	Solanum hybrid cultivar
+45844	424574	1	1	1	1	0	genus	Jaltomata
+205521	45844	1	1	1	1	0	species	Jaltomata sinuosa
+424564	424551	39	39	14	7	0	tribe	Capsiceae
+4071	424564	39	39	14	7	0	genus	Capsicum
+4072	4071	26	26	10	6	0	species	Capsicum annuum
+40321	4072	3	3	2	2	0	varietas	Capsicum annuum var. annuum
+165789	4072	1	1	1	1	0	varietas	Capsicum annuum var. glabriusculum
+80379	4071	6	6	5	3	0	species	Capsicum chinense
+33114	4071	2	2	2	2	0	species	Capsicum baccatum
+40320	33114	1	1	1	1	0	varietas	Capsicum baccatum var. pendulum
+462292	4071	2	2	2	1	0	species	Capsicum rhomboideum
+107817	4071	1	1	1	1	0	species	Capsicum chacoense
+165701	4071	1	1	1	1	0	species	Capsicum galapagoense
+113210	4071	1	1	1	1	0	species	Capsicum pubescens
+424566	424551	5	5	4	2	1	tribe	Hyoscyameae
+243963	424566	3	3	2	1	0	genus	Anisodus
+243964	243963	2	2	2	1	0	species	Anisodus tanguticus
+402998	243963	1	1	1	1	0	species	Anisodus acutangulus
+24609	424566	1	1	1	1	1	genus	Atropa
+33113	24609	1	1	1	1	1	species	Atropa belladonna
+337187	424566	1	1	1	1	0	genus	Przewalskia
+337188	337187	1	1	1	1	0	species	Przewalskia tangutica
+424565	424551	4	4	3	2	1	tribe	Datureae
+4074	424565	4	4	3	2	1	genus	Datura
+4076	4074	3	3	2	2	1	species	Datura stramonium
+434267	4074	1	1	1	1	0	species	Datura wrightii
+424569	424551	3	3	3	2	0	tribe	Lycieae
+24646	424569	3	3	3	2	0	genus	Lycium
+112863	24646	1	1	1	1	0	species	Lycium barbarum
+112874	24646	1	1	1	1	0	species	Lycium ferocissimum
+112879	24646	1	1	1	1	0	species	Lycium ruthenicum
+424571	424551	3	3	2	2	2	tribe	Nicandreae
+24655	424571	3	3	2	2	2	genus	Nicandra
+33118	24655	3	3	2	2	2	species	Nicandra physalodes
+424573	424551	3	3	3	2	0	tribe	Physaleae
+126908	424573	3	3	3	2	0	genus	Withania
+126910	126908	3	3	3	2	0	species	Withania somnifera
+424554	4070	28	28	10	5	5	subfamily	Nicotianoideae
+424562	424554	28	28	10	5	5	tribe	Nicotianeae
+4085	424562	28	28	10	5	5	genus	Nicotiana
+4097	4085	6	6	4	2	1	species	Nicotiana tabacum
+49451	4085	4	4	2	1	0	species	Nicotiana attenuata
+4087	4085	2	2	1	1	2	species	Nicotiana alata
+4100	4085	2	2	2	1	0	species	Nicotiana benthamiana
+4090	4085	2	2	2	1	0	species	Nicotiana glauca
+200316	4085	2	2	2	1	0	species	Nicotiana obtusifolia
+4096	4085	2	2	2	1	1	species	Nicotiana sylvestris
+4098	4085	2	2	2	1	1	species	Nicotiana tomentosiformis
+118699	4085	1	1	1	0	0	species	Nicotiana knightiana
+118705	4085	1	1	1	0	0	species	Nicotiana noctiflora
+4091	4085	1	1	1	0	0	species	Nicotiana otophora
+62141	4085	1	1	1	0	0	species	Nicotiana paniculata
+4093	4085	1	1	1	0	0	species	Nicotiana rustica
+118713	4085	1	1	1	0	0	species	Nicotiana undulata
+424555	4070	7	7	4	4	0	subfamily	Petunioideae
+4101	424555	7	7	4	4	0	genus	Petunia
+33119	4101	3	3	1	1	0	species	Petunia axillaris
+55889	33119	2	2	1	1	0	subspecies	Petunia axillaris subsp. axillaris
+55890	33119	1	1	1	1	0	subspecies	Petunia axillaris subsp. parodii
+323111	4101	2	2	2	1	0	species	Petunia secreta
+4102	4101	2	2	2	2	0	species	Petunia x hybrida
+4118	4069	28	28	17	5	11	family	Convolvulaceae
+267213	4118	14	14	10	4	5	tribe	Ipomoeeae
+4119	267213	14	14	10	4	5	genus	Ipomoea
+35884	4119	5	5	4	3	2	species	Ipomoea trifida
+4120	4119	3	3	3	1	0	species	Ipomoea batatas
+2029529	4119	2	2	1	1	2	species	Ipomoea cavalcantei
+89636	4119	1	1	1	1	0	species	Ipomoea aquatica
+35883	4119	1	1	1	1	1	species	Ipomoea nil
+4121	4119	1	1	1	1	0	species	Ipomoea purpurea
+35885	4119	1	1	1	1	0	species	Ipomoea triloba
+292919	4118	9	9	6	4	2	tribe	Cuscuteae
+4128	292919	9	9	6	4	2	genus	Cuscuta
+1824618	4128	5	5	4	3	0	subgenus	Cuscuta subgen. Grammica
+1824901	1824618	4	4	4	3	0	section	Cuscuta sect. Cleistogrammica
+132261	1824901	3	3	3	2	0	species	Cuscuta campestris
+267555	1824901	1	1	1	1	0	species	Cuscuta australis
+1824953	1824618	1	1	1	1	0	section	Cuscuta sect. Grammica
+267557	1824953	1	1	1	1	0	species	Cuscuta chinensis
+1824621	4128	4	4	2	1	2	subgenus	Cuscuta subgen. Cuscuta
+186058	1824621	3	3	2	1	2	species	Cuscuta epithymum
+41803	1824621	1	1	1	0	0	species	Cuscuta europaea
+292917	4118	5	5	2	2	4	tribe	Convolvuleae
+47518	292917	3	3	2	2	2	genus	Calystegia
+136204	47518	2	2	1	1	2	species	Calystegia soldanella
+3127349	47518	1	1	1	1	0	species	Calystegia stebbinsii
+4122	292917	2	2	1	1	2	genus	Convolvulus
+4123	4122	2	2	1	1	2	species	Convolvulus arvensis
+4143	91888	480	480	131	34	165	order	Lamiales
+4136	4143	145	145	50	16	43	family	Lamiaceae
+216706	4136	99	99	37	14	15	subfamily	Nepetoideae
 216718	216706	79	79	28	11	12	tribe	Mentheae
 224744	216718	26	26	2	2	0	genus	Micromeria
 1458978	224744	2	2	1	1	0	species	Micromeria canariensis
@@ -46388,12 +46601,12 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 2836344	216719	1	1	1	1	0	subtribe	Isodoninae
 204130	2836344	1	1	1	1	0	genus	Isodon
 204133	204130	1	1	1	1	0	species	Isodon lophanthoides
-216720	216706	9	9	4	3	3	tribe	Elsholtzieae
-48385	216720	6	6	3	2	2	genus	Perilla
-48386	48385	6	6	3	2	2	species	Perilla frutescens
+216720	216706	9	9	3	3	3	tribe	Elsholtzieae
+48385	216720	6	6	3	3	2	genus	Perilla
+48386	48385	6	6	3	3	2	species	Perilla frutescens
 608512	48386	2	2	1	1	0	varietas	Perilla frutescens var. hirtella
 151328	48386	1	1	1	1	0	varietas	Perilla frutescens var. frutescens
-41225	216720	3	3	2	1	1	genus	Elsholtzia
+41225	216720	3	3	1	1	1	genus	Elsholtzia
 475396	41225	2	2	1	1	0	species	Elsholtzia splendens
 662901	41225	1	1	1	1	1	species	Elsholtzia ciliata
 216703	4136	25	25	9	4	16	subfamily	Lamioideae
@@ -46841,180 +47054,6 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 303139	263964	1	1	1	1	0	species	Lindernia subracemosa
 3040200	156201	1	1	1	1	0	genus	Linderniella
 263965	3040200	1	1	1	1	0	species	Linderniella brevidens
-4069	91888	479	479	107	28	50	order	Solanales
-4070	4069	451	451	95	28	39	family	Solanaceae
-424551	4070	416	416	83	25	34	subfamily	Solanoideae
-424574	424551	359	359	62	23	30	tribe	Solaneae
-4107	424574	358	358	62	23	30	genus	Solanum
-49274	4107	98	98	29	9	5	subgenus	Solanum subgen. Lycopersicon
-4081	49274	45	45	19	6	1	species	Solanum lycopersicum
-195583	4081	7	7	3	2	0	varietas	Solanum lycopersicum var. cerasiforme
-4084	49274	15	15	9	4	0	species	Solanum pimpinellifolium
-28526	49274	6	6	5	2	1	species	Solanum pennellii
-62890	49274	5	5	4	2	0	species	Solanum habrochaites
-4083	49274	4	4	4	2	1	species	Solanum chilense
-142759	49274	3	3	3	3	1	species	Solanum cheesmaniae
-315350	49274	3	3	3	2	0	species	Solanum galapagense
-62891	49274	3	3	2	1	0	species	Solanum neorickii
-4082	49274	3	3	3	2	0	species	Solanum peruvianum
-376710	49274	2	2	2	1	0	species	Solanum arcanum
-62889	49274	2	2	2	1	0	species	Solanum chmielewskii
-230663	49274	2	2	2	1	0	species	Solanum corneliomulleri
-315349	49274	2	2	2	2	1	species	Solanum sitiens
-588598	49274	1	1	1	1	0	species	Solanum huaylasense
-205559	49274	1	1	1	1	0	species	Solanum juglandifolium
-154974	49274	1	1	1	1	0	species	Solanum ochranthum
-4113	4107	97	97	12	14	1	species	Solanum tuberosum
-80418	4113	3	3	2	2	0	subspecies	Solanum tuberosum subsp. andigenum
-4111	4107	38	38	4	4	0	species	Solanum melongena
-315347	4107	21	21	3	2	19	species	Solanum verrucosum
-109975	4107	11	11	3	1	0	species	Solanum americanum
-4109	4107	6	6	5	3	0	species	Solanum commersonii
-103871	4107	5	5	1	1	0	species	Solanum acaule
-329779	4107	4	4	1	1	0	species	Solanum incanum
-50273	4107	4	4	4	3	0	species	Solanum pinnatisectum
-172797	4107	4	4	2	2	0	species	Solanum stenotomum
-1050191	172797	2	2	1	1	0	subspecies	Solanum stenotomum subsp. goniocalyx
-2650462	172797	1	1	1	1	0	subspecies	Solanum stenotomum subsp. stenotomum
-147425	4107	3	3	3	2	1	species	Solanum bulbocastanum
-45834	4107	3	3	2	1	2	species	Solanum dulcamara
-2056095	4107	3	3	1	1	0	species	Solanum insanum
-142760	4107	3	3	3	2	0	species	Solanum lycopersicoides
-4112	4107	3	3	2	1	2	species	Solanum nigrum
-73575	4107	3	3	1	1	0	species	Solanum okadae
-205524	4107	2	2	1	1	0	species	Solanum aethiopicum
-172263	4107	2	2	1	1	0	species	Solanum bukasovii
-856892	4107	2	2	2	1	0	species	Solanum cajamarquense
-4108	4107	2	2	2	1	0	species	Solanum chacoense
-50514	4107	2	2	2	2	0	species	Solanum demissum
-73574	4107	2	2	2	2	0	species	Solanum microdontum
-172264	4107	2	2	1	1	0	species	Solanum raphanifolium
-2898762	4107	2	2	1	1	0	species	Solanum tacnaense
-267265	4107	1	1	1	0	0	species	Solanum aculeatissimum
-875672	4107	1	1	1	1	0	species	Solanum ahanhuiri
-115661	4107	1	1	1	1	0	species	Solanum appendiculatum
-561126	4107	1	1	1	1	0	species	Solanum boliviense
-315336	4107	1	1	1	1	0	species	Solanum candolleanum
-160510	4107	1	1	1	1	0	species	Solanum cardiophyllum
-682313	4107	1	1	1	1	0	species	Solanum chaucha
-856890	4107	1	1	1	1	0	species	Solanum chiquidenum
-329767	4107	1	1	1	1	0	species	Solanum clarkiae
-2898757	4107	1	1	1	1	0	species	Solanum commersonii x Solanum andigenum
-856895	4107	1	1	1	1	0	species	Solanum dolichocremastrum
-200525	4107	1	1	1	1	0	species	Solanum etuberosum
-561127	4107	1	1	1	1	0	species	Solanum gandarillasii
-2898761	4107	1	1	1	1	0	species	Solanum gracilifrons
-1117114	4107	1	1	1	1	0	species	Solanum hintonii
-315340	4107	1	1	1	1	0	species	Solanum infundibuliforme
-315341	4107	1	1	1	1	0	species	Solanum lignicaule
-2570596	4107	1	1	1	1	0	species	Solanum medicagineum
-445678	4107	1	1	1	1	0	species	Solanum megistacrolobum
-2898758	4107	1	1	1	1	0	species	Solanum oplocense x Solanum tuberosum
-2570597	4107	1	1	1	1	0	species	Solanum ossicruentum
-856984	4107	1	1	1	1	0	species	Solanum paucissectum
-172790	4107	1	1	1	1	0	species	Solanum phureja
-205571	4107	1	1	1	1	0	species	Solanum piurae
-45839	4107	1	1	1	1	0	species	Solanum rostratum
-329799	4107	1	1	1	1	0	species	Solanum sejunctum
-172796	4107	1	1	1	1	0	species	Solanum sparsipilum
-62892	4107	1	1	1	1	0	species	Solanum stoloniferum
-2898763	4107	1	1	1	1	0	species	Solanum tarapatanum
-257458	4107	1	1	1	1	0	species	Solanum tarijense
-2898759	4107	1	1	1	1	0	species	Solanum tarnii x Solanum tuberosum
-2898760	4107	1	1	1	1	0	species	Solanum tuberosum x Solanum microdontum
-223891	4107	1	1	1	0	0	species	Solanum virginianum
-875673	4107	1	1	1	1	0	species	Solanum x curtilobum
-136614	4107	1	1	1	1	0	species	Solanum x juzepczukii
-271694	4107	1	1	1	1	0	no rank	unclassified Solanum
-310796	271694	1	1	1	1	0	species	Solanum hybrid cultivar
-45844	424574	1	1	1	1	0	genus	Jaltomata
-205521	45844	1	1	1	1	0	species	Jaltomata sinuosa
-424564	424551	39	39	14	7	0	tribe	Capsiceae
-4071	424564	39	39	14	7	0	genus	Capsicum
-4072	4071	26	26	10	6	0	species	Capsicum annuum
-40321	4072	3	3	2	2	0	varietas	Capsicum annuum var. annuum
-165789	4072	1	1	1	1	0	varietas	Capsicum annuum var. glabriusculum
-80379	4071	6	6	5	3	0	species	Capsicum chinense
-33114	4071	2	2	2	2	0	species	Capsicum baccatum
-40320	33114	1	1	1	1	0	varietas	Capsicum baccatum var. pendulum
-462292	4071	2	2	2	1	0	species	Capsicum rhomboideum
-107817	4071	1	1	1	1	0	species	Capsicum chacoense
-165701	4071	1	1	1	1	0	species	Capsicum galapagoense
-113210	4071	1	1	1	1	0	species	Capsicum pubescens
-424566	424551	5	5	4	2	1	tribe	Hyoscyameae
-243963	424566	3	3	2	1	0	genus	Anisodus
-243964	243963	2	2	2	1	0	species	Anisodus tanguticus
-402998	243963	1	1	1	1	0	species	Anisodus acutangulus
-24609	424566	1	1	1	1	1	genus	Atropa
-33113	24609	1	1	1	1	1	species	Atropa belladonna
-337187	424566	1	1	1	1	0	genus	Przewalskia
-337188	337187	1	1	1	1	0	species	Przewalskia tangutica
-424565	424551	4	4	3	2	1	tribe	Datureae
-4074	424565	4	4	3	2	1	genus	Datura
-4076	4074	3	3	2	2	1	species	Datura stramonium
-434267	4074	1	1	1	1	0	species	Datura wrightii
-424569	424551	3	3	3	2	0	tribe	Lycieae
-24646	424569	3	3	3	2	0	genus	Lycium
-112863	24646	1	1	1	1	0	species	Lycium barbarum
-112874	24646	1	1	1	1	0	species	Lycium ferocissimum
-112879	24646	1	1	1	1	0	species	Lycium ruthenicum
-424571	424551	3	3	2	2	2	tribe	Nicandreae
-24655	424571	3	3	2	2	2	genus	Nicandra
-33118	24655	3	3	2	2	2	species	Nicandra physalodes
-424573	424551	3	3	3	2	0	tribe	Physaleae
-126908	424573	3	3	3	2	0	genus	Withania
-126910	126908	3	3	3	2	0	species	Withania somnifera
-424554	4070	28	28	10	5	5	subfamily	Nicotianoideae
-424562	424554	28	28	10	5	5	tribe	Nicotianeae
-4085	424562	28	28	10	5	5	genus	Nicotiana
-4097	4085	6	6	4	2	1	species	Nicotiana tabacum
-49451	4085	4	4	2	1	0	species	Nicotiana attenuata
-4087	4085	2	2	1	1	2	species	Nicotiana alata
-4100	4085	2	2	2	1	0	species	Nicotiana benthamiana
-4090	4085	2	2	2	1	0	species	Nicotiana glauca
-200316	4085	2	2	2	1	0	species	Nicotiana obtusifolia
-4096	4085	2	2	2	1	1	species	Nicotiana sylvestris
-4098	4085	2	2	2	1	1	species	Nicotiana tomentosiformis
-118699	4085	1	1	1	0	0	species	Nicotiana knightiana
-118705	4085	1	1	1	0	0	species	Nicotiana noctiflora
-4091	4085	1	1	1	0	0	species	Nicotiana otophora
-62141	4085	1	1	1	0	0	species	Nicotiana paniculata
-4093	4085	1	1	1	0	0	species	Nicotiana rustica
-118713	4085	1	1	1	0	0	species	Nicotiana undulata
-424555	4070	7	7	4	4	0	subfamily	Petunioideae
-4101	424555	7	7	4	4	0	genus	Petunia
-33119	4101	3	3	1	1	0	species	Petunia axillaris
-55889	33119	2	2	1	1	0	subspecies	Petunia axillaris subsp. axillaris
-55890	33119	1	1	1	1	0	subspecies	Petunia axillaris subsp. parodii
-323111	4101	2	2	2	1	0	species	Petunia secreta
-4102	4101	2	2	2	2	0	species	Petunia x hybrida
-4118	4069	28	28	17	5	11	family	Convolvulaceae
-267213	4118	14	14	10	4	5	tribe	Ipomoeeae
-4119	267213	14	14	10	4	5	genus	Ipomoea
-35884	4119	5	5	4	3	2	species	Ipomoea trifida
-4120	4119	3	3	3	1	0	species	Ipomoea batatas
-2029529	4119	2	2	1	1	2	species	Ipomoea cavalcantei
-89636	4119	1	1	1	1	0	species	Ipomoea aquatica
-35883	4119	1	1	1	1	1	species	Ipomoea nil
-4121	4119	1	1	1	1	0	species	Ipomoea purpurea
-35885	4119	1	1	1	1	0	species	Ipomoea triloba
-292919	4118	9	9	6	4	2	tribe	Cuscuteae
-4128	292919	9	9	6	4	2	genus	Cuscuta
-1824618	4128	5	5	4	3	0	subgenus	Cuscuta subgen. Grammica
-1824901	1824618	4	4	4	3	0	section	Cuscuta sect. Cleistogrammica
-132261	1824901	3	3	3	2	0	species	Cuscuta campestris
-267555	1824901	1	1	1	1	0	species	Cuscuta australis
-1824953	1824618	1	1	1	1	0	section	Cuscuta sect. Grammica
-267557	1824953	1	1	1	1	0	species	Cuscuta chinensis
-1824621	4128	4	4	2	1	2	subgenus	Cuscuta subgen. Cuscuta
-186058	1824621	3	3	2	1	2	species	Cuscuta epithymum
-41803	1824621	1	1	1	0	0	species	Cuscuta europaea
-292917	4118	5	5	2	2	4	tribe	Convolvuleae
-47518	292917	3	3	2	2	2	genus	Calystegia
-136204	47518	2	2	1	1	2	species	Calystegia soldanella
-3127349	47518	1	1	1	1	0	species	Calystegia stebbinsii
-4122	292917	2	2	1	1	2	genus	Convolvulus
-4123	4122	2	2	1	1	2	species	Convolvulus arvensis
 4055	91888	123	123	55	17	28	order	Gentianales
 24966	4055	76	76	33	12	17	family	Rubiaceae
 169617	24966	42	42	16	6	13	subfamily	Rubioideae
@@ -47279,7 +47318,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 4321	1802790	2	2	2	1	0	family	Icacinaceae
 159385	4321	2	2	2	1	0	genus	Nothapodytes
 159386	159385	2	2	2	1	0	species	Nothapodytes nimmoniana
-91882	71274	424	424	125	29	216	clade	campanulids
+91882	71274	426	426	126	29	218	clade	campanulids
 4209	91882	301	301	91	24	158	order	Asterales
 4210	4209	278	278	84	24	148	family	Asteraceae
 102804	4210	180	180	59	18	92	subfamily	Asteroideae
@@ -47616,11 +47655,11 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 24579	4209	2	2	1	1	2	family	Menyanthaceae
 49613	24579	2	2	1	1	2	genus	Nymphoides
 49614	49613	2	2	1	1	2	species	Nymphoides peltata
-4036	91882	85	85	28	12	41	order	Apiales
-364270	4036	85	85	28	12	41	suborder	Apiineae
-4037	364270	64	64	20	10	37	family	Apiaceae
-241778	4037	57	57	18	9	35	subfamily	Apioideae
-241780	241778	33	33	11	7	20	clade	apioid superclade
+4036	91882	87	87	29	13	43	order	Apiales
+364270	4036	87	87	29	13	43	suborder	Apiineae
+4037	364270	66	66	21	11	39	family	Apiaceae
+241778	4037	59	59	19	10	37	subfamily	Apioideae
+241780	241778	35	35	12	8	22	clade	apioid superclade
 241793	241780	12	12	6	6	5	tribe	Apieae
 40921	241793	4	4	3	3	2	genus	Anethum
 40922	40921	3	3	2	2	2	species	Anethum graveolens
@@ -47656,6 +47695,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 360622	40917	1	1	1	1	1	species	Heracleum sosnowskyi
 4040	1589896	2	2	1	1	2	genus	Pastinaca
 4041	4040	2	2	1	1	2	species	Pastinaca sativa
+241781	241780	2	2	2	2	2	tribe	Careae
+48031	241781	2	2	2	2	2	genus	Carum
+48032	48031	2	2	2	2	2	species	Carum carvi
 241795	241780	2	2	1	1	2	clade	Sinodielsia clade
 48041	241795	2	2	1	1	2	genus	Levisticum
 48042	48041	2	2	1	1	2	species	Levisticum officinale
@@ -48537,7 +48579,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 83221	232382	2	2	2	0	0	family	Myrothamnaceae
 83222	83221	2	2	2	0	0	genus	Myrothamnus
 83223	83222	2	2	2	0	0	species	Myrothamnus flabellifolius
-4447	1437183	2138	2138	439	113	522	clade	Liliopsida
+4447	1437183	2140	2140	439	113	524	clade	Liliopsida
 1437197	4447	2042	2042	417	110	464	subclass	Petrosaviidae
 4734	1437197	1813	1813	368	106	438	clade	commelinids
 38820	4734	1610	1610	322	100	427	order	Poales
@@ -49702,7 +49744,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 49662	40550	2	2	1	1	0	family	Stemonaceae
 85281	49662	2	2	1	1	0	genus	Stemona
 167572	85281	2	2	1	1	0	species	Stemona tuberosa
-16360	4447	93	93	37	16	56	order	Alismatales
+16360	4447	95	95	37	16	58	order	Alismatales
 4454	16360	33	33	25	9	6	family	Araceae
 284551	4454	18	18	13	7	4	subfamily	Lemnoideae
 4473	284551	11	11	9	5	2	genus	Spirodela
@@ -49743,8 +49785,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 49498	293493	1	1	1	1	0	genus	Cryptocoryne
 3141963	49498	1	1	1	1	0	species	Cryptocoryne crispatula
 267619	3141963	1	1	1	1	0	varietas	Cryptocoryne crispatula var. balansae
-16362	16360	21	21	2	2	20	family	Potamogetonaceae
-13228	16362	19	19	2	2	18	genus	Potamogeton
+16362	16360	23	23	2	2	22	family	Potamogetonaceae
+13228	16362	21	21	2	2	20	genus	Potamogeton
 99363	13228	3	3	2	2	2	species	Potamogeton nodosus
 306638	13228	2	2	1	1	2	species	Potamogeton compressus
 55318	13228	2	2	1	1	2	species	Potamogeton crispus
@@ -49752,6 +49794,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 189327	13228	2	2	1	1	2	species	Potamogeton lucens
 189328	13228	2	2	1	1	2	species	Potamogeton natans
 55320	13228	2	2	1	1	2	species	Potamogeton perfoliatus
+246704	13228	2	2	1	1	2	species	Potamogeton praelongus
 246702	13228	2	2	1	1	2	species	Potamogeton pusillus
 397083	13228	2	2	1	1	2	species	Potamogeton trichoides
 246706	16362	2	2	1	1	2	genus	Stuckenia
@@ -50134,9 +50177,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 22097	261009	4	4	4	2	1	family	Amborellaceae
 13332	22097	4	4	4	2	1	genus	Amborella
 13333	13332	4	4	4	2	1	species	Amborella trichopoda
-1437180	58024	77	77	37	14	35	clade	Acrogymnospermae
-58019	1437180	72	72	34	14	35	class	Pinopsida
-3313	58019	72	72	34	14	35	subclass	Pinidae
+1437180	58024	78	78	38	14	36	clade	Acrogymnospermae
+58019	1437180	73	73	35	14	36	class	Pinopsida
+3313	58019	73	73	35	14	36	subclass	Pinidae
 2821352	3313	42	42	20	9	27	clade	Conifers I
 1446380	2821352	42	42	20	9	27	order	Pinales
 3318	1446380	42	42	20	9	27	family	Pinaceae
@@ -50168,9 +50211,9 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 97170	3319	2	2	1	1	2	species	Abies koreana
 3356	3318	1	1	1	1	0	genus	Pseudotsuga
 3357	3356	1	1	1	1	0	species	Pseudotsuga menziesii
-2821351	3313	30	30	16	9	8	clade	Conifers II
-1446379	2821351	28	28	14	8	8	order	Cupressales
-3367	1446379	19	19	8	7	4	family	Cupressaceae
+2821351	3313	31	31	17	9	9	clade	Conifers II
+1446379	2821351	29	29	15	8	9	order	Cupressales
+3367	1446379	20	20	9	7	5	family	Cupressaceae
 13100	3367	6	6	2	2	2	genus	Juniperus
 466205	13100	2	2	1	1	2	species	Juniperus scopulorum
 746017	13100	1	1	1	1	0	species	Juniperus brevifolia
@@ -50185,6 +50228,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 13415	13414	2	2	1	1	0	species	Chamaecyparis obtusa
 13468	3367	1	1	1	1	1	genus	Cupressus
 13469	13468	1	1	1	1	1	species	Cupressus sempervirens
+3370	3367	1	1	1	1	1	genus	Metasequoia
+3371	3370	1	1	1	1	1	species	Metasequoia glyptostroboides
 25611	3367	1	1	1	1	0	genus	Sequoia
 28980	25611	1	1	1	1	0	species	Sequoia sempervirens
 99813	3367	1	1	1	1	0	genus	Sequoiadendron
@@ -50212,10 +50257,10 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 36012	36011	1	1	1	1	0	species	Nageia nagi
 3372	1437180	3	3	3	2	0	class	Gnetopsida
 1445966	3372	3	3	3	2	0	subclass	Gnetidae
-3385	1445966	1	1	1	0	0	order	Ephedrales
-3386	3385	1	1	1	0	0	family	Ephedraceae
-3387	3386	1	1	1	0	0	genus	Ephedra
-173276	3387	1	1	1	0	0	species	Ephedra monosperma
+3385	1445966	1	1	1	1	0	order	Ephedrales
+3386	3385	1	1	1	1	0	family	Ephedraceae
+3387	3386	1	1	1	1	0	genus	Ephedra
+173276	3387	1	1	1	1	0	species	Ephedra monosperma
 3378	1445966	1	1	1	1	0	order	Gnetales
 3379	3378	1	1	1	1	0	family	Gnetaceae
 3380	3379	1	1	1	1	0	genus	Gnetum
@@ -51663,14 +51708,14 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 2201465	485343	1	1	1	1	0	family	Prasinococcaceae
 2489086	2201465	1	1	1	1	0	no rank	unclassified Prasinococcaceae
 2489100	2489086	1	1	1	1	0	species	Prasinococcaceae sp. CCMP 1430
-2698737	2759	2149	2149	441	94	569	clade	Sar
-33634	2698737	1244	1244	263	68	364	clade	Stramenopiles
-4762	33634	707	707	128	48	98	phylum	Oomycota
-3418804	4762	609	609	124	46	97	class	Peronosporomycetes
-4776	3418804	375	375	91	32	71	order	Peronosporales
-4777	4776	374	374	91	32	71	family	Peronosporaceae
-4783	4777	325	325	74	30	63	genus	Phytophthora
-164328	4783	46	46	8	4	1	species	Phytophthora ramorum
+2698737	2759	2152	2152	443	94	570	clade	Sar
+33634	2698737	1246	1246	264	68	365	clade	Stramenopiles
+4762	33634	708	708	129	48	98	phylum	Oomycota
+3418804	4762	610	610	125	46	97	class	Peronosporomycetes
+4776	3418804	376	376	92	32	71	order	Peronosporales
+4777	4776	375	375	92	32	71	family	Peronosporaceae
+4783	4777	326	326	75	30	63	genus	Phytophthora
+164328	4783	46	46	8	5	1	species	Phytophthora ramorum
 29920	4783	30	30	8	7	11	species	Phytophthora cactorum
 4784	4783	19	19	10	6	7	species	Phytophthora capsici
 763924	4784	2	2	2	1	0	strain	Phytophthora capsici LT1534
@@ -51714,6 +51759,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 67595	4783	4	4	2	1	0	species	Phytophthora vignae
 246205	67595	1	1	1	1	0	forma specialis	Phytophthora vignae f. sp. adzukicola
 2501433	67595	1	1	1	1	0	forma specialis	Phytophthora vignae f. sp. vignae
+53983	4783	4	4	4	3	0	species	Phytophthora x cambivora
 1642459	4783	3	3	2	1	0	species	Phytophthora agathidicida
 109152	4783	3	3	3	1	0	species	Phytophthora boehmeriae
 129350	4783	3	3	3	3	0	species	Phytophthora colocasiae
@@ -51722,7 +51768,6 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 639000	4783	3	3	3	2	1	species	Phytophthora plurivora
 221518	4783	3	3	3	3	1	species	Phytophthora pseudosyringae
 244167	4783	3	3	3	2	1	species	Phytophthora rosacearum
-53983	4783	3	3	3	2	0	species	Phytophthora x cambivora
 631361	4783	2	2	1	2	0	species	Phytophthora austrocedri
 1692154	4783	2	2	2	2	1	species	Phytophthora chlamydospora
 4793	4783	2	2	2	2	1	species	Phytophthora citrophthora
@@ -51999,7 +52044,7 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 1156394	112098	1	1	1	1	0	strain	Saprolegnia diclina VS20
 101203	4769	1	1	1	0	0	species	Saprolegnia parasitica
 695850	101203	1	1	1	0	0	strain	Saprolegnia parasitica CBS 223.65
-2696291	33634	398	398	108	41	173	clade	Ochrophyta
+2696291	33634	399	399	108	41	174	clade	Ochrophyta
 2836	2696291	193	193	58	27	95	phylum	Bacillariophyta
 589449	2836	89	89	18	17	33	class	Thalassiosirophyceae
 33846	589449	80	80	15	16	26	subclass	Thalassiosirophycidae
@@ -52510,12 +52555,13 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 2646287	44431	2	2	2	2	0	no rank	unclassified Vischeria
 3686386	2646287	1	1	1	1	0	species	Vischeria sp. NIBR-HCW20
 3698949	2646287	1	1	1	1	0	species	Vischeria sp. WL1
-35675	2696291	16	16	8	5	8	class	Pelagophyceae
-54409	35675	14	14	8	4	7	order	Pelagomonadales
-3235057	54409	14	14	8	4	7	family	Pelagomonadaceae
-35676	3235057	6	6	3	1	5	genus	Pelagomonas
-2624121	35676	4	4	1	1	4	no rank	unclassified Pelagomonas
+35675	2696291	17	17	8	5	9	class	Pelagophyceae
+54409	35675	15	15	8	4	8	order	Pelagomonadales
+3235057	54409	15	15	8	4	8	family	Pelagomonadaceae
+35676	3235057	7	7	3	1	6	genus	Pelagomonas
+2624121	35676	5	5	1	1	5	no rank	unclassified Pelagomonas
 3451528	2624121	2	2	1	1	2	species	Pelagomonas sp. RCC985
+3465516	2624121	1	1	1	1	1	species	Pelagomonas sp. RCC1062
 3451525	2624121	1	1	1	1	1	species	Pelagomonas sp. RCC108
 1606638	2624121	1	1	1	1	1	species	Pelagomonas sp. RCC986
 35677	35676	2	2	2	1	1	species	Pelagomonas calceolata
@@ -52668,8 +52714,8 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 114255	3403503	2	2	2	0	0	family	Hyphochytriaceae
 42383	114255	2	2	2	0	0	genus	Hyphochytrium
 42384	42383	2	2	2	0	0	species	Hyphochytrium catenoides
-33630	2698737	831	831	182	63	190	clade	Alveolata
-5794	33630	569	569	126	52	74	phylum	Apicomplexa
+33630	2698737	832	832	183	63	190	clade	Alveolata
+5794	33630	570	570	127	52	74	phylum	Apicomplexa
 422676	5794	300	300	77	39	44	class	Aconoidasida
 5819	422676	243	243	47	30	31	order	Haemosporida
 1639119	5819	241	241	45	28	30	family	Plasmodiidae
@@ -52809,10 +52855,10 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 2781574	2637010	1	1	1	1	1	species	Nephromyces sp. MM_2019
 476201	2735539	1	1	1	1	1	genus	Cardiosporidium
 476202	476201	1	1	1	1	1	species	Cardiosporidium cionae
-1280412	5794	268	268	59	27	29	class	Conoidasida
-5796	1280412	261	261	55	25	24	subclass	Coccidia
-75739	5796	261	261	55	25	24	order	Eucoccidiorida
-423054	75739	261	261	55	25	24	suborder	Eimeriorina
+1280412	5794	269	269	60	27	29	class	Conoidasida
+5796	1280412	262	262	56	25	24	subclass	Coccidia
+75739	5796	262	262	56	25	24	order	Eucoccidiorida
+423054	75739	262	262	56	25	24	suborder	Eimeriorina
 35082	423054	143	143	25	13	13	family	Cryptosporidiidae
 5806	35082	143	143	25	13	13	genus	Cryptosporidium
 5807	5806	50	50	12	6	1	species	Cryptosporidium parvum
@@ -52842,19 +52888,19 @@ taxid	parent_taxid	assemblies_count	biosamples_count	institutes_count	countries_
 515981	5806	1	1	1	1	0	species	Cryptosporidium ryanae
 756076	5806	1	1	1	1	1	species	Cryptosporidium tyzzeri
 1176757	5806	1	1	1	1	0	species	Cryptosporidium viatorum
-5799	423054	77	77	19	8	9	family	Eimeriidae
+5799	423054	78	78	20	8	9	family	Eimeriidae
 44417	5799	47	47	9	7	3	genus	Cyclospora
 88456	44417	47	47	9	7	3	species	Cyclospora cayetanensis
-5800	5799	30	30	10	3	6	genus	Eimeria
+5800	5799	31	31	11	3	6	genus	Eimeria
 5804	5800	6	6	3	2	2	species	Eimeria maxima
 5801	5800	4	4	4	3	1	species	Eimeria acervulina
 5802	5800	4	4	4	1	1	species	Eimeria tenella
 51316	5800	3	3	2	1	2	species	Eimeria praecox
+84963	5800	2	2	2	0	0	species	Eimeria falciformis
 1232793	5800	2	2	1	0	0	no rank	unclassified Eimeria
 2052603	1232793	1	1	1	0	0	species	Eimeria sp. OTU-X
 2052604	1232793	1	1	1	0	0	species	Eimeria sp. OTU-Y
 51314	5800	1	1	1	0	0	species	Eimeria brunetti
-84963	5800	1	1	1	0	0	species	Eimeria falciformis
 471277	5800	1	1	1	1	0	species	Eimeria flavescens
 471278	5800	1	1	1	1	0	species	Eimeria intestinalis
 471282	5800	1	1	1	1	0	species	Eimeria magna

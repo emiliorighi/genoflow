@@ -1,5 +1,5 @@
 submitter_name	institute_name_ror	ror_id	country	lat	lon	has_ror_match	has_coordinates	match_method	assembly_count
-WELLCOME SANGER INSTITUTE	Wellcome Sanger Institute	https://ror.org/05cy4wa09	United Kingdom	52.2	0.11667	true	true	affiliation_chosen	9956
+WELLCOME SANGER INSTITUTE	Wellcome Sanger Institute	https://ror.org/05cy4wa09	United Kingdom	52.2	0.11667	true	true	affiliation_chosen	10001
 Iridian Genomes	Iridian Genomes	https://ror.org/045qred77	United States	38.98067	-77.10026	true	true	affiliation_chosen	3047
 DOE Joint Genome Institute	Joint Genome Institute	https://ror.org/04xm1d337	United States	37.87159	-122.27275	true	true	affiliation_chosen	1398
 UW-Madison	University of Wisconsin–Madison	https://ror.org/01y2jtd41	United States	43.07305	-89.40123	true	true	manual_override	1213
@@ -7,8 +7,8 @@ Los Angeles County Public Health Lab microbial pathogen submission group	Los Ang
 Florida Museum of Natural History	Florida Museum of Natural History	https://ror.org/02pjdv450	United States	29.65163	-82.32483	true	true	affiliation_chosen	830
 Vertebrate Genomes Project						false	false	none	794
 Dalian Medical University	Dalian Medical University	https://ror.org/04c8eg608	China	38.91222	121.60222	true	true	affiliation_chosen	717
-Genoscope	Genoscope	https://ror.org/028pnqf58	France	48.63389	2.44417	true	true	affiliation_chosen	659
-Minderoo OceanOmics Centre at UWA	The University of Western Australia	https://ror.org/047272k79	Australia	-31.95224	115.8614	true	true	manual_override	631
+Genoscope	Genoscope	https://ror.org/028pnqf58	France	48.63389	2.44417	true	true	affiliation_chosen	666
+Minderoo OceanOmics Centre at UWA	The University of Western Australia	https://ror.org/047272k79	Australia	-31.95224	115.8614	true	true	manual_override	632
 USDA	United States Department of Agriculture	https://ror.org/01na82s61	United States	38.89511	-77.03637	true	true	query_exact	552
 """CICHLID~X"""						false	false	none	539
 NHGRI/NIH	National Human Genome Research Institute	https://ror.org/00baak391	United States	38.98067	-77.10026	true	true	manual_override	530
@@ -42,7 +42,7 @@ Quadram Institute Bioscience	Quadram Institute	https://ror.org/04td3ys19	United 
 Leibniz-HKI	Leibniz-Institut für Naturstoff-Forschung und Infektionsbiologie e. V. - Hans-Knöll-Institut (HKI)	https://ror.org/055s37c97	Germany	50.92878	11.5899	true	true	manual_override	252
 LOEWE Centre for Translational Biodiversity Genomics	LOEWE Centre for Translational Biodiversity Genomics	https://ror.org/0396gab88	Germany	50.11552	8.68417	true	true	affiliation_chosen	251
 UCLA	University of California, Los Angeles	https://ror.org/046rm7j60	United States	34.05223	-118.24368	true	true	manual_override	237
-Chinese Academy of Agricultural Sciences	Chinese Academy of Agricultural Sciences	https://ror.org/0313jb750	China	39.9075	116.39723	true	true	affiliation_chosen	233
+Chinese Academy of Agricultural Sciences	Chinese Academy of Agricultural Sciences	https://ror.org/0313jb750	China	39.9075	116.39723	true	true	affiliation_chosen	234
 Genoscope CEA	Genoscope	https://ror.org/028pnqf58	France	48.63389	2.44417	true	true	manual_override	227
 BGI	BGI Group (China)	https://ror.org/045pn2j94	China	22.54554	114.0683	true	true	manual_override	222
 University of California, Berkeley	University of California, Berkeley	https://ror.org/01an7q238	United States	37.87159	-122.27275	true	true	affiliation_chosen	219
@@ -106,16 +106,16 @@ University of Pretoria	University of Pretoria	https://ror.org/00g0p6g84	South Af
 Vanderbilt University	Vanderbilt University	https://ror.org/02vm5rt34	United States	36.16589	-86.78444	true	true	affiliation_chosen	111
 University of Exeter	University of Exeter	https://ror.org/03yghzc09	United Kingdom	50.7236	-3.52751	true	true	affiliation_chosen	110
 Wellcome Sanger Institute	Wellcome Sanger Institute	https://ror.org/05cy4wa09	United Kingdom	52.2	0.11667	true	true	affiliation_chosen	110
-Texas A&M University	Texas A&M University	https://ror.org/01f5ytq51	United States	30.62798	-96.33441	true	true	affiliation_chosen	108
 Fish10K						false	false	none	107
 Mohammed Bin Rashid University of Medicine and Health Sciences	Mohammed Bin Rashid University of Medicine and Health Sciences	https://ror.org/01xfzxq83	United Arab Emirates	25.07725	55.30927	true	true	affiliation_chosen	106
+Texas A&M University	Texas A&M University	https://ror.org/01f5ytq51	United States	30.62798	-96.33441	true	true	affiliation_chosen	104
 Uppsala University	Uppsala University	https://ror.org/048a87296	Sweden	59.85882	17.63889	true	true	manual_override	104
 Shed LighT in the daRk lineagES of the Fungal tree of life (STRES)						false	false	none	103
 Utrecht University	Utrecht University	https://ror.org/04pp8hn57	The Netherlands	52.09083	5.12222	true	true	affiliation_chosen	103
 THE JACKSON LABORATORY	Jackson Laboratory	https://ror.org/021sy4w91	United States	44.38758	-68.2039	true	true	affiliation_chosen	102
 UNIVERSITY OF CALIFORNIA AT BERKELEY	University of California, Berkeley	https://ror.org/01an7q238	United States	37.87159	-122.27275	true	true	affiliation_chosen	102
 Aalborg University	Aalborg University	https://ror.org/04m5j1k67	Denmark	57.048	9.9187	true	true	affiliation_chosen	101
-Centro Nacional de Análisis Genómico	Centro Nacional de Análisis Genómico	https://ror.org/03mynna02	Spain	41.38879	2.15899	true	true	affiliation_chosen	100
+Centro Nacional de Análisis Genómico	Centro Nacional de Análisis Genómico	https://ror.org/03mynna02	Spain	41.38879	2.15899	true	true	affiliation_chosen	101
 COMPLUTENSE UNIVERSITY OF MADRID	Universidad Complutense de Madrid	https://ror.org/02p0gd045	Spain	40.4165	-3.70256	true	true	affiliation_chosen	100
 Curtin University	Curtin University	https://ror.org/02n415q13	Australia	-31.95224	115.8614	true	true	affiliation_chosen	100
 Swiss Federal Research Institute WSL	Swiss Federal Institute for Forest, Snow and Landscape Research	https://ror.org/04bs5yc70	Switzerland	47.35515	8.44256	true	true	manual_override	100
@@ -145,8 +145,8 @@ University of Bologna	University of Bologna	https://ror.org/01111rn36	Italy	44.4
 Swedish University of Agricultural Sciences	Swedish University of Agricultural Sciences	https://ror.org/02yy8x990	Sweden	59.85882	17.63889	true	true	affiliation_chosen	82
 U.S. Geological Survey - National Wildlife Health Center	National Wildlife Health Center	https://ror.org/038d10y34	United States	43.07305	-89.40123	true	true	affiliation_chosen	82
 USDA ARS	Agricultural Research Service	https://ror.org/02d2m2044	United States	38.89511	-77.03637	true	true	manual_override	79
+Southwest University	Southwest University	https://ror.org/01kj4z117	China	29.56026	106.55771	true	true	affiliation_chosen	78
 Iowa State University	Iowa State University	https://ror.org/04rswrd78	United States	42.03471	-93.61994	true	true	affiliation_chosen	77
-Southwest University	Southwest University	https://ror.org/01kj4z117	China	29.56026	106.55771	true	true	affiliation_chosen	77
 University of Minnesota	University of Minnesota	https://ror.org/017zqws13	United States	44.97997	-93.26384	true	true	affiliation_chosen	77
 General Directorate of Public Health						false	false	none	76
 Nofima	Nofima	https://ror.org/02v1rsx93	Norway	69.6489	18.95508	true	true	affiliation_chosen	76
@@ -189,6 +189,7 @@ Zhejiang University School of Medicine	Zhejiang University	https://ror.org/00a2x
 huqiuan						false	false	none	60
 North Carolina State University	North Carolina State University	https://ror.org/04tj63d06	United States	35.7721	-78.63861	true	true	affiliation_chosen	60
 Australian National University	Australian National University	https://ror.org/019wvm592	Australia	-35.28346	149.12807	true	true	affiliation_chosen	59
+ELIXIR Norway						false	false	none	59
 Stockholm University	Stockholm University	https://ror.org/05f0yaq80	Sweden	59.32938	18.06871	true	true	affiliation_chosen	58
 University of Toronto	University of Toronto	https://ror.org/03dbr7087	Canada	43.70643	-79.39864	true	true	affiliation_chosen	58
 Westerdijk Fungal Biodiversity Institute	Westerdijk Fungal Biodiversity Institute	https://ror.org/030a5r161	The Netherlands	52.09083	5.12222	true	true	affiliation_chosen	58
@@ -211,7 +212,6 @@ Engelhardt Institute of Molecular Biology, Russian Academy of Sciences	Russian A
 Max Planck Institute for Plant Breeding Research	Max Planck Institute for Plant Breeding Research	https://ror.org/044g3zk14	Germany	50.93333	6.95	true	true	affiliation_chosen	53
 The University of Auckland	University of Auckland	https://ror.org/03b94tp07	New Zealand	-36.84853	174.76349	true	true	affiliation_chosen	53
 University of Zurich	University of Zurich	https://ror.org/02crff812	Switzerland	47.36667	8.55	true	true	affiliation_chosen	53
-ELIXIR Norway						false	false	none	52
 Laboratory of Yeast Systematics, Tokyos NODAI Research Institute, Tokyo University Of Agriculture	Tokyo University of Agriculture	https://ror.org/05crbcr45	Japan	35.6895	139.69171	true	true	affiliation_chosen	52
 Sorbonne University	Sorbonne Université	https://ror.org/02en5vm52	France	48.85341	2.3488	true	true	affiliation_chosen	52
 Universite Claude Bernard Lyon 1	Lyon 1 Université	https://ror.org/029brtt94	France	45.76601	4.8795	true	true	affiliation_chosen	52
@@ -348,6 +348,7 @@ Genome Sequencing Center (GSC) at Washington University (WashU) School of Medici
 Manaaki Whenua Landcare Research	Cadre Research	https://ror.org/04a4xjz41	United States	41.85003	-87.65005	true	true	affiliation_chosen	28
 University of Idaho at Moscow	University of Idaho	https://ror.org/03hbp5t65	United States	46.73239	-117.00017	true	true	affiliation_chosen	28
 University of Otago	University of Otago	https://ror.org/01jmxt844	New Zealand	-45.87416	170.50361	true	true	affiliation_chosen	28
+Center for Biotechnology, Bielefeld University	Bielefeld University	https://ror.org/02hpadn98	Germany	52.03333	8.53333	true	true	affiliation_chosen	27
 EMBL-EBI, WELLCOME TRUST GENOME CAMPUS, CAMBRIDGE	European Bioinformatics Institute	https://ror.org/02catss52	United Kingdom	52.2	0.11667	true	true	manual_override	27
 Genome Institute of Singapore	Genome Institute of Singapore	https://ror.org/05k8wg936	Singapore	1.28967	103.85007	true	true	affiliation_chosen	27
 Georgia Institute of Technology	Georgia Institute of Technology	https://ror.org/01zkghx44	United States	33.749	-84.38798	true	true	affiliation_chosen	27
@@ -358,12 +359,12 @@ NIAB						false	false	none	27
 Princeton University	Princeton University	https://ror.org/00hx57361	United States	40.34872	-74.65905	true	true	affiliation_chosen	27
 Smithsonian Institution	Smithsonian Institution	https://ror.org/01pp8nd67	United States	38.89511	-77.03637	true	true	affiliation_chosen	27
 TU Dresden - IHI Zittau	International University Institute (IHI) Zittau	https://ror.org/03pqf0084	Germany	50.89772	14.80764	true	true	affiliation_chosen	27
+University of Washington, Department of Genome Sciences	University of Washington	https://ror.org/00cvxb145	United States	47.60621	-122.33207	true	true	affiliation_chosen	27
 WAGENINGEN UNIVERSITY	Wageningen University & Research	https://ror.org/04qw24q55	The Netherlands	51.97	5.66667	true	true	manual_override	27
 Wellcome Trust Sanger Institute	Wellcome Sanger Institute	https://ror.org/05cy4wa09	United Kingdom	52.2	0.11667	true	true	affiliation_chosen	27
 Zhejiang Academy of Agricultural Sciences	ZheJiang Academy of Agricultural Sciences	https://ror.org/02qbc3192	China	30.29365	120.16142	true	true	affiliation_chosen	27
 Agricultural Research Organization	Agricultural Research Organization	https://ror.org/05hbrxp80	Israel	31.97102	34.78939	true	true	affiliation_chosen	26
 California Institute of Technology	California Institute of Technology	https://ror.org/05dxps055	United States	34.14778	-118.14452	true	true	affiliation_chosen	26
-Center for Biotechnology, Bielefeld University	Bielefeld University	https://ror.org/02hpadn98	Germany	52.03333	8.53333	true	true	affiliation_chosen	26
 EMBL-EBI	European Bioinformatics Institute	https://ror.org/02catss52	United Kingdom	52.2	0.11667	true	true	query_exact	26
 GenoFish	Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement	https://ror.org/003vg9w96	France	48.85341	2.3488	true	true	manual_override	26
 Indiana University	Indiana University	https://ror.org/01kg8sb98	United States	39.16533	-86.52639	true	true	affiliation_chosen	26
@@ -425,7 +426,6 @@ Shaanxi Normal University	Shaanxi Normal University	https://ror.org/0170z8493	Ch
 Universidad Complutense de Madrid	Universidad Complutense de Madrid	https://ror.org/02p0gd045	Spain	40.4165	-3.70256	true	true	affiliation_chosen	22
 Universidade Federal do Rio de Janeiro	Universidade Federal do Rio de Janeiro	https://ror.org/03490as77	Brazil	-22.90642	-43.18223	true	true	affiliation_chosen	22
 University of Sao Paulo	Universidade de São Paulo	https://ror.org/036rp1748	Brazil	-23.5475	-46.63611	true	true	affiliation_chosen	22
-University of Washington, Department of Genome Sciences	University of Washington	https://ror.org/00cvxb145	United States	47.60621	-122.33207	true	true	affiliation_chosen	22
 Vertebrate Genomes Project (VGP)						false	false	none	22
 Aarhus University	Aarhus University	https://ror.org/01aj84f44	Denmark	56.15674	10.21076	true	true	affiliation_chosen	21
 Atmosphere and Ocean Research Institute, The University of Tokyo	The University of Tokyo	https://ror.org/057zh3y96	Japan	35.6895	139.69171	true	true	affiliation_chosen	21
@@ -434,6 +434,7 @@ Beijing Institute of Microbiology and Epidemiology	Beijing Institute of Microbio
 BSC	Barcelona Supercomputing Center	https://ror.org/05sd8tv96	Spain	41.38879	2.15899	true	true	manual_override	21
 Chung-Ang University	Chung-Ang University	https://ror.org/01r024a98	South Korea	37.566	126.9784	true	true	affiliation_chosen	21
 Hainan University	Hainan University	https://ror.org/03q648j11	China	20.03421	110.34651	true	true	affiliation_chosen	21
+Kangwon National University	Kangwon National University	https://ror.org/01mh5ph17	South Korea	37.87472	127.73417	true	true	affiliation_chosen	21
 La Trobe University	La Trobe University	https://ror.org/01rxfrp27	Australia	-37.814	144.96332	true	true	affiliation_chosen	21
 Lanzhou University	Lanzhou University	https://ror.org/01mkqqe32	China	36.05701	103.83987	true	true	affiliation_chosen	21
 LNCC	Laboratório Nacional de Computação Científica	https://ror.org/0498ekt05	Brazil	-22.505	-43.17861	true	true	query_exact	21
@@ -453,7 +454,6 @@ Fudan University	Fudan University	https://ror.org/013q1eq08	China	31.22222	121.4
 Hong Kong Baptist University	Hong Kong Baptist University	https://ror.org/0145fw131	Hong Kong	22.27832	114.17469	true	true	affiliation_chosen	20
 Institut de Biologie Integrative et des Systemes, Universite Laval	Université Laval	https://ror.org/04sjchr03	Canada	46.81228	-71.21454	true	true	affiliation_chosen	20
 Institute of Advanced agricultural sciences						false	false	none	20
-Kangwon National University	Kangwon National University	https://ror.org/01mh5ph17	South Korea	37.87472	127.73417	true	true	affiliation_chosen	20
 National Center for Genetic Engineering and Biotechnology	National Center for Genetic Engineering and Biotechnology	https://ror.org/047aswc67	Thailand	14.01346	100.53049	true	true	affiliation_chosen	20
 National Research Centre on Plant Biotechnology	National Research Centre on Plant Biotechnology	https://ror.org/00cq3cz72	India	28.62137	77.2148	true	true	affiliation_chosen	20
 Peking Union Medical College Hospital	Peking Union Medical College Hospital	https://ror.org/04jztag35	China	39.9075	116.39723	true	true	affiliation_chosen	20
@@ -475,6 +475,7 @@ Northeast Forestry University	Northeast Forestry University	https://ror.org/02yx
 Public Health Laboratory Centre	Public Health Laboratory	https://ror.org/04gvvdt54	Macao	22.20056	113.54611	true	true	affiliation_chosen	19
 stanford university school of medicine	Stanford University	https://ror.org/00f54p054	United States	37.42411	-122.16608	true	true	affiliation_chosen	19
 State Key Laboratory of Pathogen and Biosecurity	Beijing Institute of Microbiology and Epidemiology	https://ror.org/03w50ns22	China	39.9075	116.39723	true	true	manual_override	19
+Swiss Institute of Bioinformatics	SIB Swiss Institute of Bioinformatics	https://ror.org/002n09z45	Switzerland	46.516	6.63282	true	true	affiliation_chosen	19
 The Hong Kong University of Science and Technology	Hong Kong University of Science and Technology	https://ror.org/00q4vv597	Hong Kong	22.27832	114.17469	true	true	affiliation_chosen	19
 Universidad de los Andes	Universidad de Los Andes	https://ror.org/02mhbdp94	Colombia	4.60971	-74.08175	true	true	manual_override	19
 University Duisburg-Essen	University of Duisburg-Essen	https://ror.org/04mz5ra38	Germany	51.45657	7.01228	true	true	manual_override	19
@@ -518,7 +519,6 @@ Kunming Institute of Zoology (KIZ), Chinese Academy of Science (CAS)	Chinese Aca
 Kyoto University	Kyoto University	https://ror.org/02kpeqv85	Japan	35.02107	135.75385	true	true	affiliation_chosen	17
 Obihiro University of Agriculture and Veterinary Medicine	Obihiro University of Agriculture and Veterinary Medicine	https://ror.org/02t9fsj94	Japan	42.91722	143.20444	true	true	affiliation_chosen	17
 Philip Morris International R&D						false	false	none	17
-Swiss Institute of Bioinformatics	SIB Swiss Institute of Bioinformatics	https://ror.org/002n09z45	Switzerland	46.516	6.63282	true	true	affiliation_chosen	17
 The Genome Institute at Washington University School of Medicine	Washington University in St. Louis	https://ror.org/01yc7t268	United States	38.62727	-90.19789	true	true	manual_override	17
 University of Bristol	University of Bristol	https://ror.org/0524sp257	United Kingdom	51.45523	-2.59665	true	true	affiliation_chosen	17
 University of Kerbala	University of Kerbala	https://ror.org/0449bkp65	Iraq	32.61603	44.02488	true	true	affiliation_chosen	17
@@ -732,6 +732,7 @@ Carlsberg Laboratory	Carlsberg Laboratory	https://ror.org/055hfb865	Denmark	55.6
 CDC	Centers for Disease Control and Prevention	https://ror.org/042twtr12	United States	33.749	-84.38798	true	true	manual_override	10
 Center for Life Sciences, Nazarbayev University	Nazarbayev University	https://ror.org/052bx8q98	Kazakhstan	51.1801	71.44598	true	true	affiliation_chosen	10
 Centre de cooperation international en recherche agronomique pour le developpement	Centre de Coopération Internationale en Recherche Agronomique pour le Développement	https://ror.org/05kpkpg04	France	48.85341	2.3488	true	true	affiliation_chosen	10
+Centro di Ricerca Pediatrica Romeo ed Enrica Invernizzi						false	false	none	10
 Charles University in Prague	Charles University	https://ror.org/024d6js02	Czechia	50.08804	14.42076	true	true	affiliation_chosen	10
 China Jiliang University	China Jiliang University	https://ror.org/05v1y0t93	China	30.29365	120.16142	true	true	affiliation_chosen	10
 CIIMAR - Interdisciplinary Centre of Marine and Environmental Research	Centro Interdisciplinar de Investigação Marinha e Ambiental	https://ror.org/05p7z7s64	Portugal	41.14961	-8.61099	true	true	manual_override	10
@@ -819,6 +820,7 @@ Hochschule Geisenheim University	Hochschule Geisenheim University	https://ror.or
 HudsonAlpha Genome Sequencing Center						false	false	none	9
 Institute for Bioengineering and Biosciences, Instituto Superior Tecnico	Institute for Bioengineering and Biosciences	https://ror.org/003c0jq59	Portugal	38.72509	-9.1498	true	true	affiliation_chosen	9
 Institute for Sustainable Plant Protection - National Research Council	Institute for Sustainable Plant Protection	https://ror.org/008fjbg42	Italy	45.07049	7.68682	true	true	affiliation_chosen	9
+James Hutton Institute	James Hutton Institute	https://ror.org/03rzp5127	United Kingdom	56.46913	-2.97489	true	true	affiliation_chosen	9
 Jiangxi Agricultural University	Jiangxi Agricultural University	https://ror.org/00dc7s858	China	28.68396	115.85306	true	true	affiliation_chosen	9
 Kunming Institute of Zoology, Chinese Academy of Sciences	Chinese Academy of Sciences	https://ror.org/034t30j35	China	39.9075	116.39723	true	true	affiliation_chosen	9
 Laboratoire de Recherche en Sciences Vegetales	Laboratoire de Recherche en Sciences Végétales	https://ror.org/047z5as19	France	43.5159	1.4986	true	true	affiliation_chosen	9
@@ -1101,7 +1103,6 @@ Instituto Butantan	Instituto Butantan	https://ror.org/01whwkf30	Brazil	-23.5475	
 Instituto Nacional de Investigacion Agropecuaria (INIA)	Instituto Nacional de Investigación Agropecuaria	https://ror.org/02sspdz82	Uruguay	-31.71882	-55.97925	true	true	affiliation_chosen	6
 Instituto Tecnologico de Costa Rica	Instituto Tecnológico de Costa Rica	https://ror.org/04zhrfn38	Costa Rica	9.86444	-83.91944	true	true	affiliation_chosen	6
 Interdisciplinary Centre of Marine and Environmental Research (CIIMAR) / University of Porto	Universidade do Porto	https://ror.org/043pwc612	Portugal	41.1485	-8.61097	true	true	manual_override	6
-James Hutton Institute	James Hutton Institute	https://ror.org/03rzp5127	United Kingdom	56.46913	-2.97489	true	true	affiliation_chosen	6
 JiLin Agricultural University	Jilin Agricultural University	https://ror.org/05dmhhd41	China	43.88	125.32278	true	true	affiliation_chosen	6
 Johns Hopkins Medical Institution						false	false	none	6
 Keio University	Keio University	https://ror.org/02kn6nx58	Japan	35.6895	139.69171	true	true	affiliation_chosen	6
@@ -1297,6 +1298,7 @@ National Research Centre for Banana	National Research Centre for Banana	https://
 National Research Council						false	false	none	5
 National Taiwan Ocean University	National Taiwan Ocean University	https://ror.org/03bvvnt49	Taiwan	25.13089	121.74094	true	true	affiliation_chosen	5
 Native Microbials						false	false	none	5
+Natural Resources Canada	Natural Resources Canada	https://ror.org/05hepy730	Canada	45.41117	-75.69812	true	true	affiliation_chosen	5
 Nihon BioData Corporation.	Nihon BioData Corporation (Japan)	https://ror.org/02xtx1p12	Japan	35.52056	139.71722	true	true	affiliation_chosen	5
 Noble Research Institute	Noble Research Institute	https://ror.org/02zta5505	United States	34.17426	-97.14363	true	true	affiliation_chosen	5
 North-Western State Medical University named after I.I. Mechnicov	North-Western State Medical University named after I.I. Mechnikov	https://ror.org/04kayk232	Russia	59.93863	30.31413	true	true	affiliation_chosen	5
@@ -1440,6 +1442,7 @@ Freshwater Fisheries Research Center, Chinese Academy of Fishery Sciences						f
 Fundacion para el estudio de especies invasoras						false	false	none	4
 GEROMICS						false	false	none	4
 Graduate School of Science and Engineering, University of Toyama	University of Toyama	https://ror.org/0445phv87	Japan	36.7	137.21667	true	true	affiliation_chosen	4
+GREGOR MENDEL INSTITUTE						false	false	none	4
 Guangdong Laboratory Animals Monitoring Institute	Guangdong Laboratory Animals Monitoring Institute	https://ror.org/02mxq6q49	China	23.11667	113.25	true	true	affiliation_chosen	4
 Guizhou university	Guizhou University	https://ror.org/02wmsc916	China	26.58333	106.71667	true	true	affiliation_chosen	4
 Gujarat Biotechnology Research Centre	Gujarat Biotechnology Research Centre	https://ror.org/01kv6na45	India	23.21667	72.68333	true	true	affiliation_chosen	4
@@ -1523,7 +1526,6 @@ National Institute of Genetics, Japan	National Institute of Genetics	https://ror
 National Institute of Horticultural and Herbal Science, Rural Development Administration	Rural Development Administration	https://ror.org/03xs9yg50	South Korea	35.82194	127.14889	true	true	affiliation_chosen	4
 National Research Center Kurchatov Institute	Kurchatov Institute	https://ror.org/00n1nz186	Russia	55.75204	37.61781	true	true	affiliation_chosen	4
 National Science and Technology Development Agency (NSTDA)	National Science and Technology Development Agency	https://ror.org/04vy95b61	Thailand	14.01346	100.53049	true	true	affiliation_chosen	4
-Natural Resources Canada	Natural Resources Canada	https://ror.org/05hepy730	Canada	45.41117	-75.69812	true	true	affiliation_chosen	4
 Natural Resources Institute Finland (Luke)	Natural Resources Institute Finland	https://ror.org/02hb7bm88	Finland	60.16952	24.93545	true	true	affiliation_chosen	4
 Naturhistorisches Museum Bern	Natural History Museum of Bern	https://ror.org/0066mva78	Switzerland	46.94809	7.44744	true	true	affiliation_chosen	4
 Naval Medical University						false	false	none	4
@@ -2165,6 +2167,7 @@ Center for Yunnan Plateau Biological Resources Protection and Utilization						f
 Central Drug Research Institute Lucknow India	Central Drug Research Institute	https://ror.org/04t8qjg16	India	26.83928	80.92313	true	true	affiliation_chosen	2
 Central Luzon State University	Central Luzon State University	https://ror.org/02qf7df19	Philippines	15.71611	120.90306	true	true	affiliation_chosen	2
 Central Marine Fisheries Research Institute	Central Marine Fisheries Research Institute	https://ror.org/02jw8vr54	India	9.93988	76.26022	true	true	query_exact	2
+Centre Balear de Biodiversitat - Universitat de les Illes Balears	Universitat de les Illes Balears	https://ror.org/03e10x626	Spain	39.56939	2.65024	true	true	affiliation_chosen	2
 Centre for Cellular and Molecular Biology	Centre for Cellular and Molecular Biology	https://ror.org/05shq4n12	India	17.38405	78.45636	true	true	affiliation_chosen	2
 Centre for Human Genetics						false	false	none	2
 Centre for Novel Agricultural Products, University of York	University of York	https://ror.org/04m01e293	United Kingdom	53.95763	-1.08271	true	true	affiliation_chosen	2
@@ -2181,6 +2184,7 @@ CHGC						false	false	none	2
 Chimpanzee Sequencing and Analysis Consortium						false	false	none	2
 China agricultural university	China Agricultural University	https://ror.org/04v3ywz14	China	39.9075	116.39723	true	true	affiliation_chosen	2
 China Three Gorges Corporation	China Three Gorges Corporation (China)	https://ror.org/02yqt2385	China	39.9075	116.39723	true	true	manual_override	2
+China Three Gorges University	China Three Gorges University	https://ror.org/0419nfc77	China	30.71444	111.28472	true	true	affiliation_chosen	2
 China University of Geosciences	China University of Geosciences	https://ror.org/04gcegc37	China	30.58333	114.26667	true	true	affiliation_chosen	2
 Chines Academy of Agricultural Sciences	Chinese Academy of Agricultural Sciences	https://ror.org/0313jb750	China	39.9075	116.39723	true	true	affiliation_chosen	2
 Chinese Academy of Agricultural Science	Chinese Academy of Agricultural Sciences	https://ror.org/0313jb750	China	39.9075	116.39723	true	true	affiliation_chosen	2
@@ -2318,7 +2322,6 @@ Graduate School of Frontier Sciences, The University of Tokyo	The University of 
 Graduate School of Science, University of Tokyo	The University of Tokyo	https://ror.org/057zh3y96	Japan	35.6895	139.69171	true	true	affiliation_chosen	2
 GrandOmics Biosciences	Grandomics (China)	https://ror.org/044snnt75	China	39.9075	116.39723	true	true	manual_override	2
 Green Process Engineering Laboratory, Chemical Engineering Program, Graduate School of Advanced Science and Engineering, Hiroshima University	Engineering Laboratory	https://ror.org/03v61g875	United States	39.14344	-77.20137	true	true	affiliation_chosen	2
-GREGOR MENDEL INSTITUTE						false	false	none	2
 Gregory Owens lab at the University of Victoria	University of Victoria	https://ror.org/04s5mat29	Canada	48.4359	-123.35155	true	true	affiliation_chosen	2
 Groningen Institute for Evolutionary Life Sciences						false	false	none	2
 GSC-CanadianBioGenome						false	false	none	2
@@ -2371,6 +2374,7 @@ Human Genome Sequencing Center						false	false	none	2
 Human Genome Sequencing Center - BCM						false	false	none	2
 Human Pangenome Reference Consortium						false	false	none	2
 Hunan Academy of forestry						false	false	none	2
+Hunan Normal University, College of Life Sciences	Hunan Normal University	https://ror.org/053w1zy07	China	28.19874	112.97087	true	true	affiliation_chosen	2
 Huzhou University	Huzhou Normal University	https://ror.org/04mvpxy20	China	30.8703	120.0933	true	true	affiliation_chosen	2
 I.U. COLMAYOR						false	false	none	2
 IARI	Indian Agricultural Research Institute	https://ror.org/01bzgdw81	India	28.62137	77.2148	true	true	manual_override	2
@@ -3295,7 +3299,6 @@ Central south university of forestry and technology	Central South University of 
 Central Tasar Research and Training Institute, Ranchi, India	Central Tasar Research & Training Institute	https://ror.org/0502kph39	India	23.34316	85.3094	true	true	affiliation_chosen	1
 Central University of Punjab Ghudda	Central University of Punjab	https://ror.org/02kknsa06	India	30.20747	74.93893	true	true	affiliation_chosen	1
 Centre						false	false	none	1
-Centre Balear de Biodiversitat - Universitat de les Illes Balears	Universitat de les Illes Balears	https://ror.org/03e10x626	Spain	39.56939	2.65024	true	true	affiliation_chosen	1
 Centre Bioengineering RAS						false	false	none	1
 Centre de Biologie pour la Gestion des Populations (CBGP - UMR1062)	Centre de Biologie pour la Gestion des Populations	https://ror.org/05h7ddb14	France	43.66806	3.85686	true	true	affiliation_chosen	1
 Centre de Cooperation Internationale en Recherche en Agronomique pour le Developpement	Centre de Coopération Internationale en Recherche Agronomique pour le Développement	https://ror.org/05kpkpg04	France	48.85341	2.3488	true	true	affiliation_chosen	1
@@ -3357,7 +3360,6 @@ China Medical University	China Medical University	https://ror.org/032d4f246	Chin
 China National Research Institute of Food & Fermentation Industries	China National Research Institute of Food and Fermentation	https://ror.org/059nf5421	China	39.9075	116.39723	true	true	affiliation_chosen	1
 China national rice research institute	China National Rice Research Institute	https://ror.org/05szcn205	China	30.29365	120.16142	true	true	affiliation_chosen	1
 China sweet orange genome project						false	false	none	1
-China Three Gorges University	China Three Gorges University	https://ror.org/0419nfc77	China	30.71444	111.28472	true	true	affiliation_chosen	1
 China University of Petroleum						false	false	none	1
 China-USA Citrus Huanglongbing Joint Laboratory						false	false	none	1
 chinese acadamy of science	Chinese Academy of Sciences	https://ror.org/034t30j35	China	39.9075	116.39723	true	true	affiliation_chosen	1
@@ -3524,6 +3526,7 @@ Department of Agriculture and Food, WA government, Australia						false	false	no
 Department of Applied Biological Chemistry, Faculty of Agriculture, Kindai University	Kindai University	https://ror.org/05kt9ap64	Japan	34.69379	135.50107	true	true	affiliation_chosen	1
 Department of Biochemistry & Molecular Biology, Dalhousie University	Dalhousie University	https://ror.org/01e6qks80	Canada	44.64269	-63.57688	true	true	affiliation_chosen	1
 Department of Biochemistry and Molecular Genetics, University of Colorado School of Medicine	University of Colorado Anschutz	https://ror.org/03wmf1y16	United States	39.72943	-104.83192	true	true	affiliation_chosen	1
+Department of Biodiversity, Conservation and Attractions	Department of Biodiversity, Conservation and Attractions	https://ror.org/04abk6t05	Australia	-31.95224	115.8614	true	true	affiliation_chosen	1
 Department of Biology, Faculty of Science, Toho University	Toho University	https://ror.org/02hcx7n63	Japan	35.6895	139.69171	true	true	affiliation_chosen	1
 Department of Biology, Keio University	Keio University	https://ror.org/02kn6nx58	Japan	35.6895	139.69171	true	true	affiliation_chosen	1
 Department of Bioscience and Bioindustry, Tokushima University	Tokushima University	https://ror.org/044vy1d05	Japan	34.06667	134.56667	true	true	affiliation_chosen	1
@@ -3598,6 +3601,7 @@ Eagle Genomics Ltd	Eagle Genomics (United Kingdom)	https://ror.org/030vc9997	Uni
 Earth Biogenome Project						false	false	none	1
 EarthBIogenome Project						false	false	none	1
 EAST CAROLINA UNIVERSITY	East Carolina University	https://ror.org/01vx35703	United States	35.61266	-77.36635	true	true	affiliation_chosen	1
+East china normal university	East China Normal University	https://ror.org/02n96ep67	China	31.22222	121.45806	true	true	affiliation_chosen	1
 East China University of Science and technology	East China University of Science and Technology	https://ror.org/01vyrm377	China	31.22222	121.45806	true	true	affiliation_chosen	1
 EasyATGC						false	false	none	1
 Eciton burchellii genome consortium						false	false	none	1
@@ -3661,6 +3665,7 @@ Faculty of Biotechnology and Life Science, Department of Applied Life Science, S
 Faculty of Education, Iwate University	Iwate University	https://ror.org/04cd75h10	Japan	39.7	141.15	true	true	affiliation_chosen	1
 Faculty of Life Sciences, Kyoto Sangyo University	Kyoto Sangyo University	https://ror.org/05t70xh16	Japan	35.02107	135.75385	true	true	affiliation_chosen	1
 Faculty of medicine, University of Miyazaki	University of Miyazaki	https://ror.org/0447kww10	Japan	31.91667	131.41667	true	true	affiliation_chosen	1
+Faculty of Science						false	false	none	1
 Faculty of Science, Charles University in Prague	Charles University	https://ror.org/024d6js02	Czechia	50.08804	14.42076	true	true	affiliation_chosen	1
 Faculty of Science, Mahidol University	Mahidol University	https://ror.org/01znkr924	Thailand	13.75398	100.50144	true	true	affiliation_chosen	1
 Faculty of Science, University of Zagreb	University of Zagreb	https://ror.org/00mv6sv71	Croatia	45.81444	15.97798	true	true	affiliation_chosen	1
@@ -3712,6 +3717,7 @@ Freshwater Fisheries Research Center, Chinese Academy of Fisheries Sciences					
 Freshwater Fisheries Research Center, Chinese Academy of Fishery Science						false	false	none	1
 Freshwater Fisheries Research Institute of Jiangsu Province, Nanjing 210017, China						false	false	none	1
 Friedlin Consortium	WIN Consortium	https://ror.org/03r6bpj37	France	48.76476	2.3503	true	true	affiliation_chosen	1
+Friedrich-Alexander-University Erlangen-Nuremberg	Friedrich-Alexander-Universität Erlangen-Nürnberg	https://ror.org/00f7hpc57	Germany	49.59099	11.00783	true	true	affiliation_chosen	1
 Fritz Lipmann Institute (former Institute of Molecular Biotechnology, IMB)	Institute of Molecular Biotechnology	https://ror.org/01zqrxf85	Austria	48.20849	16.37208	true	true	affiliation_chosen	1
 Fruit research institute	Fruit Research Institute	https://ror.org/041drfb04	China	23.11667	113.25	true	true	query_exact	1
 Fruit Tree Team, Fukuoka Agriculture and Forestry Research Center	Fukuoka Agriculture and Forestry Research Center	https://ror.org/05qg1fd04	Japan	33.49631	130.5156	true	true	affiliation_chosen	1
@@ -3935,7 +3941,6 @@ Hunan botanical garden						false	false	none	1
 Hunan Fisheries Research Institute	Fisheries Research Institute	https://ror.org/05dk86115	Malaysia	5.37677	100.25848	true	true	affiliation_chosen	1
 Hunan Fisheries Research Institute and Aquatic Products Seed Stock Station	Fisheries Research Institute	https://ror.org/05dk86115	Malaysia	5.37677	100.25848	true	true	affiliation_chosen	1
 Hunan Institute of Animal and Veterinary Science						false	false	none	1
-Hunan Normal University, College of Life Sciences	Hunan Normal University	https://ror.org/053w1zy07	China	28.19874	112.97087	true	true	affiliation_chosen	1
 Hunan Provincial Institute for Drug Control						false	false	none	1
 Hunan Provincial Key Laboratory of Forest Clonal Breeding, Hunan Academy of Forestry	Yunnan Academy of Forestry	https://ror.org/05rpf2x18	China	25.03889	102.71833	true	true	affiliation_chosen	1
 Hunan University of Chinese Medicine	Hunan University	https://ror.org/05htk5m33	China	28.19874	112.97087	true	true	affiliation_chosen	1
@@ -4333,6 +4338,7 @@ Joint Center for Genomics Research						false	false	none	1
 JST Spring JPMJSP2125, JSPS KAKENHI Grant number JP19K06069						false	false	none	1
 Jujube genome sequencing						false	false	none	1
 Julius Kuehn Institut						false	false	none	1
+JULIUS KUHN-INSTITUT (JKI), FEDERAL RESEARCH CENTRE FOR CULTIVATED PLANTS	Julius Kühn-Institut	https://ror.org/022d5qt08	Germany	51.78843	11.15006	true	true	affiliation_chosen	1
 Junagadh Agricultural University	Junagadh Agricultural University	https://ror.org/04mgf6n79	India	21.51966	70.45981	true	true	affiliation_chosen	1
 Junagadh Agriculture University	Junagadh Agricultural University	https://ror.org/04mgf6n79	India	21.51966	70.45981	true	true	manual_override	1
 junshuai						false	false	none	1
@@ -4343,7 +4349,6 @@ Kagawa University	Kagawa University	https://ror.org/04j7mzp05	Japan	34.33333	134
 Kanazawa University	Kanazawa University	https://ror.org/02hwp6a56	Japan	36.6	136.61667	true	true	affiliation_chosen	1
 Kangwon International University						false	false	none	1
 kangwon national university	Kangwon National University	https://ror.org/01mh5ph17	South Korea	37.87472	127.73417	true	true	affiliation_chosen	1
-Kangwon university						false	false	none	1
 Kao Corporation	Kakao Corporation (South Korea)	https://ror.org/02kb2dn85	South Korea	33.50972	126.52194	true	true	affiliation_chosen	1
 karbala University						false	false	none	1
 KAROLINSKA INSITUTET	Karolinska Institutet	https://ror.org/056d84691	Sweden	59.32938	18.06871	true	true	affiliation_chosen	1
@@ -4547,6 +4552,7 @@ Miami University	Miami University	https://ror.org/05nbqxr67	United States	39.507
 mibiome Therapeutics LLP						false	false	none	1
 Michael Smith Laboratories at UBC						false	false	none	1
 Microbia						false	false	none	1
+Microbiome analysis center Erlangen	Analysis Center Co., Ltd. (Japan)	https://ror.org/0280k9j44	Japan	35.70749	139.7788	true	true	affiliation_chosen	1
 Micromonas genome consortium						false	false	none	1
 Micromonas Genome Consortium						false	false	none	1
 Miguel Hernandez University						false	false	none	1
@@ -4584,6 +4590,7 @@ muscle						false	false	none	1
 Museo Nacional de Ciencias Naturales	Museo Nacional de Ciencias Naturales	https://ror.org/02v6zg374	Spain	40.4165	-3.70256	true	true	affiliation_chosen	1
 Museo Nacional de Ciencias Naturales (CSIC)	Museo Nacional de Ciencias Naturales	https://ror.org/02v6zg374	Spain	40.4165	-3.70256	true	true	affiliation_chosen	1
 Museum and Institute of Zoology	Museum and Institute of Zoology	https://ror.org/00r9k8q20	Poland	52.22977	21.01178	true	true	affiliation_chosen	1
+Museum fuer Naturkunde						false	false	none	1
 N. F. Gamaleya Federal Research Center of Epidemiology and Microbiology, 123098 Moscow, Russia						false	false	none	1
 N. I. Vavilov Institute of Plant Genetic Resources (VIR)	Institute of Plant Genetics, Polish Academy of Sciences	https://ror.org/04e38yx37	Poland	52.40692	16.92993	true	true	affiliation_chosen	1
 N/A						false	false	none	1
@@ -5077,6 +5084,7 @@ Singapore Centre for Environmental Life Sciences Engineering	Singapore Centre fo
 Sinopec Dlian Research Insititute of Petroleum and Petrochemicals						false	false	none	1
 sippe						false	false	none	1
 Sir Run Run Shaw Hospital, School of Medicine, Zhejiang University	Zhejiang University	https://ror.org/00a2xv884	China	30.29365	120.16142	true	true	affiliation_chosen	1
+Sirius University of Science and Technology	Sirius University of Science and Technology	https://ror.org/00n51jg89	Russia	43.59699	39.72477	true	true	query_exact	1
 SIUCEB						false	false	none	1
 Sivas Cumhuriyet University	Sivas Cumhuriyet Üniversitesi	https://ror.org/04f81fm77	Türkiye	39.74833	37.01611	true	true	affiliation_chosen	1
 Small Hive Beetle Consortium						false	false	none	1
